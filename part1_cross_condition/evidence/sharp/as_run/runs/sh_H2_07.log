@@ -1,0 +1,3 @@
+SH run sh_H2_07: case H2 box lo=[0.2, 0.0, 0.19999999999999996, 0.1, 0.0, 0.0, 0.0] hi=[0.25, 0.5, 1.0, 1.0, 1.0, 1.0, 1.0] maxboxes=1500000000 margin=0.23
+  70298245 evaluations, depth 67, certified: empty 0, F<=0 0, NS 3991946, UQ 0, X>margin 3818935, hand 36; OPEN 0 boxes, volume fraction 0.000e+00, 1000.2s
+SH VERDICT CERTIFIED: open boxes 0

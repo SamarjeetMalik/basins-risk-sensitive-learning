@@ -1,0 +1,25 @@
+K1 {'boxes': 12000, 'code2': 11839, 'pts': 9727, 'outside': 2273, 'code0': 161}
+K2 {'boxes': 12000, 'code1': 4215, 'outside': 6039, 'code2': 7417, 'pts': 5961, 'code0': 368}
+M8 {'boxes': 12000, 'code1': 5156, 'outside': 6824, 'code2': 6530, 'pts': 5176, 'ns checked': 5167, 'code0': 314}
+MM {'boxes': 12000, 'code1': 6032, 'outside': 7175, 'code0': 393, 'code2': 5575, 'pts': 4825, 'ns checked': 4817}
+S0 {'boxes': 12000, 'code2': 4986, 'pts': 3609, 'ns checked': 3608, 'outside': 8391, 'code1': 6671, 'code0': 343}
+S {'boxes': 12000, 'code1': 6372, 'outside': 7904, 'code2': 5556, 'pts': 4096, 'ns checked': 4096, 'code0': 72}
+R {'boxes': 12000, 'code3': 1913, 'outside': 8445, 'code1': 6970, 'code2': 2711, 'pts': 3400, 'ns checked': 3400, 'x checked': 1352, 'code0': 227, 'code5': 179, 'F<=0': 155}
+R2 {'boxes': 12000, 'code3': 1928, 'pts': 3399, 'ns checked': 3399, 'x checked': 1384, 'code2': 2634, 'code1': 7050, 'outside': 8473, 'code0': 217, 'F<=0': 128, 'code5': 171}
+P {'boxes': 12000, 'code1': 7038, 'outside': 8620, 'code2': 2243, 'pts': 3110, 'ns checked': 3110, 'code0': 176, 'code3': 2200, 'x checked': 1444, 'code5': 343, 'F<=0': 270}
+P2 {'boxes': 12000, 'code2': 2300, 'pts': 3143, 'ns checked': 3143, 'code1': 6970, 'outside': 8585, 'code3': 2252, 'F<=0': 272, 'x checked': 1458, 'code5': 333, 'code0': 145}
+Q {'boxes': 12000, 'code2': 4899, 'outside': 5527, 'code3': 3759, 'pts': 6219, 'ns checked': 6219, 'x checked': 2459, 'BAD': 0, 'code1': 2864, 'F<=0': 254, 'code5': 350, 'code0': 128}
+Q2 {'boxes': 12000, 'code2': 4981, 'outside': 5546, 'code3': 3689, 'pts': 6212, 'ns checked': 6212, 'x checked': 2430, 'BAD': 0, 'code1': 2930, 'code5': 310, 'F<=0': 242, 'code0': 90}
+C {'boxes': 12000, 'code3': 577, 'pts': 10876, 'ns checked': 10876, 'x checked': 596, 'code2': 11299, 'code0': 89, 'outside': 1124, 'code4': 35}
+C2 {'boxes': 12000, 'code2': 11286, 'pts': 10836, 'ns checked': 10836, 'code3': 600, 'x checked': 606, 'outside': 1164, 'code0': 74, 'code4': 40}
+J {'boxes': 12000, 'code3': 5219, 'pts': 8006, 'ns checked': 7964, 'x checked': 4422, 'code1': 2311, 'outside': 3994, 'code2': 4361, 'code0': 104, 'code4': 5}
+J2 {'boxes': 12000, 'code2': 4307, 'outside': 4065, 'code3': 5226, 'pts': 7935, 'ns checked': 7894, 'x checked': 4408, 'code1': 2363, 'code4': 14, 'code0': 90}
+A {'boxes': 12000, 'code2': 11394, 'outside': 1693, 'code0': 329, 'pts': 10306, 'ns checked': 10306, 'x checked': 502, 'code3': 269, 'code4': 7, 'code5': 1, 'F<=0': 1}
+A2 {'boxes': 12000, 'code2': 11380, 'pts': 10283, 'ns checked': 10283, 'outside': 1716, 'code3': 315, 'x checked': 512, 'code0': 299, 'code5': 1, 'F<=0': 1, 'code4': 5}
+B {'boxes': 12000, 'code2': 11253, 'pts': 10264, 'ns checked': 10264, 'code0': 248, 'x checked': 650, 'code3': 446, 'outside': 1735, 'code4': 53, 'F<=0': 1}
+B2 {'boxes': 12000, 'code2': 11252, 'pts': 10265, 'ns checked': 10265, 'code0': 233, 'x checked': 642, 'outside': 1735, 'code3': 463, 'code4': 52}
+E {'boxes': 12000, 'code2': 11432, 'pts': 10823, 'ns checked': 10823, 'code3': 115, 'outside': 1177, 'code0': 446, 'x checked': 506, 'code4': 7}
+E2 {'boxes': 12000, 'code2': 11397, 'pts': 10846, 'ns checked': 10846, 'code0': 460, 'x checked': 537, 'outside': 1150, 'code3': 134, 'F<=0': 4, 'code4': 8, 'code5': 1}
+H {'boxes': 12000, 'code2': 2839, 'outside': 3030, 'code3': 8270, 'code0': 265, 'pts': 8970, 'ns checked': 8932, 'x checked': 6701, 'code1': 610, 'code4': 16}
+H2 {'boxes': 12000, 'code3': 8175, 'pts': 8946, 'ns checked': 8899, 'x checked': 6599, 'code2': 2944, 'outside': 3054, 'code1': 628, 'code0': 233, 'code4': 20}
+TOTAL points 177233 ns bounds 161359 x bounds 37208 VIOLATIONS 0

@@ -1,0 +1,4 @@
+points 500 {('uniform', 'pass'): 300, ('C_near_0', 'pass'): 100, ('C_near_lower', 'pass'): 100}
+failures 0
+smallest relative margin per condition family: {'C<0': 'inf', 'C>-tau': 'inf', 'adm': '7.729e-11', 'p>1': '0.01111', 'p<pmax': '1.094', 'a<1/(1+rho)': '0.01076', 'ell<1/(1+rho)': '0.001026', 'x1<a': '1.289', 'Gc': '0.09522', 'Xstar': '0.02441', 'Kcs0a': '1.553e+7', 'Kcs0b': '1.188e+10', 'Kcs': '0.07692'}
+plain (Kc) also true at 500 of 500 points (informational)

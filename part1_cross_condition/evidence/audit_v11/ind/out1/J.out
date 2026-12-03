@@ -1,0 +1,3 @@
+case J margin-factor 1 box [0.5,0.94999999999999996] [0,0.5] [0,1] [0,0.25] [0,1.25] [0,1] [0,1]
+  certified boxes 567108: no check needed 5754, NS 268985, X 289471, last test 2898, F<=0 0; evaluations 7196449; deepest 66; volume adds up to 1: yes; 10.0s, 6 threads
+VERDICT J: PROVED

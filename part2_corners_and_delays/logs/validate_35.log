@@ -1,0 +1,5 @@
+grid-checked 64 violations 0
+cfg g=0.474 rho=0.904 eta=0.040 tau=0.0274 C=-0.02223 separatrix x at y=1-1e-3,1e-4: ['2.93e-03', '6.37e-04']
+cfg g=0.633 rho=0.487 eta=0.020 tau=0.0271 C=-0.00572 separatrix x at y=1-1e-3,1e-4: ['3.59e-03', '6.21e-04']
+cfg g=0.345 rho=0.624 eta=0.034 tau=0.0208 C=-0.01668 separatrix x at y=1-1e-3,1e-4: ['4.78e-03', '1.15e-03']
+cfg g=0.706 rho=0.969 eta=0.019 tau=0.1081 C=-0.07383 separatrix x at y=1-1e-3,1e-4: ['1.67e-03', '2.58e-04']

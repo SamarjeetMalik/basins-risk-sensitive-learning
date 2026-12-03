@@ -1,0 +1,5 @@
+ALL 442 failed 0
+control alpha*1e3 failed 40 of 40 {'al': 40}
+control sigma*1e-3 failed 40 of 40 {'Xs': 40}
+control p=1 failed 40 of 40 {'p': 40}
+control M=1 (coarse chain) failed 39 of 40 {'K1': 39}

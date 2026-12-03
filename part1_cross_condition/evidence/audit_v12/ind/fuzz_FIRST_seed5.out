@@ -1,0 +1,10 @@
+R1 boxes 1500 seed 5 {'pt': 4462, 'nat': 35696, 'grad': 17928, 'const': 1796, 'code': 4172, 'bad': 0, 'codes': {3: 1459, 2: 1705, 5: 276, 1: 729, 4: 3}, 'gwid': 0, 'xtest': 1180}
+R2 boxes 1500 seed 5 {'pt': 4462, 'nat': 35696, 'grad': 17928, 'const': 1904, 'code': 4205, 'bad': 0, 'codes': {3: 1489, 2: 1705, 5: 276, 1: 729, 4: 6}, 'gwid': 0, 'xtest': 1190}
+P1 boxes 1500 seed 5 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 1088, 'code': 4173, 'bad': 0, 'codes': {2: 3309, 3: 813, 1: 51}, 'gwid': 0, 'xtest': 498}
+P2 boxes 1500 seed 5 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 1144, 'code': 4197, 'bad': 0, 'codes': {2: 3309, 3: 834, 1: 51, 4: 3}, 'gwid': 0, 'xtest': 498}
+B1 boxes 1500 seed 5 {'pt': 4462, 'nat': 35696, 'grad': 17928, 'const': 1767, 'code': 4205, 'bad': 0, 'codes': {2: 1629, 5: 1987, 3: 577, 4: 12}, 'gwid': 0, 'xtest': 339}
+B2 boxes 1500 seed 5 {'pt': 4462, 'nat': 35696, 'grad': 17928, 'const': 1857, 'code': 4208, 'bad': 0, 'codes': {2: 1629, 5: 1987, 3: 580, 4: 12}, 'gwid': 0, 'xtest': 339}
+C1 boxes 1500 seed 5 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 644, 'code': 4473, 'bad': 0, 'codes': {2: 1680, 5: 2004, 3: 789}, 'gwid': 0, 'xtest': 364}
+C2 boxes 1500 seed 5 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 690, 'code': 4473, 'bad': 0, 'codes': {2: 1680, 5: 2004, 3: 789}, 'gwid': 0, 'xtest': 364}
+Q1 boxes 1500 seed 5 {'pt': 4405, 'nat': 0, 'grad': 0, 'const': 0, 'code': 4223, 'bad': 0, 'codes': {3: 794, 2: 3429}, 'gwid': 0}
+Q2 boxes 1500 seed 5 {'pt': 4380, 'nat': 0, 'grad': 0, 'const': 0, 'code': 4228, 'bad': 0, 'codes': {3: 818, 2: 3410}, 'gwid': 0}

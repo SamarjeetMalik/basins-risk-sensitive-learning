@@ -1,0 +1,13 @@
+N1 {'pts': 10756, 'outside': 4244, 'Fneg': 0, 'ns': 0, 'X': 0, 'codes': [354, 0, 14646, 0, 0, 0]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+N2 {'pts': 9004, 'outside': 5996, 'Fneg': 0, 'ns': 8998, 'X': 0, 'codes': [1445, 0, 10186, 0, 0, 3369]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+N3 {'pts': 9569, 'outside': 5431, 'Fneg': 0, 'ns': 9550, 'X': 0, 'codes': [1610, 0, 10547, 0, 0, 2843]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+N4 {'pts': 6435, 'outside': 8565, 'Fneg': 0, 'ns': 6435, 'X': 0, 'codes': [747, 0, 7215, 0, 0, 7038]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+N5 {'pts': 4269, 'outside': 10731, 'Fneg': 0, 'ns': 4269, 'X': 0, 'codes': [0, 0, 6947, 0, 0, 8053]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+N6 {'pts': 7091, 'outside': 7909, 'Fneg': 0, 'ns': 7091, 'X': 0, 'codes': [489, 0, 7585, 0, 0, 6926]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+A1 {'pts': 7019, 'outside': 7981, 'Fneg': 2, 'ns': 7017, 'X': 6480, 'codes': [756, 1, 6631, 0, 654, 6958]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+B1 {'pts': 6527, 'outside': 8473, 'Fneg': 1, 'ns': 6526, 'X': 5526, 'codes': [522, 1, 6278, 0, 1294, 6905]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+C1 {'pts': 6398, 'outside': 8602, 'Fneg': 0, 'ns': 6398, 'X': 6398, 'codes': [81, 0, 6553, 0, 1370, 6996]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+A2 {'pts': 7037, 'outside': 7963, 'Fneg': 1, 'ns': 7036, 'X': 6459, 'codes': [717, 1, 6589, 0, 707, 6986]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+A3 {'pts': 6970, 'outside': 8030, 'Fneg': 2, 'ns': 6968, 'X': 6967, 'codes': [952, 2, 6565, 0, 460, 7021]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+B2 {'pts': 6456, 'outside': 8544, 'Fneg': 0, 'ns': 6456, 'X': 5512, 'codes': [537, 0, 6278, 0, 1227, 6958]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+C2 {'pts': 6477, 'outside': 8523, 'Fneg': 0, 'ns': 6477, 'X': 6477, 'codes': [69, 0, 6675, 0, 1318, 6938]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}

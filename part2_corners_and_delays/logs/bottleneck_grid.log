@@ -1,0 +1,4 @@
+eps=0.001  max T*sqrt(eps)=132.40 at (np.float64(0.05), np.float64(0.05))  diag(0.05)=132.40  kappa*=115.38
+eps=0.0001  max T*sqrt(eps)=120.91 at (np.float64(0.05), np.float64(0.05))  diag(0.05)=120.91  kappa*=115.38
+eps=1e-05  max T*sqrt(eps)=117.15 at (np.float64(0.05), np.float64(0.05))  diag(0.05)=117.15  kappa*=115.38
+eps=1e-06  max T*sqrt(eps)=115.94 at (np.float64(0.05), np.float64(0.05))  diag(0.05)=115.94  kappa*=115.38

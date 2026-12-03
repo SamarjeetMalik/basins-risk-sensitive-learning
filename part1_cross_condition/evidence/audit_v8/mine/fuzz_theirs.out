@@ -1,0 +1,7 @@
+module file /HOME/Downloads/Projects/CPT-fixes/ec2027/gap_to_one/as_run/gap_to_one/verify_gap.py /HOME/Downloads/Projects/CPT-fixes/ec2027/gap_to_one/as_run/gap_to_one/../cap/verify_p1.py
+boxes 7879316 comparisons W,g [15632394, 15634300] violations W,g,empty 0 0 0  boxes (x2) it certified by W, g [8103426, 7181496]
+cert_m0 re-evaluated all 141269 boxes; label differences 0  log inputs so far {'calls': 1836497, 'nan': 0, 'inf': 0, 'neg': 9}
+   W boxes touching kappa=0: 17541  touching om=0: 53344  both and p straddling 10549  W boxes with om.lo=u.lo=0 (clamp case): 0  min kappa.hi 0.0031875
+cert_m025 re-evaluated all 1089850 boxes; label differences 0  log inputs so far {'calls': 16004547, 'nan': 0, 'inf': 0, 'neg': 18}
+   W boxes touching kappa=0: 29742  touching om=0: 218629  both and p straddling 19815  W boxes with om.lo=u.lo=0 (clamp case): 0  min kappa.hi 0.00159375
+their exp/log: 80000 point comparisons, violations 0

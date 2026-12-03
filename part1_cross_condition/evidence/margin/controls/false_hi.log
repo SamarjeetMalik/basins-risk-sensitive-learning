@@ -1,0 +1,4 @@
+HI run false_hi: case B1 box lo=[0.935, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0] hi=[0.95, 0.5, 1.0, 0.5, 1.0, 1.0, 1.0] maxboxes=80000000
+  79901226 evaluations, depth 150, certified: empty 69, F<=0 0, NS 42392, X>0 99333, coop 51; OPEN 8833841 boxes, volume fraction 4.621e-09, 10234.0s
+     hull of open: [0.935,0.95]  [0.25,0.5]  [0.1,1]  [0,0.05859]  [0.9336,0.9993]  [0.9688,1]  [0.9688,1]
+HI VERDICT NOT CERTIFIED: open boxes 8833841

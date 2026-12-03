@@ -1,0 +1,12 @@
+box 6 max cuts 0 fixed checker re-proves False
+box 6 max cuts 2 fixed checker re-proves False
+box 6 max cuts 4 fixed checker re-proves False
+box 6 max cuts 8 fixed checker re-proves True
+box 6 max cuts 14 fixed checker re-proves True
+box 6 old failing pieces 2096 ; enclosures of x, e and be all reach 0: 2096 ; re-proved at once by the fixed checker: 2096
+box 3 max cuts 0 fixed checker re-proves True
+box 3 max cuts 2 fixed checker re-proves True
+box 3 max cuts 4 fixed checker re-proves True
+box 3 max cuts 8 fixed checker re-proves True
+box 3 max cuts 14 fixed checker re-proves True
+box 3 old failing pieces 384 ; enclosures of x, e and be all reach 0: 384 ; re-proved at once by the fixed checker: 384

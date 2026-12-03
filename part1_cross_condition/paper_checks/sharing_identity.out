@@ -1,0 +1,5 @@
+identities proved (exact rational evaluation on a 5^4 grid): OK
+d2>=0    :  692706 points, min E/eta = 1
+d2<0<=d3 :  732982 points, min E/eta = 1
+d3<0     : 1574312 points, min E/eta = 0.1449
+in case d2>=0, min (E - eta*y*u3)/eta = 2.09e-09

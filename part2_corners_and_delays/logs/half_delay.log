@@ -1,0 +1,6 @@
+kappa*/2 = 57.692
+eps=0.0001  strong-stable start: sqrt(eps)T=62.922   diagonal start at zbar: 62.923
+eps=1e-05  strong-stable start: sqrt(eps)T=59.408   diagonal start at zbar: 59.409
+eps=1e-06  strong-stable start: sqrt(eps)T=58.253   diagonal start at zbar: 58.255
+eps=1e-07  strong-stable start: sqrt(eps)T=57.878   diagonal start at zbar: 57.884
+eps=1e-08  strong-stable start: sqrt(eps)T=57.761   diagonal start at zbar: 57.780

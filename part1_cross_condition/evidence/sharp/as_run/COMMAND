@@ -1,0 +1,1 @@
+command: python -I -B as_run/sweep.py 8

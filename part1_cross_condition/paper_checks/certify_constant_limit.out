@@ -1,0 +1,11 @@
+PROVED  F(s0) > 0 [0.373181657193, 0.373181657193]
+PROVED  G(s0) < 0 [-5.03261758595e-5, -5.03261758595e-5]
+PROVED  C > 0 [0.315876363568, 0.315876363568]
+PROVED  X/gamma < 0.2335002 at (s0, 1) [0.233500180824, 0.233500180824]
+PROVED  R < C on (0, 0.05] 
+PROVED  R < C on [0.05, 0.40] 
+PROVED  R increases on [0.40, 0.45], from below C to above C 
+PROVED  R > C on [0.45, 0.84] 
+PROVED  G' > 0 on [0.84, 0.86]; R(0.84) > C; R(0.86) > C; 0.84 < s0 < 0.86 
+PROVED  R > C on [0.86, 1] 
+all proved: True (10 checks)

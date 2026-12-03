@@ -1,0 +1,11 @@
+B runs 8 evaluations 76679126 empty 10123 F<=0 0 NS 3085443 UQ 0 X 5424344 hand 0 sec 986.2 boxes 8519910
+H runs 26 evaluations 3236976935 empty 0 F<=0 208 NS 195308305 UQ 0 X 164354108 hand 1506 sec 47210.7 boxes 359664127
+L runs 2 evaluations 27767 empty 0 F<=0 0 NS 359 UQ 0 X 2541 hand 187 sec 5.0 boxes 3087
+P runs 2 evaluations 2266121 empty 0 F<=0 0 NS 125244 UQ 0 X 126526 hand 23 sec 40.1 boxes 251793
+Q runs 2 evaluations 147575 empty 0 F<=0 0 NS 9308 UQ 0 X 7078 hand 13 sec 12.8 boxes 16399
+SR runs 1 evaluations 323 empty 0 F<=0 0 NS 47 UQ 0 X 0 hand 0 sec 0.3 boxes 47
+SZ runs 1 evaluations 3669 empty 0 F<=0 0 NS 525 UQ 0 X 0 hand 0 sec 0.3 boxes 525
+T1 runs 1 evaluations 2170561 empty 4251 F<=0 0 NS 305830 UQ 0 X 0 hand 0 sec 7.3 boxes 310081
+T2 runs 1 evaluations 23598 empty 39 F<=0 0 NS 3333 UQ 0 X 0 hand 0 sec 1.0 boxes 3372
+UQ runs 1 evaluations 1333375 empty 8365 F<=0 0 NS 28116 UQ 154002 X 0 hand 0 sec 5.1 boxes 190483
+ALL boxes 368959824 evaluations 3319629050 deepest 90 hours 13.41

@@ -1,0 +1,3 @@
+SH run sh_SR: case SR box lo=[0.0, 0.0, 0.0, 0.0, 0.0] hi=[0.47, 0.5, 3.163, 1.0, 0.04166666666666667] maxboxes=1500000000 margin=0.23
+  323 evaluations, depth 18, certified: empty 0, F<=0 0, NS 47, UQ 0, X>margin 0, hand 0; OPEN 0 boxes, volume fraction 0.000e+00, 0.2s
+SH VERDICT CERTIFIED: open boxes 0

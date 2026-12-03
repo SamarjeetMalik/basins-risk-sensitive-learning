@@ -1,0 +1,10 @@
+g=0.927 rho=0.890 eta=0.227 tau=0.086 C=-0.0424  p=1.34 a=4.05e-20 s=1.91e-23  recheck@80 digits: True
+g=0.942 rho=0.733 eta=0.433 tau=0.108 C=-0.0131  p=1.43 a=3.07e-34 s=9.03e-38  recheck@80 digits: True
+g=0.932 rho=0.959 eta=0.326 tau=0.067 C=-0.0561  p=1.37 a=4.1e-19 s=1.2e-22  recheck@80 digits: True
+g=0.935 rho=0.365 eta=0.090 tau=0.418 C=-0.0663  p=1.38 a=6.96e-24 s=1.04e-26  recheck@80 digits: False
+g=0.917 rho=0.482 eta=0.011 tau=0.284 C=-0.0052  p=1.30 a=3.15e-31 s=6.88e-34  recheck@80 digits: True
+g=0.935 rho=0.938 eta=0.022 tau=0.224 C=-0.0292  p=1.39 a=1.88e-26 s=1.69e-29  recheck@80 digits: True
+g=0.773 rho=0.951 eta=0.094 tau=0.045 C=-0.0341  p=1.11 a=1.87e-6 s=1.06e-8  recheck@80 digits: True
+g=0.861 rho=0.943 eta=0.061 tau=0.196 C=-0.0079  p=1.18 a=4.0e-16 s=2.82e-18  recheck@80 digits: True
+g=0.324 rho=0.874 eta=0.144 tau=0.019 C=-0.0070  p=1.04 a=0.00242 s=9.02e-5  recheck@80 digits: True
+g=0.898 rho=0.730 eta=0.934 tau=0.296 C=-0.0010  p=1.24 a=1.76e-28 s=1.86e-30  recheck@80 digits: True

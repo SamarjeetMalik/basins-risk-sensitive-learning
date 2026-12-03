@@ -1,0 +1,3 @@
+case B2 margin-factor 1 box [0.125,0.5] [0.1015625,0.5] [0,1] [0.078125,1] [0,1] [0,1] [0,1]
+  certified boxes 11172463: no check needed 0, NS 3643091, X 7487731, last test 41641, F<=0 0; evaluations 100552159; deepest 54; volume adds up to 1: yes (1.000000); 112.4s, 6 threads
+VERDICT B2: PROVED

@@ -1,0 +1,18 @@
+ok       accepted  checker unchanged
+ok       rejected  S3(a): wrong coefficient of rho
+ok       rejected  S3(c): bound too large
+ok       rejected  S4: wrong identity (an error fixed earlier)
+ok       rejected  S4: beta_* with a wrong sign
+ok       rejected  S4: e_B term with the wrong sign
+ok       rejected  S4: Lambda_1 threshold too large
+ok       rejected  S5: wrong sign in the expansion of Phi_1
+ok       rejected  S5: kappa-eta units, wrong p_2
+ok       rejected  S2: X formula, wrong exponent
+ok       rejected  S2: F(0) wrong
+ok       rejected  S2: (nsum) wrong
+ok       rejected  not a number in a check
+ok       rejected  a required check never runs
+ok       rejected  a check that is not on the list
+ok       accepted  control: S3(c): weaker but true bound
+ok       accepted  control: S4: weaker but true threshold
+14 mutations, 2 controls, N = 400, problems: 0

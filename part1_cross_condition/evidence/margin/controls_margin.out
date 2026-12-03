@@ -1,0 +1,18 @@
+hi_C1 untouched accepted True ; one deleted accepted False ; one shrunk accepted False
+   200 boxes with label 2 relabelled 5: re-proved 0
+   200 boxes with label 4 relabelled 5: re-proved 0
+   200 boxes with label 2 relabelled 4: re-proved 86
+   200 boxes with label 4 relabelled 2: re-proved 60
+lo_C1 untouched accepted True ; one deleted accepted False ; one shrunk accepted False
+   200 boxes with label 2 relabelled 5: re-proved 0
+   200 boxes with label 4 relabelled 5: re-proved 0
+   200 boxes with label 2 relabelled 4: re-proved 86
+   200 boxes with label 4 relabelled 2: re-proved 71
+co_P1 untouched accepted True ; one deleted accepted False ; one shrunk accepted False
+   200 boxes with label 2 relabelled 5: re-proved 0
+   200 boxes with label 4 relabelled 5: re-proved 0
+   200 boxes with label 2 relabelled 4: re-proved 106
+   200 boxes with label 4 relabelled 2: re-proved 31
+hi B1 [0.935,0.95] with margin 0.9 kappa (smallest found: 0.69-0.73 kappa) -> ['VERDICT NOT CERTIFIED: open boxes 8833841'] ['hull of open: [0.935,0.95]  [0.25,0.5]  [0.1,1]  [0,0.05859]  [0.9336,0.9993]  [0.9688,1]  [0.9688,1]']
+lo B1 [0.12,0.15] with margin 0.05 (limit value at 0.12: 0.0419) -> ['VERDICT NOT CERTIFIED: open boxes 240000'] ['hull of open: [0.12,0.15]  [0.1,0.5]  [0.08,1]  [0.1,0.5]  [0.4062,1]  [0,1]  [0,1]']
+co P1 with margin 1.0 -> ['VERDICT NOT CERTIFIED: open boxes 518418'] ['hull of open: [0,0.09375]  [0,0.5]  [0,3.163]  [0,0.74]  [0,1.219]  [0,1]  [0,1]']

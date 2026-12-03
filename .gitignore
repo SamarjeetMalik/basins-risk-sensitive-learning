@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*_leaves.npz
+part2_corners_and_delays/logs/cover_refine_r[1-9]*.json
+part2_corners_and_delays/logs/cover_union_r*.json
+.DS_Store

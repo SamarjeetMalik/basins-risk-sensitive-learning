@@ -1,0 +1,3 @@
+case P margin-factor 1 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,2.5] [0,1] [0,1]
+  certified boxes 36752: no check needed 7217, NS 8169, X 21366, last test 0, F<=0 0; evaluations 474927; deepest 29; volume adds up to 1: yes; 0.5s, 6 threads
+VERDICT P: PROVED

@@ -1,0 +1,2 @@
+27480 points; identities max error 1.14e-58 ; violations {'Fr': 0, 'coop_hi': 0, 'coop_lo': 0, 'far': 0, 'farF': 0} ; smallest X/(S gamma)/gamma for rho >= tau eta^2: gamma >= 1/2 0.5 (proved 1/2), gamma < 1/2 1.0345 (proved 1/3)
+F region: gamma 2^((1-gamma)/gamma) at 0.12: 19.3524 ; (6/7)^2/2 = 0.367347

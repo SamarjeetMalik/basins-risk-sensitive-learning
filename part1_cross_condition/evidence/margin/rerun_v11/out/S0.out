@@ -1,0 +1,3 @@
+case S0 margin-factor 1 box [0,0.125] [0.1015625,0.5] [0,1] [0,2] [0,1]
+  certified boxes 232312: no check needed 20648, NS 211664, X 0, last test 0, F<=0 0; evaluations 1626168; deepest 51; volume adds up to 1: yes (1.000000); 0.7s, 6 threads
+VERDICT S0: PROVED

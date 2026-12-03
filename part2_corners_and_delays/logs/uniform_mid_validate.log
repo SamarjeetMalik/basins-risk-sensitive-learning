@@ -1,0 +1,6 @@
+configs 150 violations 0
+cfg g=0.885 rho=0.116 eta=0.138 tau=0.475 C=-0.295  separatrix x at y=1-1e-3,1e-4: ['2.66e-01', '6.73e-03']
+cfg g=0.470 rho=0.311 eta=0.092 tau=0.449 C=-0.193  separatrix x at y=1-1e-3,1e-4: ['7.02e-03', '7.60e-04']
+cfg g=0.183 rho=0.683 eta=0.210 tau=0.452 C=-0.098  separatrix x at y=1-1e-3,1e-4: ['2.52e-03', '2.57e-04']
+cfg g=0.579 rho=0.340 eta=0.324 tau=0.054 C=-0.009  separatrix x at y=1-1e-3,1e-4: ['6.03e-02', '5.57e-03']
+cfg g=0.072 rho=0.839 eta=0.472 tau=0.072 C=-0.053  separatrix x at y=1-1e-3,1e-4: ['2.06e-02', '4.02e-03']

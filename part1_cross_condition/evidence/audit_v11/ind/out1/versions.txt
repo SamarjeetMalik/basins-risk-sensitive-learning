@@ -1,0 +1,6 @@
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+Darwin HOST 25.5.0 Darwin Kernel Version 25.5.0: Mon Apr 27 20:39:29 PDT 2026; root:xnu-12377.121.6~2/RELEASE_ARM64_T8142 arm64
+3dad55c2894d0c8552324960f87465b9d49aaab2d81eb76536da0466bd78db91  iv.hpp
+b40e83d35a154cd22edfc4b6e7209f6975ed8dc2729f6487dbd20041b6e5cac4  eval.hpp
+ae06d449f810dc83c4b947ba7ff582a94e77ae82ac976b1960aaaf1058d6745f  prove.cpp
+4d0214746ccb9b5ddfeb8d4a606a40212657f2fdad21dbed72d3931ca96bdee7  build.sh

@@ -1,0 +1,1 @@
+120000 boxes; compared {'g': 118575, 'W': 118546, 'skipped_f': 0} violations {'g': 0, 'W': 0, 'empty': 0} ; codes [6254, 0, 31623, 0, 82123, 0] ; median slack of W/kappa on small boxes 0.196

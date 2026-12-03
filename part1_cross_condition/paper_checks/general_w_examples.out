@@ -1,0 +1,56 @@
+
+== Theorem A example: mix par=(0.7269539563111638, 0.28188065201826557) rho=0.4790 eta=0.2189 tau=0.1933 (G,L,lam)=(3.5985,1,2.25)
+   (L_s) margins min (qw')'/w' = 2.819e-01, min -((1-q)w')'/w' = 1.000e+00
+   zeros of D: [(0.00604675, '+-'), (0.677114, '-+')]  D>0 near 1e-6: True  near 1: True
+   sign of D(10^-k), k=6..400 (60 digits): all {1}
+   min X over 116622 grid points (edge y=1 included): 0.7182
+   saddle 0.677114: traced branch ends at (2.62e-12, 1.0000000000); min X on branch 0.9166
+   grid 20x20: {'sink': 284, '(1,1)': 116}; agree 400, disagree 0, unresolved 0
+
+== Theorem A example: prelec par=0.5033571506425615 rho=0.5694 eta=0.3296 tau=0.2255 (G,L,lam)=(7.5663,1,2.25)
+   (L_s) margins min (qw')'/w' = 1.276e-01, min -((1-q)w')'/w' = 4.159e-01
+   zeros of D: [(0.00636719, '+-'), (0.0199167, '-+')]  D>0 near 1e-6: True  near 1: True
+   sign of D(10^-k), k=6..400 (60 digits): all {1}
+   min X over 116622 grid points (edge y=1 included): 1.6916
+   saddle 0.0199167: traced branch ends at (1e-12, 0.9999999686); min X on branch 15.8104
+   grid 20x20: {'(1,1)': 400}; agree 400, disagree 0, unresolved 0
+
+== Theorem B example: prelec par=0.7250529723487589 rho=0.5308 eta=0.2593 tau=0.1206 (G,L,lam)=(2.7670,1,2.25)
+   (L_s) margins: 3.180e-01, 6.668e-01
+   zeros of D: [(0.840861, '-+')]  D>0 near 1e-6: False  near 1: True
+   sign of D(10^-k), k=6..400 (60 digits): all {-1}
+   sign changes of g(.,1) on (0,s): ['in (0.04217, 0.045) (up)']
+   strip condition (S) holds on the grid with eps = 0.03
+   min X on W = {eps<min<v, max>ell} (34565 pts, edge y=1 incl.): 0.7886 ; min X on whole grid: -8.66e+09
+   saddle 0.840861: traced branch ends at (0.0435829, 1-7.2e-10); min X on branch 0.8643
+   grid 20x20: {'(0,0)': 359, '(1,1)': 41}; agree 400, disagree 0, unresolved 0
+     start (0.0087166, 1-1e-03): predicted (0,0), got (0,0)
+     start (0.0087166, 1-1e-06): predicted (0,0), got (0,0)
+     start (0.02615, 1-1e-03): predicted (0,0), got (0,0)
+     start (0.02615, 1-1e-06): predicted (0,0), got (0,0)
+     start (0.039225, 1-1e-03): predicted (0,0), got (0,0)
+     start (0.039225, 1-1e-06): predicted (0,0), got (0,0)
+     start (0.047941, 1-1e-03): predicted (1,1), got (1,1)
+     start (0.047941, 1-1e-06): predicted (1,1), got (1,1)
+     start (0.065374, 1-1e-03): predicted (1,1), got (1,1)
+     start (0.065374, 1-1e-06): predicted (1,1), got (1,1)
+
+== Theorem B example: mix par=(0.6238260370156932, 0.2021541098065472) rho=0.7059 eta=0.8255 tau=0.2288 (G,L,lam)=(2.4053,1,2.25)
+   (L_s) margins: 2.022e-01, 1.000e+00
+   zeros of D: [(0.831582, '-+')]  D>0 near 1e-6: False  near 1: True
+   sign of D(10^-k), k=6..400 (60 digits): all {-1}
+   sign changes of g(.,1) on (0,s): ['in (0.145, 0.15) (up)']
+   strip condition (S) holds on the grid with eps = 0.03
+   min X on W = {eps<min<v, max>ell} (34811 pts, edge y=1 incl.): 0.5852 ; min X on whole grid: -1.03e+14
+   saddle 0.831582: traced branch ends at (0.146559, 1-1.3e-09); min X on branch 0.6086
+   grid 20x20: {'(0,0)': 357, '(1,1)': 43}; agree 400, disagree 0, unresolved 0
+     start (0.029312, 1-1e-03): predicted (0,0), got (0,0)
+     start (0.029312, 1-1e-06): predicted (0,0), got (0,0)
+     start (0.087935, 1-1e-03): predicted (0,0), got (0,0)
+     start (0.087935, 1-1e-06): predicted (0,0), got (0,0)
+     start (0.1319, 1-1e-03): predicted (0,0), got (0,0)
+     start (0.1319, 1-1e-06): predicted (0,0), got (0,0)
+     start (0.16121, 1-1e-03): predicted (1,1), got (1,1)
+     start (0.16121, 1-1e-06): predicted (1,1), got (1,1)
+     start (0.21984, 1-1e-03): predicted (1,1), got (1,1)
+     start (0.21984, 1-1e-06): predicted (1,1), got (1,1)

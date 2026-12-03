@@ -1,0 +1,30 @@
+case R1 M 0.23341000000000001 box [0,0.5] [0,0.47599999999999998] [0.015625,1] [0,1] [0,1] [0,1] [0,1]
+boxes evaluated 3360255 certified 1680128 (F<=0 1508, G or J>0 199921, X natural 918738, centred 523801, empty 36160) depth 101 open 0 sec 5.1
+VERDICT CERTIFIED
+case R2 M 0.23341000000000001 box [0,0.5] [0,0.47599999999999998] [0.015625,1] [0,1] [0,1] [0,1] [0,1]
+boxes evaluated 2684927 certified 1342464 (F<=0 532, G or J>0 129237, X natural 642437, centred 532966, empty 37292) depth 101 open 0 sec 4.4
+VERDICT CERTIFIED
+case P1 M 0.23341000000000001 box [0,0.5] [0,0.47599999999999998] [0,3.16227766016838] [0,0.125] [0,7] [0,1] [0,1]
+boxes evaluated 15807091 certified 7903546 (F<=0 0, G or J>0 3971709, X natural 3563422, centred 368415, empty 0) depth 42 open 0 sec 18.7
+VERDICT CERTIFIED
+case P2 M 0.23341000000000001 box [0,0.5] [0,0.47599999999999998] [0,3.16227766016838] [0,0.125] [0,7] [0,1] [0,1]
+boxes evaluated 10904547 certified 5452274 (F<=0 0, G or J>0 2765815, X natural 2426742, centred 259717, empty 0) depth 35 open 0 sec 13.0
+VERDICT CERTIFIED
+case Q1 M 0.23341000000000001 box [0,0.5] [0,0.47599999999999998] [0,3.16227766016838] [0,1] [0,0.125] [0,7] [0,1]
+boxes evaluated 114033 certified 57017 (F<=0 0, G or J>0 34658, X natural 22359, centred 0, empty 0) depth 29 open 0 sec 0.0
+VERDICT CERTIFIED
+case Q2 M 0.23341000000000001 box [0,0.5] [0,0.47599999999999998] [0,3.16227766016838] [0,1] [0,0.125] [0,7] [0,1]
+boxes evaluated 59021 certified 29511 (F<=0 0, G or J>0 17067, X natural 12444, centred 0, empty 0) depth 28 open 0 sec 0.0
+VERDICT CERTIFIED
+case B1 M 0.23341000000000001 box [0.10000000000000001,0.5] [0.47599999999999998,0.5] [0.10000000000000001,0.5] [0.25,1] [0,1] [0,1] [0,1]
+boxes evaluated 2166391 certified 1083196 (F<=0 0, G or J>0 52711, X natural 563340, centred 458785, empty 8360) depth 57 open 0 sec 5.3
+VERDICT CERTIFIED
+case B2 M 0.23341000000000001 box [0.10000000000000001,0.5] [0.47599999999999998,0.5] [0.10000000000000001,0.5] [0.25,1] [0,1] [0,1] [0,1]
+boxes evaluated 2407441 certified 1203721 (F<=0 0, G or J>0 58385, X natural 641076, centred 497717, empty 6543) depth 57 open 0 sec 5.9
+VERDICT CERTIFIED
+case C1 M 0.23341000000000001 box [0.10000000000000001,0.5] [0.47599999999999998,0.5] [0.10000000000000001,0.5] [0,0.25] [0,2.2999999999999998] [0,1] [0,1]
+boxes evaluated 10701 certified 5351 (F<=0 0, G or J>0 1239, X natural 2874, centred 1230, empty 8) depth 30 open 0 sec 0.1
+VERDICT CERTIFIED
+case C2 M 0.23341000000000001 box [0.10000000000000001,0.5] [0.47599999999999998,0.5] [0.10000000000000001,0.5] [0,0.25] [0,2.2999999999999998] [0,1] [0,1]
+boxes evaluated 11151 certified 5576 (F<=0 0, G or J>0 1447, X natural 2933, centred 1190, empty 6) depth 31 open 0 sec 0.1
+VERDICT CERTIFIED

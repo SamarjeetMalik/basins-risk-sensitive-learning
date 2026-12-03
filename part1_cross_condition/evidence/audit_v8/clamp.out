@@ -1,0 +1,10 @@
+cert_m0 non-empty-label boxes: 127708
+  inf om = 0 (b_om clamp active, b_ku must supply the bound): 56929  inf u = 0 (b_ku clamp active): 1494  both (Bup invalid for points near 0): 0
+  inf p = 0 and inf u = 0, label 4 (ln B/Zbar clamp active): 0
+  p=1 edge, label 4: 27753  kappa.lo=0 label 4: 17541 smallest width ratio 0.00048828125
+  label-5 boxes by reason: om,u<=1/4: 3  z>=4: 6173
+cert_m025 non-empty-label boxes: 971574
+  inf om = 0 (b_om clamp active, b_ku must supply the bound): 237004  inf u = 0 (b_ku clamp active): 2005  both (Bup invalid for points near 0): 0
+  inf p = 0 and inf u = 0, label 4 (ln B/Zbar clamp active): 0
+  p=1 edge, label 4: 46740  kappa.lo=0 label 4: 29742 smallest width ratio 0.000244140625
+  label-5 boxes by reason: om,u<=1/4: 3  z>=4: 10381

@@ -1,0 +1,30 @@
+{'g': 0.417, 'rho': 0.602, 'eta': 0.871, 'tau': 0.457} base False full True full64 True {'p': 1.0343053173241852, 'alpha': 2.389115303332737, 'sigma': 0.6022661520938567, 'ell': 0.5930087390761548}
+{'g': 0.189, 'rho': 0.351, 'eta': 0.654, 'tau': 0.48} base False full True full64 True {'p': 1.024660912453761, 'alpha': 1.8279075899473964, 'sigma': 0.5555134689358217, 'ell': 0.7031828275351591}
+{'g': 0.343, 'rho': 0.772, 'eta': 0.852, 'tau': 0.484} base False full True full64 True {'p': 1.030441400304414, 'alpha': 1.7013324906095788, 'sigma': 0.38093001076009775, 'ell': 0.45146726862302483}
+{'g': 0.413, 'rho': 0.408, 'eta': 0.71, 'tau': 0.447} base False full True full64 True {'p': 1.0340715502555367, 'alpha': 1.905567805157583, 'sigma': 0.57321852734236, 'ell': 0.6747159090909091}
+{'g': 0.448, 'rho': 0.554, 'eta': 0.771, 'tau': 0.466} base False full True full64 True {'p': 1.036231884057971, 'alpha': 1.74661810655306, 'sigma': 0.5010474823371656, 'ell': 0.6113256113256113}
+{'g': 0.252, 'rho': 0.591, 'eta': 0.892, 'tau': 0.462} base False full False full64 True None
+{'g': 0.11, 'rho': 0.523, 'eta': 0.891, 'tau': 0.44} base False full True full64 True {'p': 1.0224719101123596, 'alpha': 1.649987124021684, 'sigma': 0.41511211260848696, 'ell': 0.6237688772160209}
+{'g': 0.465, 'rho': 0.403, 'eta': 0.728, 'tau': 0.453} base False full True full64 True {'p': 1.0373831775700935, 'alpha': 2.1313179842387284, 'sigma': 0.5988183511621809, 'ell': 0.6771204561653599}
+{'g': 0.495, 'rho': 0.391, 'eta': 0.713, 'tau': 0.496} base False full True full64 True {'p': 1.0396039603960396, 'alpha': 1.961454656053397, 'sigma': 0.5908784361737266, 'ell': 0.6829618979151689}
+{'g': 0.424, 'rho': 0.485, 'eta': 0.711, 'tau': 0.486} base False full True full64 True {'p': 1.0347222222222223, 'alpha': 1.6040083422236748, 'sigma': 0.4984669312476128, 'ell': 0.6397306397306397}
+{'g': 0.442, 'rho': 0.442, 'eta': 0.851, 'tau': 0.491} base False full False full64 False None
+{'g': 0.142, 'rho': 0.451, 'eta': 0.85, 'tau': 0.488} base False full False full64 False None
+{'g': 0.292, 'rho': 0.614, 'eta': 0.823, 'tau': 0.487} base False full True full64 True {'p': 1.0282485875706215, 'alpha': 1.7100359197649706, 'sigma': 0.4703184720116732, 'ell': 0.5885997521685254}
+{'g': 0.525, 'rho': 0.762, 'eta': 0.857, 'tau': 0.482} base False full True full64 True {'p': 1.0421052631578946, 'alpha': 1.7954045053768584, 'sigma': 0.44487428228669534, 'ell': 0.5391600454029511}
+{'g': 0.232, 'rho': 0.5, 'eta': 0.832, 'tau': 0.481} base False full False full64 False None
+{'g': 0.336, 'rho': 0.496, 'eta': 0.816, 'tau': 0.452} base False full True full64 True {'p': 1.0301204819277108, 'alpha': 2.2080236551164862, 'sigma': 0.6377858414077239, 'ell': 0.6677807486631016}
+{'g': 0.237, 'rho': 0.481, 'eta': 0.862, 'tau': 0.5} base False full False full64 False None
+{'g': 0.465, 'rho': 0.44, 'eta': 0.758, 'tau': 0.431} base False full True full64 True {'p': 1.0373831775700935, 'alpha': 2.279063287135809, 'sigma': 0.5927330483474464, 'ell': 0.5555555555555556}
+{'g': 0.364, 'rho': 0.546, 'eta': 0.799, 'tau': 0.474} base False full True full64 True {'p': 1.0314465408805031, 'alpha': 2.0899624355734625, 'sigma': 0.5511461910680058, 'ell': 0.6144890038809832}
+{'g': 0.339, 'rho': 0.539, 'eta': 0.874, 'tau': 0.386} base False full True full64 True {'p': 1.0302571860816945, 'alpha': 2.7400728590697274, 'sigma': 0.5968554103670207, 'ell': 0.5198180636777128}
+{'g': 0.277, 'rho': 0.523, 'eta': 0.837, 'tau': 0.435} base False full True full64 True {'p': 1.0276625172890732, 'alpha': 2.0743423969582238, 'sigma': 0.5696578038080098, 'ell': 0.6237688772160209}
+{'g': 0.294, 'rho': 0.538, 'eta': 0.868, 'tau': 0.445} base False full False full64 True None
+{'g': 0.642, 'rho': 0.631, 'eta': 0.875, 'tau': 0.486} base False full True full64 True {'p': 1.0558659217877095, 'alpha': 2.1335158690298783, 'sigma': 0.5873811993330068, 'ell': 0.5824647455548743}
+{'g': 0.447, 'rho': 0.537, 'eta': 0.764, 'tau': 0.483} base False full True full64 True {'p': 1.0361663652802893, 'alpha': 1.651007818524696, 'sigma': 0.5191679153773263, 'ell': 0.6499674690956408}
+{'g': 0.643, 'rho': 0.511, 'eta': 0.898, 'tau': 0.452} base False full True full64 True {'p': 1.0560224089635855, 'alpha': 2.8376999503892155, 'sigma': 0.829509210334658, 'ell': 0.6287227001985439}
+{'g': 0.489, 'rho': 0.501, 'eta': 0.834, 'tau': 0.415} base False full True full64 True {'p': 1.0391389432485323, 'alpha': 2.534999176797047, 'sigma': 0.6502376762306694, 'ell': 0.5329780146568954}
+{'g': 0.376, 'rho': 0.673, 'eta': 0.876, 'tau': 0.487} base False full True full64 True {'p': 1.0320512820512822, 'alpha': 1.8915787090857141, 'sigma': 0.5216386440424944, 'ell': 0.597130902570233}
+{'g': 0.515, 'rho': 0.531, 'eta': 0.874, 'tau': 0.463} base False full True full64 True {'p': 1.041237113402062, 'alpha': 3.1923759281567112, 'sigma': 0.7614785892101857, 'ell': 0.5225342913128674}
+{'g': 0.179, 'rho': 0.485, 'eta': 0.746, 'tau': 0.491} base False full True full64 True {'p': 1.0243605359317904, 'alpha': 1.5999634260587878, 'sigma': 0.44446617548290357, 'ell': 0.6397306397306397}
+SUMMARY 29 base 0 full 23 full N64/M160 25

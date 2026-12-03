@@ -1,0 +1,26 @@
+min of B on z = i/20000, i = 1..20000: 0.25
+T changes direction near z = [0.42345, 0.9773] (grid scan)
+fold: z = 0.4234374563, tau = 0.4547387327
+fold: z = 0.9773244427, tau = 0.2994487156
+  T(1 - 1e-3) = 0.299951196745886
+  T(1 - 1e-6) = 0.2999999500012
+  T(1 - 1e-9) = 0.29999999995
+  T(1 - 1e-12) = 0.29999999999995
+T(1) = 0.3; exact: g(1,1) = 0 gives tau = (eta - (1+C) rho)/eta = 3/10
+T'(1) = 0.05 (one-sided; positive, so the upper stable branch meets z = 1 at tau = 3/10 without turning)
+T < 0 for grid z below 0.1076, so tau = 0 has the single equilibrium z = 0.1075712
+Equilibria at sample values (bisection on each monotone piece of T), with Jacobian eigenvalues in the directions (1,1) and (1,-1):
+  tau = 0      0.1075712 stable (-0.0115, -0.0252)
+  tau = .25    0.1836242 stable (-0.0126, -0.0304)
+  tau = .2994  0.2087324 stable (-0.0124, -0.0315)
+  tau = .2995  0.2087892 stable (-0.0124, -0.0315); 0.9701716 saddle (5.21e-6, -0.000368); 0.9843697 stable (-1.49e-6, -0.000102)
+  tau = .2998  0.2089596 stable (-0.0124, -0.0315); 0.958388 saddle (2.57e-5, -0.00071); 0.9955252 stable (-3.31e-7, -8.4e-6)
+  tau = .3     0.2090733 stable (-0.0124, -0.0315); 0.9534954 saddle (3.96e-5, -0.000883)
+  tau = .301   0.2096437 stable (-0.0124, -0.0315); 0.9367795 saddle (0.000117, -0.00161)
+  tau = .32    0.2210391 stable (-0.0122, -0.032); 0.820318 saddle (0.00252, -0.0111)
+  tau = .36    0.2493581 stable (-0.0115, -0.033); 0.6994157 saddle (0.00776, -0.0243)
+  tau = .40    0.2870565 stable (-0.00999, -0.0341); 0.6079949 saddle (0.00991, -0.032)
+  tau = .44    0.3493041 stable (-0.00611, -0.0355); 0.5085911 saddle (0.00665, -0.0361)
+  tau = .4547  0.4194225 stable (-0.000347, -0.0365); 0.4274798 saddle (0.000349, -0.0365)
+  tau = .4548  no interior equilibrium
+the T' rule and the Jacobian agree at every point listed

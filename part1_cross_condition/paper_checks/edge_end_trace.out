@@ -1,0 +1,85 @@
+== prelec par=0.6278726996154258 rho=0.5390 eta=0.7624 tau=0.3372 G=2.9289 ; zeros [(0.93702, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.0870096, 'down'), (0.607574, 'up')]
+   backward branch end: (0.607574, 0.999999994525) after time 1e+09; monotone True; min X along branch 0.5509
+     start (0.0435048, 1-1e-03) left of edge zero 0.08701 -> (0,0) (t=1.08e+03)
+     start (0.0435048, 1-1e-06) left of edge zero 0.08701 -> (0,0) (t=1.29e+06)
+     start (0.130514, 1-1e-03) right of edge zero 0.08701 -> (0,0) (t=1.32e+03)
+     start (0.130514, 1-1e-06) right of edge zero 0.08701 -> (0,0) (t=1.29e+06)
+     start (0.574629, 1-1e-03) left of edge zero 0.6076 -> (0,0) (t=1.75e+03)
+     start (0.574629, 1-1e-06) left of edge zero 0.6076 -> (0,0) (t=1.29e+06)
+     start (0.640518, 1-1e-03) right of edge zero 0.6076 -> (1,1) (t=902)
+     start (0.640518, 1-1e-06) right of edge zero 0.6076 -> (1,1) (t=855)
+== prelec par=0.8552724861551513 rho=0.6363 eta=0.2733 tau=0.0576 G=2.3989 ; zeros [(0.7055, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.00078265, 'up')]
+   backward branch end: (0.00078265, 0.999999999762) after time 1e+09; monotone True; min X along branch 1.204
+     start (0.000391325, 1-1e-03) left of edge zero 0.0007827 -> (0,0) (t=446)
+     start (0.000391325, 1-1e-06) left of edge zero 0.0007827 -> (0,0) (t=9.61e+04)
+     start (0.00117398, 1-1e-03) right of edge zero 0.0007827 -> (0,0) (t=470)
+     start (0.00117398, 1-1e-06) right of edge zero 0.0007827 -> (1,1) (t=8.04e+03)
+== prelec par=0.41183274276152365 rho=0.7006 eta=0.4874 tau=0.2344 G=2.3920 ; zeros [(0.67531, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.0385022, 'up')]
+   backward branch end: (0.0385022, 0.999999999013) after time 1e+09; monotone True; min X along branch 0.6435
+     start (0.0192511, 1-1e-03) left of edge zero 0.0385 -> (0,0) (t=533)
+     start (0.0192511, 1-1e-06) left of edge zero 0.0385 -> (0,0) (t=4.26e+03)
+     start (0.0577533, 1-1e-03) right of edge zero 0.0385 -> (1,1) (t=260)
+     start (0.0577533, 1-1e-06) right of edge zero 0.0385 -> (1,1) (t=254)
+== mix par=(0.5788670164104304, 0.13398928301416976) rho=0.5849 eta=0.6112 tau=0.1886 G=2.7462 ; zeros [(0.90304, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.170134, 'up')]
+   backward branch end: (0.170134, 0.999999998578) after time 1e+09; monotone True; min X along branch 0.5681
+     start (0.0850669, 1-1e-03) left of edge zero 0.1701 -> (0,0) (t=408)
+     start (0.0850669, 1-1e-06) left of edge zero 0.1701 -> (0,0) (t=2.28e+03)
+     start (0.255201, 1-1e-03) right of edge zero 0.1701 -> (1,1) (t=417)
+     start (0.255201, 1-1e-06) right of edge zero 0.1701 -> (1,1) (t=411)
+== prelec par=0.5378274748825587 rho=0.5556 eta=0.8062 tau=0.0261 G=3.1089 ; zeros [(0.99556, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.983051, 'up')]
+   backward branch end: (0.983052, 0.999999875566) after time 1e+09; monotone True; min X along branch 0.7336
+     start (0.981801, 1-1e-03) left of edge zero 0.9831 -> (0,0) (t=1.51e+04)
+     start (0.981801, 1-1e-06) left of edge zero 0.9831 -> (0,0) (t=7.77e+04)
+     start (0.984302, 1-1e-03) right of edge zero 0.9831 -> (0,0) (t=2.73e+04)
+     start (0.984302, 1-1e-06) right of edge zero 0.9831 -> (1,1) (t=8.52e+04)
+== prelec par=0.5397927632293729 rho=0.6217 eta=0.4427 tau=0.0072 G=2.5999 ; zeros [(0.78583, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.101979, 'up')]
+   backward branch end: (0.101979, 0.999999998808) after time 1e+09; monotone True; min X along branch 0.662
+     start (0.0509893, 1-1e-03) left of edge zero 0.102 -> (0,0) (t=480)
+     start (0.0509893, 1-1e-06) left of edge zero 0.102 -> (0,0) (t=4.55e+03)
+     start (0.152968, 1-1e-03) right of edge zero 0.102 -> (1,1) (t=160)
+     start (0.152968, 1-1e-06) right of edge zero 0.102 -> (1,1) (t=158)
+== prelec par=0.42904619016064366 rho=0.7504 eta=0.5753 tau=0.1851 G=2.6378 ; zeros [(0.59033, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.000371962, 'up')]
+   backward branch end: (0.000371963, 0.999999999969) after time 1e+09; monotone True; min X along branch 0.7785
+     start (0.000185981, 1-1e-03) left of edge zero 0.000372 -> (0,0) (t=259)
+     start (0.000185981, 1-1e-06) left of edge zero 0.000372 -> (0,0) (t=7.12e+03)
+     start (0.000557944, 1-1e-03) right of edge zero 0.000372 -> (0,0) (t=271)
+     start (0.000557944, 1-1e-06) right of edge zero 0.000372 -> (1,1) (t=4.05e+03)
+== prelec par=0.524436404256472 rho=0.5541 eta=0.9074 tau=0.2111 G=3.0335 ; zeros [(0.98392, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.00877073, 'down'), (0.946307, 'up')]
+   backward branch end: (0.946307, 0.999999949162) after time 1e+09; monotone True; min X along branch 0.6204
+     start (0.00438537, 1-1e-03) left of edge zero 0.008771 -> (0,0) (t=280)
+     start (0.00438537, 1-1e-06) left of edge zero 0.008771 -> (0,0) (t=2.88e+05)
+     start (0.0131561, 1-1e-03) right of edge zero 0.008771 -> (0,0) (t=399)
+     start (0.0131561, 1-1e-06) right of edge zero 0.008771 -> (0,0) (t=2.88e+05)
+     start (0.942546, 1-1e-03) left of edge zero 0.9463 -> (0,0) (t=2.91e+03)
+     start (0.942546, 1-1e-06) left of edge zero 0.9463 -> (0,0) (t=2.91e+05)
+     start (0.950068, 1-1e-03) right of edge zero 0.9463 -> (1,1) (t=9.71e+03)
+     start (0.950068, 1-1e-06) right of edge zero 0.9463 -> (1,1) (t=7.68e+03)
+== prelec par=0.7250529723487589 rho=0.5308 eta=0.2593 tau=0.1206 G=2.7670 ; zeros [(0.84086, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.0435829, 'up')]
+   backward branch end: (0.0435829, 0.999999999283) after time 1e+09; monotone True; min X along branch 0.8643
+     start (0.0217914, 1-1e-03) left of edge zero 0.04358 -> (0,0) (t=518)
+     start (0.0217914, 1-1e-06) left of edge zero 0.04358 -> (0,0) (t=1.8e+04)
+     start (0.0653743, 1-1e-03) right of edge zero 0.04358 -> (1,1) (t=378)
+     start (0.0653743, 1-1e-06) right of edge zero 0.04358 -> (1,1) (t=368)
+== prelec par=0.5984681805049298 rho=0.5642 eta=0.6717 tau=0.2020 G=2.8280 ; zeros [(0.90497, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.370565, 'up')]
+   backward branch end: (0.370565, 0.999999997165) after time 1e+09; monotone True; min X along branch 0.6473
+     start (0.185283, 1-1e-03) left of edge zero 0.3706 -> (0,0) (t=1.02e+03)
+     start (0.185283, 1-1e-06) left of edge zero 0.3706 -> (0,0) (t=1.91e+04)
+     start (0.555848, 1-1e-03) right of edge zero 0.3706 -> (1,1) (t=291)
+     start (0.555848, 1-1e-06) right of edge zero 0.3706 -> (1,1) (t=285)
+== mix par=(0.6238260370156932, 0.2021541098065472) rho=0.7059 eta=0.8255 tau=0.2288 G=2.4053 ; zeros [(0.83158, '-+')] ; D>0 near 0: False near 1: True
+   edge zeros of g(.,1) with D(sqrt q)<0, q<s: [(0.146559, 'up')]
+   backward branch end: (0.146559, 0.999999998716) after time 1e+09; monotone True; min X along branch 0.6086
+     start (0.0732794, 1-1e-03) left of edge zero 0.1466 -> (0,0) (t=339)
+     start (0.0732794, 1-1e-06) left of edge zero 0.1466 -> (0,0) (t=2.37e+03)
+     start (0.219838, 1-1e-03) right of edge zero 0.1466 -> (1,1) (t=181)
+     start (0.219838, 1-1e-06) right of edge zero 0.1466 -> (1,1) (t=179)

@@ -1,0 +1,4 @@
+SR boxes 47 checked 47 not re-proved 0 labels [0, 0, 47] pieces proved by formula {}
+SZ boxes 525 checked 525 not re-proved 0 labels [0, 0, 525] pieces proved by formula {}
+T2 boxes 3372 checked 3372 not re-proved 0 labels [0, 0, 3333, 0, 0, 39] pieces proved by formula {}
+UQ boxes 190483 checked 190483 not re-proved 0 labels [0, 0, 28116, 154002, 0, 8365] pieces proved by formula {'ratio': 154142, 'apart': 27976}

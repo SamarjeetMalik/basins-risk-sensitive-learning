@@ -1,0 +1,4 @@
+1. symmetric equilibria: 600 | with D' >= 0: 497 | smallest X(s,s) among those: 0.05316
+2. edge points: 120 | largest relative jump at y = 1: 7.8e-10 | largest relative difference between the slope and X: 4.19e-17
+3. evaluations: 506716 | smallest ratio to gamma(1+gamma)/3: 1.01669620813077 | at 40 digits: 1.01669621 | (gamma, tau, eta, rho, s, x, y) = ['0.49974', '0.49992', '0.99908', '0.50128', '0.96761', '0.0012112', '0.001335']
+failures: []

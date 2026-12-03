@@ -1,0 +1,99 @@
+R_tau from dJ/dx = 0 on the diagonal
+R_tau prime = s^-2g rho^-g G
+X/gamma formula (Xs) against J
+D = gamma rho^g z^2g (C - R)
+Q c - QxQy = varrho
+form (Tk)
+Q1 <= 1
+(nsum)
+(nsum) second form
+(low)
+coopmargin (a)
+(Flow) first
+coopmargin (b)
+coopmargin (c)
+(Flow) second
+terms (a) T3
+terms (a) T2
+terms (a) T1
+terms (b) first
+terms (b) identity
+terms (c)
+terms (b) second
+terms (c) with e_B > 0
+2 rho^g R prime = 2 tau Phi1 + (1-2tau) Phi2
+nearK step 1
+nearK step 2 (Lambda decreases)
+nearK step 3: Lambda1 > 0.26
+nearK step 3: Lambda2 > 1.3
+nearK displayed expansion of Phi1
+nearK displayed expansion of Phi2
+nearK step 1: n1 + n3^+
+nearK step 1: first term
+nearK step 1: second term
+nearK step 1: P1 part
+nearK step 1: P3 part
+nearK step 1: first two terms of Phi2
+nearK step 1: third term of Phi2
+nearK substitution 1
+nearK substitution 2
+nearK expansion of Phi1 against a difference quotient
+nearK expansion of Phi2 against a difference quotient
+(unitsone) F
+(unitsone) G
+(unitsone) X
+(unitsone) Q_k, P_k, n_k
+kappa-polynomials p1
+kappa-polynomials p2
+kappa-polynomials z1
+kappa-polynomials m1
+kappa-polynomials m2
+kappa-polynomials N1
+kappa-polynomials N2
+(W0) two forms
+(pcoord)
+Lemma Wlow
+Wlow p1 group is exact
+Wlow p2 group is exact
+p3 >= kappa/16 (10^-290 paragraph)
+p s^2 + (1-p) u^2 >= 0.06
+nearone at sampled points with f > 0 >= g: W > kappa/4
+Lemma farone
+Lemma Wlow, full stated range
+dp_k/du, units of kappa eta
+dp_k/du, units of eta
+finite zeros: F(0) = 1 - tau eta
+finite zeros: P_3 = 0 at s_0
+finite zeros: delta_0 = i sqrt(rho) s_0
+finite zeros: P_2 and P_1 at s_0
+finite zeros: n_3 at s_0
+finite zeros: n_3, P_1 and P_2 are non-zero at s_0
+(unitseta) F
+(unitseta) G
+(unitseta) X
+(Gform)
+corner coordinates
+N1 formula for E_a
+N1 formula for E_b
+K formula for G_a
+K formula for G_b
+Lemma far (eta units)
+last test gives X/gamma > kappa/4
+(Gell)
+Q_k = l^2 z_k
+(Xell) without the C term
+Q_k = H zhat_k
+(twoterm) without the C term
+(twocase)
+gamma 2^(kappa/gamma) > 70 at 3/32
+0.12*0.92 - 0.44/6.4 - 1e-14 > 0.041
+0.9 - 1.65/2 >= 0.075
+0.74^2 > 1/2 + 1/29
+0.0345 > 1/29
+double(3.163)^2 > 10.001
+10.001 > 1/double(0.1)
+1 - gamma-bar < 0.0509
+corner of (K) fits: kappa/4 + kappa^2/16 < b0^2
+box total
+rows of the run table add up
+rows of the region table add up

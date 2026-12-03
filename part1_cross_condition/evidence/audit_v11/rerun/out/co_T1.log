@@ -1,0 +1,3 @@
+CO run co_T1: case T1 box lo=[0.0, 0.0, 0.08, 0.0, 0.0] hi=[0.09375, 0.5, 1.0, 0.1, 1.0] maxboxes=600000000 margin=0.03125
+  93948 evaluations, depth 25, certified: empty 855, F<=0 0, NS 12567, X>margin 0; OPEN 0 boxes, volume fraction 0.000e+00, 0.3s
+CO VERDICT CERTIFIED: open boxes 0

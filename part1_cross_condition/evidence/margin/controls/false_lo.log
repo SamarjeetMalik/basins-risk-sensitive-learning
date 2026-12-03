@@ -1,0 +1,4 @@
+LO run false_lo: case B1 box lo=[0.12, 0.1, 0.08, 0.1, 0.0, 0.0, 0.0] hi=[0.15, 0.5, 1.0, 0.5, 1.0, 1.0, 1.0] maxboxes=30000000 margin=0.05
+  29833141 evaluations, depth 147, certified: empty 7532, F<=0 534074, NS 266512, X>margin 2293343; OPEN 240000 boxes, volume fraction 1.907e-02, 179.1s
+     hull of open: [0.12,0.15]  [0.1,0.5]  [0.08,1]  [0.1,0.5]  [0.4062,1]  [0,1]  [0,1]
+LO VERDICT NOT CERTIFIED: open boxes 240000

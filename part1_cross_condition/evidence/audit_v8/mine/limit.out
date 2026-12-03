@@ -1,0 +1,8 @@
+limit formula min 0.583498461377 at U 0.59476701 1/U 1.6813306
+in units of sqrt(rho): min over c=kappa/sqrt(rho) is 0.40138607 at c = 0.614249 ; at c=1: 0.653426  c=1.2: 0.919952
+kappa 1e-4 c 0.61425 X(1,s)/(S gamma sqrt rho) at the fold: 0.40207848  /kappa: 0.65458506
+kappa 1e-4 c 1.0 X(1,s)/(S gamma sqrt rho) at the fold: 0.65409042  /kappa: 0.65409042
+kappa 1e-8 c 0.61425 X(1,s)/(S gamma sqrt rho) at the fold: 0.40138622  /kappa: 0.65345806
+kappa 1e-8 c 1.0 X(1,s)/(S gamma sqrt rho) at the fold: 0.65342654  /kappa: 0.65342654
+kappa 1e-16 c 0.61425 X(1,s)/(S gamma sqrt rho) at the fold: 0.40488599  /kappa: 0.65915571
+kappa 1e-16 c 1.0 X(1,s)/(S gamma sqrt rho) at the fold: 0.66045114  /kappa: 0.66045114

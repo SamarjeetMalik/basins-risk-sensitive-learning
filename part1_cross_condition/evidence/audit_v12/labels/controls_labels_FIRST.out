@@ -1,0 +1,42 @@
+sh_UQ | untouched:  filling EXACT (190483 leaves) sec 0.0 | deleted:  filling FAILED (93270 leaves) sec 0.0 | shrunk:  filling FAILED (93272 leaves) sec 0.0 | duplicated:  filling FAILED (93277 leaves) sec 0.0
+   300 boxes with label 2 given label 5:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 3 given label 5:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 3 given label 2:  checked 300 re-proved 37 FAILED 263 
+   300 boxes with label 5 given label 2:  checked 300 re-proved 300 FAILED 0 
+sh_P1 | untouched:  filling EXACT (128773 leaves) sec 0.0 | deleted:  filling FAILED (13562 leaves) sec 0.0 | shrunk:  filling FAILED (13563 leaves) sec 0.0 | duplicated:  filling FAILED (13564 leaves) sec 0.0
+   300 boxes with label 2 given label 5:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 2 given label 1:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 2 given label 6:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 2 given label 4:  checked 300 re-proved 293 FAILED 7 
+   300 boxes with label 4 given label 5:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 4 given label 1:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 4 given label 6:  checked 300 re-proved 3 FAILED 297 
+   300 boxes with label 4 given label 2:  checked 300 re-proved 275 FAILED 25 
+sh_Q1 | untouched:  filling EXACT (9348 leaves) sec 0.0 | deleted:  filling FAILED (4142 leaves) sec 0.0 | shrunk:  filling FAILED (4175 leaves) sec 0.0 | duplicated:  filling FAILED (4175 leaves) sec 0.0
+   300 boxes with label 2 given label 5:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 2 given label 1:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 2 given label 6:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 2 given label 4:  checked 300 re-proved 227 FAILED 73 
+   300 boxes with label 4 given label 5:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 4 given label 1:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 4 given label 6:  checked 300 re-proved 2 FAILED 298 
+   300 boxes with label 4 given label 2:  checked 300 re-proved 275 FAILED 25 
+sh_L1 | untouched:  filling EXACT (2206 leaves) sec 0.0 | deleted:  filling FAILED (1051 leaves) sec 0.0 | shrunk:  filling FAILED (1052 leaves) sec 0.0 | duplicated:  filling FAILED (1059 leaves) sec 0.0
+   237 boxes with label 2 given label 5:  checked 237 re-proved 0 FAILED 237 
+   237 boxes with label 2 given label 1:  checked 237 re-proved 0 FAILED 237 
+   237 boxes with label 2 given label 6:  checked 237 re-proved 18 FAILED 219 
+   237 boxes with label 2 given label 4:  checked 237 re-proved 216 FAILED 21 
+   300 boxes with label 4 given label 5:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 4 given label 1:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 4 given label 6:  checked 300 re-proved 45 FAILED 255 
+   300 boxes with label 4 given label 2:  checked 300 re-proved 48 FAILED 252 
+sh_T1 | untouched:  filling EXACT (310081 leaves) sec 0.1 | deleted:  filling FAILED (297821 leaves) sec 0.1 | shrunk:  filling FAILED (297822 leaves) sec 0.1 | duplicated:  filling FAILED (297823 leaves) sec 0.1
+   300 boxes with label 2 given label 5:  checked 300 re-proved 2 FAILED 298 
+   300 boxes with label 5 given label 2:  checked 300 re-proved 300 FAILED 0 
+lo_C1 | untouched:  filling EXACT (546 leaves) sec 0.0 | deleted:  filling FAILED (125 leaves) sec 0.0 | shrunk:  filling FAILED (125 leaves) sec 0.0 | duplicated:  filling FAILED (125 leaves) sec 0.0
+   194 boxes with label 2 given label 5:  checked 194 re-proved 0 FAILED 194 
+   194 boxes with label 2 given label 1:  checked 194 re-proved 0 FAILED 194 
+   194 boxes with label 2 given label 4:  checked 194 re-proved 175 FAILED 19 
+   300 boxes with label 4 given label 5:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 4 given label 1:  checked 300 re-proved 0 FAILED 300 
+   300 boxes with label 4 given label 2:  checked 300 re-proved 202 FAILED 98 

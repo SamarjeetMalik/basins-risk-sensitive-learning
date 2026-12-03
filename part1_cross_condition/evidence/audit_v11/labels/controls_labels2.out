@@ -1,0 +1,24 @@
+== relabel sample (up to 400 boxes per run, wrong labels only) as 5
+co_P1 313 boxes: direct 0, after cutting 16 (19103 cuts, deepest 61), used F_R<=0 in 0, FAILED 297 0.0s
+co_Q1 340 boxes: direct 0, after cutting 0 (21080 cuts, deepest 61), used F_R<=0 in 0, FAILED 340 0.0s
+hi_C1 400 boxes: direct 0, after cutting 0 (24800 cuts, deepest 61), used F_R<=0 in 0, FAILED 400 0.0s
+hi_K 267 boxes: direct 0, after cutting 5 (17645 cuts, deepest 61), used F_R<=0 in 0, FAILED 262 0.2s
+lo_C1 399 boxes: direct 0, after cutting 0 (24738 cuts, deepest 61), used F_R<=0 in 0, FAILED 399 0.0s
+lo_N6 96 boxes: direct 0, after cutting 0 (5952 cuts, deepest 61), used F_R<=0 in 0, FAILED 96 0.0s
+files 6 boxes 1815 FAILED 1794
+== relabel sample (up to 400 boxes per run, wrong labels only) as 2
+co_P1 325 boxes: direct 113, after cutting 144 (936084 cuts, deepest 61), used F_R<=0 in 120, FAILED 68 26.6s
+co_Q1 275 boxes: direct 84, after cutting 168 (587855 cuts, deepest 61), used F_R<=0 in 0, FAILED 23 16.3s
+hi_C1 225 boxes: direct 25, after cutting 119 (10012 cuts, deepest 61), used F_R<=0 in 0, FAILED 81 0.3s
+hi_K 133 boxes: direct 133, after cutting 0 (0 cuts, deepest 0), used F_R<=0 in 0, FAILED 0 0.0s
+lo_C1 230 boxes: direct 24, after cutting 181 (75070 cuts, deepest 61), used F_R<=0 in 0, FAILED 25 2.2s
+lo_N6 0 boxes: direct 0, after cutting 0 (0 cuts, deepest 0), used F_R<=0 in 0, FAILED 0 0.0s
+files 6 boxes 1188 FAILED 197
+== relabel sample (up to 400 boxes per run, wrong labels only) as 4
+co_P1 162 boxes: direct 113, after cutting 49 (6372 cuts, deepest 31), used F_R<=0 in 0, FAILED 0 0.4s
+co_Q1 185 boxes: direct 95, after cutting 90 (2504 cuts, deepest 25), used F_R<=0 in 0, FAILED 0 0.1s
+hi_C1 175 boxes: direct 83, after cutting 68 (17320 cuts, deepest 61), used F_R<=0 in 0, FAILED 24 1.1s
+hi_K 400 boxes: direct 133, after cutting 5 (17645 cuts, deepest 61), used F_R<=0 in 0, FAILED 262 0.2s
+lo_C1 171 boxes: direct 56, after cutting 107 (168226 cuts, deepest 61), used F_R<=0 in 0, FAILED 8 10.4s
+lo_N6 96 boxes: direct 0, after cutting 0 (5952 cuts, deepest 61), used F_R<=0 in 0, FAILED 96 0.0s
+files 6 boxes 1189 FAILED 390

@@ -1,0 +1,13 @@
+== 1. g = dJ/dx and X = dg/dy against 40-digit finite differences
+   worst relative error over 60 random (model, point) pairs: 2.46e-22
+== 2. agreement with multisaddle_check.grad1 / cross (power weighting)
+   worst relative difference over 2000 points: 4.33e-16
+== 3. two-sided comparison: sign(x g(x,y) - D(sqrt(xy))) == sign(y-x)
+   power, C in [-3,0]     points  12000  violations 0  min of (xg-D)/(y-x): 6.572e-04
+   power, C in [0,3]      points  12000  violations 0  min of (xg-D)/(y-x): 9.324e-04
+   prelec, G-1 < lam L    points  12000  violations 0  min of (xg-D)/(y-x): 8.670e-03
+   prelec, G-1 > lam L    points  12000  violations 0  min of (xg-D)/(y-x): 9.175e-03
+== 4. Newton search for asymmetric interior stationary points, power weighting, C <= 0
+   parameter sets 1500, converged interior roots 468, asymmetric 0
+== 5. z^2(beta-alpha) - z g(z,z) > 0 on the diagonal (40 digits, alpha by difference)
+   min over 400 diagonal points of (beta-alpha) - g/z: 1.781e-01  (must be > 0)

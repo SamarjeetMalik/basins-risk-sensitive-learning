@@ -1,0 +1,5 @@
+R1 near boxes 1500 seed 8 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 78, 'code': 732, 'bad': 0, 'gwid': 0, 'mv': 8022, 'codes': {3: 249, 1: 66, 4: 243, 2: 135, 5: 39}, 'xtest': 302}
+R2 near boxes 1500 seed 8 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 106, 'code': 732, 'bad': 0, 'gwid': 0, 'mv': 7992, 'codes': {3: 264, 1: 66, 4: 228, 2: 135, 5: 39}, 'xtest': 302}
+P1 near boxes 1500 seed 8 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 46, 'code': 4293, 'bad': 0, 'codes': {3: 2562, 2: 1572, 4: 159}, 'gwid': 0, 'mv': 732, 'xtest': 144}
+B1 near boxes 1500 seed 8 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 102, 'code': 2436, 'bad': 0, 'gwid': 0, 'mv': 7986, 'codes': {4: 1929, 3: 354, 2: 120, 5: 33}, 'xtest': 1763}
+C1 near boxes 1500 seed 8 {'pt': 4500, 'nat': 36000, 'grad': 18000, 'const': 30, 'code': 4491, 'bad': 0, 'codes': {3: 4353, 2: 105, 5: 33}, 'gwid': 0, 'xtest': 4306, 'mv': 18}

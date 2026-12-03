@@ -1,0 +1,10 @@
+C1 cusp X>0            ok=True  boxes=1  info=(1.590017506445602, 0.41798008378927115)
+C2 corner g<0          ok=True  boxes=1  info=(2.135415650406262, 1.22948168430625)
+C3a tiny x             ok=True  boxes=1  info=-59.91377387032779
+C3b S strip g<0        ok=True  boxes=64  info=None
+C5a X>0                ok=True  boxes=25  info=None
+C5b X>0                ok=True  boxes=19  info=None
+ctrl X>0 inside S      ok=False  boxes=67  info=((mpf('0.00084917968750000011'), mpf('0.00085304687500000007')), (mpf('0.59999999999999998'), mpf('0.60234374999999996')))
+ctrl g<0 in cusp       ok=False  boxes=17  info=((mpf('0.0019999694824218749'), mpf('0.002')), (mpf('0.99992499999999995'), mpf('0.99995000000000001')))
+total boxes 111 time 0s
+CERTIFIED

@@ -1,0 +1,2 @@
+psi formula max error 3.56e-47 ; tests {'c': 19096, 'far': 0, 'u7': 25836, 'amgm': 49953} ; violations {'c': 0, 'far': 0, 'u7': 0, 'amgm': 0} ; smallest X/(S gamma) / (gamma (1+gamma)/3): 1.00078
+gamma (1+gamma)/3 at 0.47: 0.2303

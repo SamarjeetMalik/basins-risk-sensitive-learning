@@ -1,0 +1,1 @@
+command: python -I -B as_run_co/sweep.py 3

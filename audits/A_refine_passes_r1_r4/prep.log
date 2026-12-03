@@ -1,0 +1,9 @@
+union keys ['certified']
+union entries 956076 2s
+main certified 18743 failed 24674 2s
+r1 certified 40833 failed 87121 3s
+r2 certified 115515 failed 173253 3s
+r3 certified 106698 failed 490683 4s
+r4 certified 674287 failed 842289 8s
+concatenation length 956076 union 956076 entry mismatches 0 choice keys {'M', 'N', 'p', 'alpha', 'ell', 'sigma'}
+saved (956076, 14)

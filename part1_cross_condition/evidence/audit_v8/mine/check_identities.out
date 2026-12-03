@@ -1,0 +1,4 @@
+polynomial identities: {'A_eta': True, 'B': True, 'Q_d': True, 'm1': True, 'm2': True, 'm3': True, 'Q3': True, 'Q2': True, 'Q1': True, 'A_u': True, 'Q_u': True, 'B_u': True, 'M1_u': True, 'V_u': True, '(u-eos)_u': True, 'rho-eta^2': True, 'A=A0+k a1': True, 'Q': True, 'Z1': True, 'M1': True, 'V': True, 'Au=2+k al1': True, 'Qu=1+k be1': True, 'N1': True, 'N2': True, 'Zbar-Z3 = o(s-xy)': True, 'Z1-Z2': True}
+ALL True
+13821 points; eq:unitsone against the definition of J (finite difference at 150 digits for R_tau'): max rel err F,X 2.61e-71  G 1.83e-60
+Lemma Wlow group/inequality violations {'g1': 0, 'g2': 0, 'g3': 0, 'g4': 0, 'low': 0} smallest slack 2.0892e-23

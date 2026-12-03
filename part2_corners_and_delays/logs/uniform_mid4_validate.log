@@ -1,0 +1,6 @@
+configs 150 violations 0 outside old hyp 37 p!=2 147
+cfg g=0.844 rho=0.689 eta=0.330 tau=0.025 C=-0.0113 p=1.25 oldhyp-out=False  separatrix x at y=1-1e-3,1e-4: ['4.71e-03', '6.22e-04']
+cfg g=0.832 rho=0.662 eta=0.596 tau=0.177 C=-0.0044 p=1.25 oldhyp-out=False  separatrix x at y=1-1e-3,1e-4: ['6.32e-03', '6.40e-04']
+cfg g=0.832 rho=0.766 eta=0.265 tau=0.023 C=-0.0129 p=1.25 oldhyp-out=False  separatrix x at y=1-1e-3,1e-4: ['3.50e-03', '4.79e-04']
+cfg g=0.325 rho=0.718 eta=0.019 tau=0.117 C=-0.0349 p=1.25 oldhyp-out=False  separatrix x at y=1-1e-3,1e-4: ['3.03e-03', '5.95e-04']
+cfg g=0.906 rho=0.949 eta=0.729 tau=0.192 C=-0.0401 p=1.25 oldhyp-out=False  separatrix x at y=1-1e-3,1e-4: ['3.28e-03', '3.50e-04']

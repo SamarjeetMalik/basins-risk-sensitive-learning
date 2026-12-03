@@ -1,0 +1,23 @@
+== example of the introduction (gamma=1/4, rho=1/2, eta=1, C=0.4)
+  tau=0.0000  zeros of D: [0.10757]   D near 1: -
+  tau=0.2500  zeros of D: [0.18362]   D near 1: -
+  tau=0.2994  zeros of D: [0.20873]   D near 1: -
+  tau=0.2995  zeros of D: [0.20879, 0.97017, 0.98437]   D near 1: -
+  tau=0.2999  zeros of D: [0.20902, 0.95581, 0.99789]   D near 1: -
+  tau=0.3000  zeros of D: [0.20907, 0.9535]   D near 1: +
+  tau=0.3010  zeros of D: [0.20964, 0.93678]   D near 1: +
+  tau=0.3500  zeros of D: [0.24161, 0.72493]   D near 1: +
+  tau=0.4545  zeros of D: [0.41352, 0.43353]   D near 1: +
+  tau=0.4550  zeros of D: []   D near 1: +
+  merger: tau = 0.45474
+  max of R_0.35: sigma=0.479759 C*=0.5048845; largest value of R_0.35 on a 400001-point grid 0.5048845
+  tau=0.35: starts to (1,1), to the trap: (102, 298)
+  tau=0: starts within 1e-4 of the trap 0.10757 at t=1e6: 400 of 400
+  C=C*-1e-3: starts to (1,1), to the trap: (204, 196)
+== Example (cooperativity fails): gamma=.005, rho=1/4, eta=1, tau=1/2, C=.4659
+  zeros of D: [0.55943, 0.79454, 0.8563]
+  smallest X/gamma on the cross, edges included: 0.8661 at (0.79454, 1.00000)
+== Prelec example: smallest X found on W
+  saddle 0.840861; smallest X 0.78126 at (0.03000, 0.83586)
+== sharing without C>0: X can be negative at tau=0
+  C=-0.5, gamma=.5, rho=.8, eta=.5: X/gamma at (.01,.01) = -21.3

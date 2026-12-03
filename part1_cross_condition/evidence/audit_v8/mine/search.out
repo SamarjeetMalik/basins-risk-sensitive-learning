@@ -1,0 +1,12 @@
+fast formula vs definition: max error 4.996003610813204e-16
+kappa 0.0509 min W/kappa = 0.597858 at tau,eta=0.5,1 om/k=1.6107 u=0.8349201 d=0 m=0 ori=0;  exact: W/k 0.597858 g 9.75e-13 X/(S gamma)/k 0.695707 xi/k 0.597858
+kappa 0.0509 min xi/kappa = 0.597858 at tau,eta=0.5,1 om/k=1.6107 u=0.83492011 d=0 m=0 ori=0;  exact: W/k 0.597858 g 8.76e-13 X/(S gamma)/k 0.695707 xi/k 0.597858
+kappa 0.03 min W/kappa = 0.597556 at tau,eta=0.5,1 om/k=1.6163 u=0.88781773 d=0 m=0 ori=0;  exact: W/k 0.597556 g 9.65e-13 X/(S gamma)/k 0.663842 xi/k 0.597556
+kappa 0.03 min xi/kappa = 0.597556 at tau,eta=0.5,1 om/k=1.6163 u=0.88781772 d=0 m=0 ori=1;  exact: W/k 0.597556 g 9.54e-13 X/(S gamma)/k 0.663842 xi/k 0.597556
+kappa 0.015 min W/kappa = 0.593761 at tau,eta=0.5,1 om/k=1.6305 u=0.93357999 d=0 m=0 ori=0;  exact: W/k 0.593761 g 8.82e-13 X/(S gamma)/k 0.632368 xi/k 0.593761
+kappa 0.015 min xi/kappa = 0.593761 at tau,eta=0.5,1 om/k=1.6305 u=0.93358002 d=0 m=0 ori=0;  exact: W/k 0.593761 g 6.80e-13 X/(S gamma)/k 0.632368 xi/k 0.593761
+kappa 0.001 min W/kappa = 0.584919 at tau,eta=0.5,1 om/k=1.6724 u=0.99281077 d=0 m=0 ori=1;  exact: W/k 0.584919 g -3.61e-08 X/(S gamma)/k 0.589010 xi/k 0.584955
+kappa 0.001 min xi/kappa = 0.584970 at tau,eta=0.5,1 om/k=1.6747 u=0.99280995 d=0 m=0 ori=1;  exact: W/k 0.584920 g -5.09e-08 X/(S gamma)/k 0.589025 xi/k 0.584970
+kappa 0.0001 min W/kappa = 0.591530 at tau,eta=0.5,1 om/k=1.8237 u=1.0067039 d=0 m=0 ori=1;  exact: W/k 0.591530 g -3.81e-03 X/(S gamma)/k 38.699029 xi/k 38.663403
+kappa 0.0001 min xi/kappa = 7.000118 at tau,eta=0.499887,0.999972 om/k=0.00044604 u=0.99915631 d=2.85e-05 m=1.72e-05 ori=1;  exact: W/k 6.879227 g -1.21e-05 X/(S gamma)/k 7.006568 xi/k 7.000118
+kappa 1e-06 min W/kappa = 1.561687 at tau,eta=0.5,0.177531 om/k=0.31782 u=0.87971187 d=0 m=0 ori=0;  exact: W/k 1.561687 g -3.43e-01 X/(S gamma)/k 342879.704790 xi/k 342873.782374

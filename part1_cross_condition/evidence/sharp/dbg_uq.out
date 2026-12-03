@@ -1,0 +1,30 @@
+box 162155 code 3 (rerun 3) lo [0.41125, 0.25, 1.33439, 0.5, 1.99219] hi [0.44062, 0.5, 1.38381, 0.625, 2.01562]
+   exact ranges: psi [-0.3751, 1.17]  psi' [-0.9535, -0.3689]  psi'' [-0.3419, -0.2336]; bad points 0; verifier bound 0.05443
+    checker (powers apart) psi' in [-1.839, 0.5951], psi'' in [-3.538, 2.911]; containing the exact values: True
+    checker (ratio) psi' in [-1.194, -0.05443], psi'' in [-0.7982, 0.2335]; containing the exact values: True
+    re-proved with max cuts {14: False, 18: True}
+box 112264 code 3 (rerun 3) lo [0.38188, 0.0, 0.14827, 0.5, 4.03125] hi [0.41125, 0.5, 0.19769, 1.0, 4.07812]
+   exact ranges: psi [-0.9923, 2.938]  psi' [-1.459, -0.1859]  psi'' [-0.4725, -0.3187]; bad points 0; verifier bound 0.05433
+    checker (powers apart) psi' in [-2.367, 0.7603], psi'' in [-2.786, 2.03]; containing the exact values: True
+    checker (ratio) psi' in [-1.621, 0.03674], psi'' in [-0.7152, -0.05433]; containing the exact values: True
+    re-proved with max cuts {14: False, 18: False}
+box 89754 code 3 (rerun 3) lo [0.235, 0.0, 2.96531, 0.0, 0.65625] hi [0.26437, 0.5, 3.163, 0.5, 0.67969]
+   exact ranges: psi [-9.436, -0.3072]  psi' [-4.682, 1.617]  psi'' [-12.29, -0.9425]; bad points 0; verifier bound 0.9169
+    checker (powers apart) psi' in [-9.422, 10.49], psi'' in [-72.22, 41.32]; containing the exact values: True
+    checker (ratio) psi' in [-5.061, 5.638], psi'' in [-27.63, -0.9169]; containing the exact values: True
+    re-proved with max cuts {14: False, 18: False}
+box 113301 code 3 (rerun 3) lo [0.45531, 0.0, 1.77919, 0.5, 0.65625] hi [0.47, 0.5, 1.87803, 1.0, 0.67969]
+   exact ranges: psi [-0.845, 1.106]  psi' [-0.7178, 1.733]  psi'' [-3.584, -0.12]; bad points 0; verifier bound 0.03294
+    checker (powers apart) psi' in [-0.9271, 3.846], psi'' in [-14.99, 7.616]; containing the exact values: True
+    checker (ratio) psi' in [-0.9133, 2.871], psi'' in [-7.125, -0.03294]; containing the exact values: True
+    re-proved with max cuts {14: False, 18: False}
+box 64005 code 3 (rerun 3) lo [0.38188, 0.25, 0.49422, 0.75, 4.26562] hi [0.41125, 0.5, 0.59306, 1.0, 4.28906]
+   exact ranges: psi [-0.5006, 2.731]  psi' [-1.283, -0.2105]  psi'' [-0.4236, -0.2484]; bad points 0; verifier bound 0.04717
+    checker (powers apart) psi' in [-1.96, 0.6719], psi'' in [-2.138, 1.542]; containing the exact values: True
+    checker (ratio) psi' in [-1.492, 0.04561], psi'' in [-0.5584, -0.04717]; containing the exact values: True
+    re-proved with max cuts {14: False, 18: False}
+box 65132 code 3 (rerun 3) lo [0.45531, 0.25, 0.98844, 0.25, 3.5625] hi [0.47, 0.5, 1.08728, 0.5, 3.60938]
+   exact ranges: psi [-1.061, 1.227]  psi' [-0.8157, -0.174]  psi'' [-0.1565, -0.07063]; bad points 0; verifier bound 0.01123
+    checker (powers apart) psi' in [-1.243, 0.3166], psi'' in [-1.311, 1.181]; containing the exact values: True
+    checker (ratio) psi' in [-1.059, -0.01123], psi'' in [-0.3342, 0.1706]; containing the exact values: True
+    re-proved with max cuts {14: False, 18: False}

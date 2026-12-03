@@ -1,0 +1,25 @@
+P (smallest value 0.3702): margin 0.36, then 0.375
+case P margin-factor 11.52 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,2.5] [0,1] [0,1]
+  certified boxes 1524671: no check needed 203507, NS 381104, X 805814, last test 0, F<=0 134246; evaluations 13718050; deepest 90; volume adds up to 1: yes (1.000000); 38.1s, 2 threads
+VERDICT P: PROVED
+case P margin-factor 12 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,2.5] [0,1] [0,1]
+  certified boxes 2224986: no check needed 439883, NS 149036, X 1359967, last test 0, F<=0 276100; evaluations 20025219; deepest 152; volume adds up to 1: NO (0.376331); 55.2s, 2 threads
+  OPEN 141, hull [0,0.09375] [0,0.5] [0,3.14] [0,0.74] [0,2.5] [0,1] [0,1]
+VERDICT P: NOT PROVED
+R (D = 1.34): margin 0.07, then 0.10
+case R margin-factor 2.24 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,1.3400000000000001] [0,1] [0,1]
+  certified boxes 22223798: no check needed 4606673, NS 3254, X 17613871, last test 0, F<=0 0; evaluations 200017270; deepest 267; volume adds up to 1: NO (0.327291); 532.9s, 2 threads
+  OPEN 344, hull [0,0.09375] [0,0.5] [0,3.14] [0,0.74] [0,1.34] [0,1] [0,1]
+VERDICT R: NOT PROVED
+case R margin-factor 3.2 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,1.3400000000000001] [0,1] [0,1]
+  certified boxes 4447055: no check needed 875978, NS 6386, X 3564691, last test 0, F<=0 0; evaluations 40025548; deepest 187; volume adds up to 1: NO (0.327972); 78.2s, 2 threads
+  OPEN 229, hull [0,0.09375] [0,0.5] [0,3.14] [0,0.74] [0,1.34] [0,1] [0,1]
+VERDICT R: NOT PROVED
+C: margin 0.05, then 1.6
+case C margin-factor 1.6 box [0.125,0.5] [0.1015625,0.5] [0,1] [0,0.078125] [0,6] [0,1] [0,1]
+  certified boxes 23465: no check needed 0, NS 9045, X 13819, last test 601, F<=0 0; evaluations 211177; deepest 35; volume adds up to 1: yes (1.000000); 0.4s, 2 threads
+VERDICT C: PROVED
+case C margin-factor 51.2 box [0.125,0.5] [0.1015625,0.5] [0,1] [0,0.078125] [0,6] [0,1] [0,1]
+  certified boxes 9: no check needed 0, NS 8, X 1, last test 0, F<=0 0; evaluations 10003591; deepest 14; volume adds up to 1: NO (0.491272); 22.7s, 2 threads
+  OPEN 1111525, hull [0.125,0.5] [0.10156,0.5] [0,1] [0,0.078125] [0,6] [0,1] [0,1]
+VERDICT C: NOT PROVED

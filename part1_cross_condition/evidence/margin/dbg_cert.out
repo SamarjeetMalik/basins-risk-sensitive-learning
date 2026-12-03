@@ -1,0 +1,34 @@
+[0.         0.46875    1.3838125  0.716875   0.14726563 0.984375
+ 0.96875   ] [0.00585938 0.5        1.39616797 0.74       0.14980469 1.
+ 0.984375  ] 4
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/HOME/Downloads/Projects/CPT-fixes/ec2027/margin/cert_co.py", line 86, in prove
+    need = (mpf(M_)*pw(iv.mpf(l.b), 2*iv.mpf(k.a))).b if l.b > 0 else mpf(0)
+            ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_mp_python.py", line 275, in __mul__
+    other = ctx.convert(other, strings=False)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_mp_python.py", line 866, in convert
+    return ctx._convert_fallback(x, strings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_mp.py", line 604, in _convert_fallback
+    raise ValueError("can only create mpf from zero-width interval")
+ValueError: can only create mpf from zero-width interval
+[0.03515625 0.46875    1.43323437 0.69375    0.47734375 0.875
+ 0.875     ] [0.046875   0.5        1.48265625 0.716875   0.48242188 0.90625
+ 0.9375    ] 4
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/HOME/Downloads/Projects/CPT-fixes/ec2027/margin/cert_co.py", line 86, in prove
+    need = (mpf(M_)*pw(iv.mpf(l.b), 2*iv.mpf(k.a))).b if l.b > 0 else mpf(0)
+            ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_mp_python.py", line 275, in __mul__
+    other = ctx.convert(other, strings=False)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_mp_python.py", line 866, in convert
+    return ctx._convert_fallback(x, strings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_mp.py", line 604, in _convert_fallback
+    raise ValueError("can only create mpf from zero-width interval")
+ValueError: can only create mpf from zero-width interval

@@ -1,0 +1,3 @@
+HI run hi_B1_06: case B1 box lo=[0.8, 0.0, 0.1, 0.0, 0.0, 0.0, 0.0] hi=[0.85, 0.5, 1.0, 0.5, 1.0, 1.0, 1.0] maxboxes=600000000
+  10802161 evaluations, depth 66, certified: empty 419, F<=0 0, NS 554231, X>0 645274, coop 317; OPEN 0 boxes, volume fraction 0.000e+00, 103.4s
+HI VERDICT CERTIFIED: open boxes 0

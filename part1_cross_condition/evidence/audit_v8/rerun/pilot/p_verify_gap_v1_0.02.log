@@ -1,0 +1,3 @@
+GAP run p_verify_gap_v1_0.02: box lo=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] hi=[0.02, 0.5, 1.0, 2.0, 2.0, 2.0, 1.0, 1.0] maxboxes=10000000 spoil=0.0
+  239541 evaluations, depth 46, certified: empty/elsewhere 1306, g>0 1200, W>0 21449; OPEN 0 boxes, volume fraction 0.000e+00, 2.8s
+GAP VERDICT CERTIFIED: open boxes 0

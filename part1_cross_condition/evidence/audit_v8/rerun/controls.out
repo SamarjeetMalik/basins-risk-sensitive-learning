@@ -1,0 +1,8 @@
+untouched: tiling True
+one box deleted: tiling accepted? False
+one box shrunk: tiling accepted? False
+2000 random W boxes of cert_m0, margin 0.0, at most 4 cuts: failures 0
+2000 random W boxes of cert_m0, margin 0.25, at most 4 cuts: failures 1186
+2000 random W boxes of cert_m0, margin 1.0, at most 4 cuts: failures 1911
+2000 W boxes relabelled g>0, at most 4 cuts: failures 1994
+2000 real boxes relabelled empty, at most 4 cuts: failures 1886

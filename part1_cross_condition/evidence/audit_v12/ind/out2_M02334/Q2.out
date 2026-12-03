@@ -1,0 +1,3 @@
+case Q2 M 0.2334 box [0,0.5] [0,0.46999999999999997] [0,3.16227766016838] [0,1] [0,0.125] [0,6] [0,1]
+boxes evaluated 44617 certified 22309 (F<=0 0, G or J>0 11862, X natural 10447, centred 0, empty 0) depth 28 open 0 sec 0.0
+VERDICT CERTIFIED

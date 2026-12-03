@@ -1,0 +1,10 @@
+P1a                    certified=True  boxes=1  fail_box=None
+P1b                    certified=True  boxes=39  fail_box=None
+P1c_spot               certified=True  boxes=0  fail_box=None
+P2                     certified=True  boxes=1  fail_box=None
+P3a                    certified=True  boxes=17  fail_box=None
+P3b                    certified=True  boxes=13  fail_box=None
+ctrl_X_on_strip        certified=False  boxes=45  fail_box=((mpf('0.001'), mpf('0.0021875000000000002')), (mpf('0.85156250000000011'), mpf('0.85234375000000018')))
+ctrl_g_beyond_qstar    certified=False  boxes=15  fail_box=((mpf('0.029624999999999999'), mpf('0.029999999999999999')), (mpf('0.9996337890625'), mpf('1.0')))
+total boxes 71 time 0s
+CERTIFIED

@@ -1,0 +1,10 @@
+0 1
+100 87
+200 175
+300 266
+400 358
+500 445
+600 535
+700 622
+failures 737 rescued (with margins, 80-digit verified) 652 unresolved 85 -> total coverage 0.9964
+unresolved: gamma>0.77: 7 tau<0.07: 81 eta<0.2: 85 max tau 0.116 max eta 0.189

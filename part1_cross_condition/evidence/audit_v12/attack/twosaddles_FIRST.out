@@ -1,0 +1,52 @@
+/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/attack/twosaddles.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  g=g0+(g1-g0)*x[0]; t=.5*x[1]; e=10**.5*x[2] if mode<2 else 10**(-5*x[2]); l=min(1,1/e)*(x[3] if mode%2==0 else 10**(-6*x[3])); return g,t,e,l
+/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/attack/twosaddles.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  g=g0+(g1-g0)*x[0]; t=.5*x[1]; e=10**.5*x[2] if mode<2 else 10**(-5*x[2]); l=min(1,1/e)*(x[3] if mode%2==0 else 10**(-6*x[3])); return g,t,e,l
+/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/attack/twosaddles.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  g=g0+(g1-g0)*x[0]; t=.5*x[1]; e=10**.5*x[2] if mode<2 else 10**(-5*x[2]); l=min(1,1/e)*(x[3] if mode%2==0 else 10**(-6*x[3])); return g,t,e,l
+/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/attack/twosaddles.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  g=g0+(g1-g0)*x[0]; t=.5*x[1]; e=10**.5*x[2] if mode<2 else 10**(-5*x[2]); l=min(1,1/e)*(x[3] if mode%2==0 else 10**(-6*x[3])); return g,t,e,l
+/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/attack/twosaddles.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  g=g0+(g1-g0)*x[0]; t=.5*x[1]; e=10**.5*x[2] if mode<2 else 10**(-5*x[2]); l=min(1,1/e)*(x[3] if mode%2==0 else 10**(-6*x[3])); return g,t,e,l
+/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/attack/twosaddles.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  g=g0+(g1-g0)*x[0]; t=.5*x[1]; e=10**.5*x[2] if mode<2 else 10**(-5*x[2]); l=min(1,1/e)*(x[3] if mode%2==0 else 10**(-6*x[3])); return g,t,e,l
+/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/attack/twosaddles.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  g=g0+(g1-g0)*x[0]; t=.5*x[1]; e=10**.5*x[2] if mode<2 else 10**(-5*x[2]); l=min(1,1/e)*(x[3] if mode%2==0 else 10**(-6*x[3])); return g,t,e,l
+/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/attack/twosaddles.py:16: RuntimeWarning: divide by zero encountered in scalar divide
+  g=g0+(g1-g0)*x[0]; t=.5*x[1]; e=10**.5*x[2] if mode<2 else 10**(-5*x[2]); l=min(1,1/e)*(x[3] if mode%2==0 else 10**(-6*x[3])); return g,t,e,l
+largest score (0, 0.05, 0) -1.28161e-08 (g,t,e,l) = (0.019816, 0.327422, 1.04943, 0.116024)
+largest score (0, 0.05, 1) -1.23742e-13 (g,t,e,l) = (0.0172499, 0.328481, 1.00874, 1.35134e-05)
+largest score (0, 0.05, 2) -1.15836e-13 (g,t,e,l) = (1.01949e-13, 0.333333, 1.0, 3.34732e-13)
+largest score (0, 0.05, 3) -3.27038e-08 (g,t,e,l) = (3.99152e-10, 0.331322, 1.0, 1.00528e-06)
+largest score (0.05, 0.2, 0) -1.74555e-08 (g,t,e,l) = (0.0817446, 0.230528, 1.18737, 0.360772)
+largest score (0.05, 0.2, 1) -5.25488e-12 (g,t,e,l) = (0.170148, 0.279898, 1.09787, 0.000396368)
+largest score (0.05, 0.2, 2) -0.00107273 (g,t,e,l) = (0.0500009, 0.311408, 1.0, 2.61609e-05)
+largest score (0.05, 0.2, 3) -0.00107328 (g,t,e,l) = (0.0500103, 0.309114, 0.999997, 7.25329e-05)
+largest score (0.2, 0.4, 0) -6.46948e-08 (g,t,e,l) = (0.380188, 0.159683, 1.28649, 0.0436263)
+largest score (0.2, 0.4, 1) -1.33869e-09 (g,t,e,l) = (0.264034, 0.241312, 1.16609, 0.00128274)
+largest score (0.2, 0.4, 2) -0.00169667 (g,t,e,l) = (0.399334, 0.0210339, 0.998717, 0.49666)
+largest score (0.2, 0.4, 3) -0.00175112 (g,t,e,l) = (0.399549, 0.0452397, 0.920446, 0.378863)
+largest score (0.4, 0.47, 0) -2.06487e-08 (g,t,e,l) = (0.447801, 0.219757, 1.34753, 0.00603072)
+largest score (0.4, 0.47, 1) -4.28833e-14 (g,t,e,l) = (0.42283, 0.169775, 1.31628, 4.68525e-06)
+largest score (0.4, 0.47, 2) -0.00092558 (g,t,e,l) = (0.469986, 1.45836e-05, 0.983085, 0.507676)
+largest score (0.4, 0.47, 3) -0.000987395 (g,t,e,l) = (0.468798, 0.000634236, 0.844789, 0.469095)
+largest score (0.47, 0.4999, 0) -1.54735e-08 (g,t,e,l) = (0.474753, 0.0829573, 1.44026, 0.140565)
+largest score (0.47, 0.4999, 1) -3.0513e-12 (g,t,e,l) = (0.490649, 0.130784, 1.40117, 6.09016e-06)
+largest score (0.47, 0.4999, 2) -0.000370058 (g,t,e,l) = (0.499768, 0.0012565, 0.995844, 0.330756)
+largest score (0.47, 0.4999, 3) -0.000370434 (g,t,e,l) = (0.499798, 0.0024866, 0.987442, 0.325136)
+sweep (100, 0, 0.47) 20000 12126 0 None
+sweep (100, 0.47, 0.5) 20000 12314 0 None
+sweep (101, 0, 0.47) 20000 12174 0 None
+sweep (101, 0.47, 0.5) 20000 12403 0 None
+sweep (102, 0, 0.47) 20000 12185 0 None
+sweep (102, 0.47, 0.5) 20000 12510 0 None
+sweep (103, 0, 0.47) 20000 12175 0 None
+sweep (103, 0.47, 0.5) 20000 12439 0 None
+sweep (104, 0, 0.47) 20000 12127 0 None
+sweep (104, 0.47, 0.5) 20000 12484 0 None
+sweep (105, 0, 0.47) 20000 12093 0 None
+sweep (105, 0.47, 0.5) 20000 12377 0 None
+sweep (106, 0, 0.47) 20000 12149 0 None
+sweep (106, 0.47, 0.5) 20000 12505 0 None
+sweep (107, 0, 0.47) 20000 12177 0 None
+sweep (107, 0.47, 0.5) 20000 12494 0 None

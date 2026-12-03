@@ -1,0 +1,10 @@
+co_T2: 171 boxes, filling exact True (0s); re-proved 171/171
+co_S1: 28 boxes, filling exact True (0s); re-proved 28/28
+co_S2: 3 boxes, filling exact True (0s); re-proved 3/3
+co_T1: 13422 boxes, filling exact True (0s); re-proved 300/300
+co_P1: 63495 boxes, filling exact True (1s); re-proved 300/300
+co_P2: 48359 boxes, filling exact True (1s); re-proved 300/300
+co_Q1: 804 boxes, filling exact True (0s); re-proved 300/300
+co_Q2: 700 boxes, filling exact True (0s); re-proved 300/300
+co_R: 356018 boxes, filling exact True (7s); re-proved 300/300
+9 runs; all fillings exact True ; boxes 483000 ; re-proved sample 2002 failures 0

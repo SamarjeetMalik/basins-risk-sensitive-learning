@@ -1,0 +1,7 @@
+configs 150 grid violations 0
+cfg g=0.613 rho=0.893 eta=0.778 tau=0.113 C=-0.193  s=1.50e-02  q*=0.36537  separatrix at y=1-1e-5: x=0.36548
+cfg g=0.471 rho=0.335 eta=0.286 tau=0.127 C=-0.199  s=3.78e-02  q*=0.29433  separatrix at y=1-1e-5: x=0.29452
+cfg g=0.875 rho=0.641 eta=0.519 tau=0.248 C=-0.356  s=1.63e-04  q*=0.08412  separatrix at y=1-1e-5: x=0.08423
+cfg g=0.399 rho=0.354 eta=0.159 tau=0.408 C=-0.611  s=7.04e-02  q*=0.27026  separatrix at y=1-1e-5: x=0.27039
+cfg g=0.084 rho=0.874 eta=0.473 tau=0.274 C=-0.500  s=5.10e-02  q*=0.50582  separatrix at y=1-1e-5: x=0.50586
+cfg g=0.161 rho=0.959 eta=0.661 tau=0.214 C=-0.330  s=4.44e-02  q*=0.32683  separatrix at y=1-1e-5: x=0.32687

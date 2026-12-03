@@ -1,0 +1,3 @@
+LO run lo_B1_0: case B1 box lo=[0.47, 0.1, 0.08, 0.1, 0.0, 0.0, 0.0] hi=[0.48, 0.5, 1.0, 0.5, 1.0, 1.0, 1.0] maxboxes=1500000000 margin=0.23
+  12117349 evaluations, depth 65, certified: empty 2122, F<=0 0, NS 490845, X>margin 853406; OPEN 0 boxes, volume fraction 0.000e+00, 149.7s
+LO VERDICT CERTIFIED: open boxes 0

@@ -1,0 +1,7 @@
+direct kappa 0.0509: min X/(S gamma kappa) = 0.695707 (80 digits 0.695707) at 1/2-tau=0 1-eta=0 rho/(k^2)=1.611 delta/k=0.83492 a=0.0425 b=0
+direct kappa 0.02: min X/(S gamma kappa) = 0.643910 (80 digits 0.643910) at 1/2-tau=0 1-eta=0 rho/(k^2)=1.624 delta/k=0.91722 a=0.01834 b=0
+direct kappa 0.005: min X/(S gamma kappa) = 0.604261 (80 digits 0.604261) at 1/2-tau=0 1-eta=0 rho/(k^2)=1.653 delta/k=0.97225 a=0 b=0.004861
+direct kappa 0.001: min X/(S gamma kappa) = 0.588973 (80 digits 0.588973) at 1/2-tau=0 1-eta=0 rho/(k^2)=1.672 delta/k=0.99281 a=0 b=0.0009928
+direct kappa 1e-05: min X/(S gamma kappa) = 0.583592 (80 digits 0.583592) at 1/2-tau=0 1-eta=0 rho/(k^2)=1.681 delta/k=0.99988 a=0 b=9.999e-06
+direct kappa 1e-07: min X/(S gamma kappa) = 0.583500 (80 digits 0.583500) at 1/2-tau=0 1-eta=0 rho/(k^2)=1.681 delta/k=1 a=0 b=1e-07
+$PY -I -B search3.py direct  5.88s user 0.09s system 97% cpu 6.138 total

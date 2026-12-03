@@ -1,0 +1,72 @@
+case A margin-factor 1 box [0,0.125] [0.1015625,0.5] [0,1] [0.078125,1] [0.421875,1] [0,1] [0,1]
+  certified boxes 7361173: no check needed 0, NS 3115024, X 4246149, last test 0, F<=0 0; evaluations 66250549; deepest 54; volume adds up to 1: yes (1.000000); 430.5s, 6 threads
+VERDICT A: PROVED
+case A2 margin-factor 1 box [0,0.125] [0.1015625,0.5] [0,1] [0.078125,1] [0.421875,1] [0,1] [0,1]
+  certified boxes 5931346: no check needed 0, NS 2427942, X 3503404, last test 0, F<=0 0; evaluations 53382106; deepest 54; volume adds up to 1: yes (1.000000); 57.6s, 6 threads
+VERDICT A2: PROVED
+case B margin-factor 1 box [0.125,0.5] [0.1015625,0.5] [0,1] [0.078125,1] [0,1] [0,1] [0,1]
+  certified boxes 12856373: no check needed 0, NS 4402746, X 8406643, last test 46984, F<=0 0; evaluations 115707349; deepest 54; volume adds up to 1: yes (1.000000); 126.7s, 6 threads
+VERDICT B: PROVED
+case B2 margin-factor 1 box [0.125,0.5] [0.1015625,0.5] [0,1] [0.078125,1] [0,1] [0,1] [0,1]
+  certified boxes 11172463: no check needed 0, NS 3643091, X 7487731, last test 41641, F<=0 0; evaluations 100552159; deepest 54; volume adds up to 1: yes (1.000000); 112.4s, 6 threads
+VERDICT B2: PROVED
+case C margin-factor 1 box [0.125,0.5] [0.1015625,0.5] [0,1] [0,0.078125] [0,6] [0,1] [0,1]
+  certified boxes 23036: no check needed 0, NS 8900, X 13362, last test 774, F<=0 0; evaluations 207316; deepest 35; volume adds up to 1: yes (1.000000); 0.3s, 6 threads
+VERDICT C: PROVED
+case C2 margin-factor 1 box [0.125,0.5] [0.1015625,0.5] [0,1] [0,0.078125] [0,6] [0,1] [0,1]
+  certified boxes 22180: no check needed 0, NS 8274, X 13224, last test 682, F<=0 0; evaluations 199612; deepest 35; volume adds up to 1: yes (1.000000); 0.3s, 6 threads
+VERDICT C2: PROVED
+case E margin-factor 1 box [0,0.125] [0.1015625,0.5] [0,1] [0.078125,1] [0.421875,1] [0,1] [0,1]
+  certified boxes 20842183: no check needed 0, NS 9354920, X 11486797, last test 466, F<=0 0; evaluations 187579639; deepest 51; volume adds up to 1: yes (1.000000); 198.7s, 6 threads
+VERDICT E: PROVED
+case E2 margin-factor 1 box [0,0.125] [0.1015625,0.5] [0,1] [0.078125,1] [0.421875,1] [0,1] [0,1]
+  certified boxes 20293722: no check needed 0, NS 9085836, X 11207506, last test 380, F<=0 0; evaluations 182643490; deepest 51; volume adds up to 1: yes (1.000000); 190.7s, 6 threads
+VERDICT E2: PROVED
+case H margin-factor 1 box [0.5,0.94999999999999996] [0,0.5] [0,1] [0.25,1] [0,1] [0,1] [0,1]
+  certified boxes 26856860: no check needed 64915, NS 10163866, X 16606082, last test 21997, F<=0 0; evaluations 241667626; deepest 75; volume adds up to 1: yes (1.000000); 277.8s, 6 threads
+VERDICT H: PROVED
+case H2 margin-factor 1 box [0.5,0.94999999999999996] [0,0.5] [0,1] [0.25,1] [0,1] [0,1] [0,1]
+  certified boxes 25210930: no check needed 63408, NS 9400853, X 15725198, last test 21471, F<=0 0; evaluations 226854846; deepest 75; volume adds up to 1: yes (1.000000); 257.3s, 6 threads
+VERDICT H2: PROVED
+case J margin-factor 1 box [0.5,0.94999999999999996] [0,0.5] [0,1] [0,0.25] [0,1.25] [0,1] [0,1]
+  certified boxes 594011: no check needed 7358, NS 236717, X 344853, last test 5083, F<=0 0; evaluations 5337133; deepest 67; volume adds up to 1: yes (1.000000); 7.9s, 6 threads
+VERDICT J: PROVED
+case J2 margin-factor 1 box [0.5,0.94999999999999996] [0,0.5] [0,1] [0,0.25] [0,1.25] [0,1] [0,1]
+  certified boxes 575418: no check needed 7289, NS 227420, X 335714, last test 4995, F<=0 0; evaluations 5169796; deepest 67; volume adds up to 1: yes (1.000000); 8.9s, 6 threads
+VERDICT J2: PROVED
+case K1 margin-factor 1 box [0,0.5] [0,1] [0,0.25] [0,1]
+  certified boxes 121: no check needed 0, NS 121, X 0, last test 0, F<=0 0; evaluations 721; deepest 11; volume adds up to 1: yes (1.000000); 0.0s, 6 threads
+VERDICT K1: PROVED
+case K2 margin-factor 1 box [0.5,0.94999999999999996] [0,1] [0,0.41999999999999998] [0,1]
+  certified boxes 5404: no check needed 2301, NS 3103, X 0, last test 0, F<=0 0; evaluations 32396; deepest 31; volume adds up to 1: yes (1.000000); 0.0s, 6 threads
+VERDICT K2: PROVED
+case M8 margin-factor 1 box [0,0.125] [0,0.5] [0,0.1015625] [0,2] [0,1]
+  certified boxes 6902: no check needed 342, NS 6560, X 0, last test 0, F<=0 0; evaluations 48308; deepest 25; volume adds up to 1: yes (1.000000); 0.0s, 6 threads
+VERDICT M8: PROVED
+case MM margin-factor 1 box [0.125,0.5] [0,0.5] [0,0.1015625] [0,2] [0,1]
+  certified boxes 123722: no check needed 1932, NS 121790, X 0, last test 0, F<=0 0; evaluations 864780; deepest 51; volume adds up to 1: yes (1.000000); 0.7s, 6 threads
+VERDICT MM: PROVED
+case P margin-factor 1 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,2.5] [0,1] [0,1]
+  certified boxes 27842: no check needed 7087, NS 5308, X 15447, last test 0, F<=0 0; evaluations 250570; deepest 30; volume adds up to 1: yes (1.000000); 0.3s, 6 threads
+VERDICT P: PROVED
+case P2 margin-factor 1 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,2.5] [0,1] [0,1]
+  certified boxes 21712: no check needed 5415, NS 3440, X 12857, last test 0, F<=0 0; evaluations 195400; deepest 31; volume adds up to 1: yes (1.000000); 0.2s, 6 threads
+VERDICT P2: PROVED
+case Q margin-factor 1 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,1] [0,0.40000000000000002] [0,1.3400000000000001] [0,1]
+  certified boxes 817: no check needed 164, NS 280, X 373, last test 0, F<=0 0; evaluations 7345; deepest 23; volume adds up to 1: yes (1.000000); 0.0s, 6 threads
+VERDICT Q: PROVED
+case Q2 margin-factor 1 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,1] [0,0.40000000000000002] [0,1.3400000000000001] [0,1]
+  certified boxes 613: no check needed 99, NS 168, X 346, last test 0, F<=0 0; evaluations 5509; deepest 19; volume adds up to 1: yes (1.000000); 0.0s, 6 threads
+VERDICT Q2: PROVED
+case R margin-factor 1 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,1.3400000000000001] [0,1] [0,1]
+  certified boxes 626569: no check needed 99870, NS 15139, X 506623, last test 0, F<=0 4937; evaluations 5639106; deepest 73; volume adds up to 1: yes (1.000000); 106.0s, 6 threads
+VERDICT R: PROVED
+case R2 margin-factor 1 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,0.73999999999999999] [0,1.3400000000000001] [0,1] [0,1]
+  certified boxes 589737: no check needed 92783, NS 13277, X 478832, last test 0, F<=0 4845; evaluations 5307618; deepest 73; volume adds up to 1: yes (1.000000); 5.3s, 6 threads
+VERDICT R2: PROVED
+case S margin-factor 1 box [0,0.09375] [0,0.5] [0,3.1400000000000001] [0,2] [0.57220000000000004,1]
+  certified boxes 68: no check needed 8, NS 60, X 0, last test 0, F<=0 0; evaluations 470; deepest 12; volume adds up to 1: yes (1.000000); 0.0s, 6 threads
+VERDICT S: PROVED
+case S0 margin-factor 1 box [0,0.125] [0.1015625,0.5] [0,1] [0,2] [0,1]
+  certified boxes 232312: no check needed 20648, NS 211664, X 0, last test 0, F<=0 0; evaluations 1626168; deepest 51; volume adds up to 1: yes (1.000000); 1.4s, 6 threads
+VERDICT S0: PROVED

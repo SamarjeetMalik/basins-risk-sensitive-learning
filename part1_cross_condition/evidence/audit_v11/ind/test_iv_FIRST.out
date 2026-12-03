@@ -1,0 +1,2 @@
+ln2 split ok True L1 bits 33 remainders True True True True True
+{'E': 200000, 'L': 200000, 'A': 200000, 'P': 200000} violations {'E': 0, 'L': 0, 'A': 0, 'P': 0} widest relative (exp), absolute-or-relative (log) {'E': '5.97e-14', 'L': '3.22e-15'}

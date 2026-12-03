@@ -1,0 +1,2 @@
+boxes 451 labels (array([2], dtype=int8), array([451])) root [0. 0. 0. 0.] [0.5  1.   0.25 1.  ]
+fills [0,.5]x[0,1]x[0,.25]x[0,1] exactly: True

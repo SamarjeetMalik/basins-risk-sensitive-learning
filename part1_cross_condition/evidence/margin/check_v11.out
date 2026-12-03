@@ -1,0 +1,10 @@
+tau 1/2, eta 1 gamma 0.08 limit, rho, s: ['0.019648753', '0.47964875', '0.91269829']
+tau 1/2, eta 1 gamma 0.1 limit, rho, s: ['0.031277865', '0.48127786', '0.91523405']
+tau 1/2, eta 1 gamma 0.12 limit, rho, s: ['0.042858174', '0.48285817', '0.91788167']
+tau 1/2, eta 0.99 gamma 0.08 limit, rho, s: ['0.025883361', '0.47592936', '0.91510998']
+tau 1/2, eta 0.99 gamma 0.1 limit, rho, s: ['0.037455633', '0.47750063', '0.91768465']
+tau 1/2, eta 0.99 gamma 0.12 limit, rho, s: ['0.048978778', '0.47902278', '0.92037185']
+tau 1/2, eta 0.95 gamma 0.08 limit, rho, s: None
+tau 1/2, eta 0.95 gamma 0.1 limit, rho, s: None
+tau 1/2, eta 0.95 gamma 0.12 limit, rho, s: None
+m2: gamma 1e-4, rho 1e-16, x = y = 1/2: X/(S gamma), without C term, 1-s, G: ['19923.7', '0.000399945', '5.62341e-13', '-1.55638e+12']

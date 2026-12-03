@@ -1,0 +1,2 @@
+chart 1 orient 0 margin 0.6 eta part 0/1: evals 30000012 depth 97 ; none 84, g>0 0, W>m 2180069, OPEN 1 (stack left 35) ; volume covered 0.41275176166017952 of 1 ; smallest certified W/kappa bound 0.600000 ; 619.7s  NOT PROVED
+  example open: [0.0489082,0.0490078] [2.13281,2.14062] [0.499512,0.5] [0.998047,0.999023] [0.878052,0.878967] [0,0.00195312] [0,0.000976562] g -0.03105 W 0.5999

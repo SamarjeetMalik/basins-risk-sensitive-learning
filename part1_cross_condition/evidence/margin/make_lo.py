@@ -1,0 +1,30 @@
+# builds verify_lo.py (gamma in (0, 1/2], rho < tau eta^2, X^ > 1/32) from the frozen low_gamma verifier: only constants change
+s = open('../low_gamma/as_run/low_gamma/verify_low.py').read()
+def r(a, b):
+    global s
+    assert s.count(a) == 1, (s.count(a), a); s = s.replace(a, b)
+r('"""Verifier for gamma in (0, 1/2]', '"""MARGIN version (constants G0 = 0.12, ET0 = 0.08, SL = 0.43; run with --margin 0.03125).\nFar points (gamma >= G0, eta <= ET0, max(al, be) >= UF = 6.4): X/(S gamma) > gamma (1-eta) - k tau/UF >= 0.1104 - 0.44/6.4 - 1e-15 > 1/32.\nVerifier for gamma in (0, 1/2]')
+r("OM0, ET0, SL, G0, UF, U7 = 0.1, 0.1, 0.4, 0.08, 6.4, 7.0", "OM0, ET0, SL, G0, UF, U7 = 0.1, 0.08, 0.43, 0.12, 6.4, 7.0")
+r("ap.add_argument('--margin', type=float, default=0.0)", "ap.add_argument('--margin', type=float, default=0.03125)")
+r("            code[X > margin] = 4", """            # X/(S gamma) = eta^(-2k) X^, so X^ > M eta^(2k) is what is needed; eta^(2k) <= (sup eta)^(2 inf k)
+            Hh = P(np.clip(eta.hi, 1e-290, 1.0)); mt = up(margin*np.minimum(B.exp(2*(P(np.maximum(dn(1 - g.hi), 0.0))*B.log(Hh))).hi, 1.0))
+            X = nnl(dn(X - mt)); code[X > 0] = 4""")
+r('Here X means X^ = eta^(2k) X/(S gamma) and M = --margin.', 'Here "X > M" means X/(S gamma) > M = --margin, tested as X^ > M (sup eta)^(2 inf k); the returned X bound is inf X^ minus that.')
+r('"""codes: 5 empty, 1 F <= 0, 2 NS, 4 X > margin; returns (code, NS bound, X bound)."""', '"""codes: 5 empty, 1 F <= 0, 2 NS, 4 X/(S gamma) > margin; returns (code, NS bound, X^ bound minus M sup eta^(2k))."""')
+s = s.replace('LOW run', 'LO run').replace('LOW VERDICT', 'LO VERDICT').replace('verify_low.py CASE', 'verify_lo.py CASE')
+open('verify_lo.py', 'w').write(s)
+h = open('../mid_gamma/fuzz_mid.py').read()
+def q(a, b):
+    global h
+    assert h.count(a) == 1, (h.count(a), a); h = h.replace(a, b)
+q('import verify_mid as L', 'import verify_hi as L')
+q("if code[i] in (4, 6) and not v > 0: bad['code'] += 1", "if code[i] == 4 and not v > k/4: bad['code'] += 1\n                if code[i] == 6 and not v*eta**(-2*k) > k/4: bad['code'] += 1")
+q("bad['X'] += not f(X[i]) <= v", "bad['X'] += not f(X[i]) <= v-k/4")
+open('fuzz_hi.py', 'w').write(h)
+h = open('../low_gamma/fuzz_low.py').read()
+q('sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))', "H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [H, os.path.join(H, '..', 'low_gamma')]")
+q('import verify_low as L', 'import verify_lo as L')
+q("L.evaluate(case, lo, hi, 0.0)", "L.evaluate(case, lo, hi, 0.03125)")
+q("if code[i] == 4 and not v > 0:", "if code[i] == 4 and not v*eta**(-2*(1-g)) > f(0.03125):")
+q("bad['X'] += not f(X[i]) <= v", "bad['X'] += not f(X[i]) <= v-f(0.03125)*eta**(2*(1-g))")
+open('fuzz_lo.py', 'w').write(h)

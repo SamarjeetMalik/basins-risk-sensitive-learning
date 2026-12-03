@@ -1,0 +1,7 @@
+GAP run cert_m0: box lo=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] hi=[0.051, 0.5, 1.0, 4.0, 4.0, 4.0, 1.0, 1.0] maxboxes=20000000 margin=0.0
+  1412681 evaluations, depth 51, certified: empty/elsewhere 13561, g>0 5867, W>0 121841; OPEN 0 boxes, volume fraction 0.000e+00, 7.3s
+GAP VERDICT CERTIFIED: open boxes 0
+GAP run cert_m025: box lo=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] hi=[0.051, 0.5, 1.0, 4.0, 4.0, 4.0, 1.0, 1.0] maxboxes=20000000 margin=0.25
+  10898491 evaluations, depth 67, certified: empty/elsewhere 118276, g>0 84375, W>0 887199; OPEN 0 boxes, volume fraction 0.000e+00, 56.6s
+GAP VERDICT CERTIFIED: open boxes 0
+DONE

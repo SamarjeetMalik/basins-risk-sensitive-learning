@@ -1,0 +1,17 @@
+upper_v1_failed.py stopped with NotImplementedError: mpmath interval times a plain object; fixed by scalar on the right
+Traceback (most recent call last):
+  File "/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/checks/upper_v1_failed.py", line 23, in <module>
+    x=N(s,1,0,0); y=N(s,0,1,0); rest=J(x,y,iv.mpf(0)).c
+                                     ^^^^^^^^^^^^^^^^
+  File "/HOME/Downloads/Projects/CPT-fixes/ec2027/audit_v12/checks/upper_v1_failed.py", line 20, in J
+    q3=rho*(x*y)+(1-x)*(1-y); q2=q3+eta*((1-x)*y); q1=q2+eta*(x*(1-y))
+       ~~~^^~~~~
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_iv.py", line 260, in lop_real
+    if not isinstance(t, ctx._types): t = ctx.convert(t)
+                                          ^^^^^^^^^^^^^^
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_iv.py", line 433, in convert
+    a = convert_mpf_(a, ctx.prec, round_floor)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<scratch>/auditP/venv/lib/python3.12/site-packages/mpmath/ctx_iv.py", line 30, in convert_mpf_
+    raise NotImplementedError
+NotImplementedError

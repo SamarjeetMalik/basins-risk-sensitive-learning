@@ -1,0 +1,5 @@
+K {'pts': 1390, 'outside': 2610, 'Fneg': 0, 'ns': 4170, 'X': 0, 'codes': [156, 0, 1760, 0, 0, 2084, 0]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+B1 {'pts': 2148, 'outside': 1852, 'Fneg': 0, 'ns': 2128, 'X': 1940, 'codes': [57, 0, 367, 0, 2181, 1359, 36]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+C1 {'pts': 2136, 'outside': 1864, 'Fneg': 0, 'ns': 2120, 'X': 2133, 'codes': [21, 0, 474, 0, 2081, 1420, 4]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+B2 {'pts': 2111, 'outside': 1889, 'Fneg': 0, 'ns': 2086, 'X': 1904, 'codes': [70, 0, 357, 0, 2120, 1406, 47]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}
+C2 {'pts': 2087, 'outside': 1913, 'Fneg': 0, 'ns': 2076, 'X': 2087, 'codes': [18, 0, 410, 0, 2089, 1480, 3]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0}

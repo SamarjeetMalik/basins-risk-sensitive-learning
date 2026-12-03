@@ -1,0 +1,14 @@
+unresolved 85
+g=0.474 rho=0.904 eta=0.040 tau=0.0274 C=-0.02223   min over u of x_g/x_X = 81.5
+g=0.633 rho=0.487 eta=0.020 tau=0.0271 C=-0.00572   min over u of x_g/x_X = 635
+g=0.345 rho=0.624 eta=0.034 tau=0.0208 C=-0.01668   min over u of x_g/x_X = 95.5
+g=0.706 rho=0.969 eta=0.019 tau=0.1081 C=-0.07383   min over u of x_g/x_X = 329
+g=0.488 rho=0.813 eta=0.090 tau=0.0298 C=-0.00619   min over u of x_g/x_X = 92.5
+g=0.590 rho=0.888 eta=0.030 tau=0.0285 C=-0.02271   min over u of x_g/x_X = 141
+g=0.348 rho=0.674 eta=0.045 tau=0.0239 C=-0.01233   min over u of x_g/x_X = 86.9
+g=0.650 rho=0.928 eta=0.064 tau=0.0112 C=-0.00184   min over u of x_g/x_X = 188
+g=0.638 rho=0.632 eta=0.040 tau=0.0267 C=-0.01353   min over u of x_g/x_X = 374
+g=0.699 rho=0.917 eta=0.031 tau=0.0265 C=-0.01724   min over u of x_g/x_X = 329
+g=0.495 rho=0.932 eta=0.189 tau=0.0167 C=-0.00810   min over u of x_g/x_X = 68.8
+g=0.397 rho=0.949 eta=0.014 tau=0.0591 C=-0.04006   min over u of x_g/x_X = 66.7
+configs where the X<=0 layer reaches the g>=0 wedge (ratio<=1): 0 of 85

@@ -1,0 +1,13 @@
+C check -0.10000000000000009 g11 0.21301408404077202
+h sign changes 0 [] formula q* 0.1951219512195122
+D(0+) -1.23481670660678e-06 D zeros [np.float64(0.73768)]
+X<=0 points 9585  max min(x,y) among them 0.035
+ q0 0.001 max g on (0,q0)x(0,1) 242.1165639778037
+ q0 0.01 max g on (0,q0)x(0,1) 242.1165639778037
+ q0 0.05 max g on (0,q0)x(0,1) 242.1165639778037
+ q0 0.1 max g on (0,q0)x(0,1) 242.1165639778037
+ q0 0.2 max g on (0,q0)x(0,1) 242.1165639778037
+y=1-0.1: separatrix at x=0.42214
+y=1-0.01: separatrix at x=0.04341
+y=1-0.001: separatrix at x=0.00502
+y=1-0.0001: separatrix at x=0.00057

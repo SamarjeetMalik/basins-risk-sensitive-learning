@@ -1,0 +1,5 @@
+kappa 0.5: smallest relative slack (W/k - bound)/(1+|W/k|) = -4.242e-07; at 90 digits slack 2.5991e-8 (W/k 0.203443) at tau,eta,om,u,d,m = ['0.5', '8.663e-05', '7.065e-07', '1.006e-06', '0', '4.71e-16']
+kappa 0.3: smallest relative slack (W/k - bound)/(1+|W/k|) = -4.036e-08; at 90 digits slack 1.3188e-9 (W/k 0.0752347) at tau,eta,om,u,d,m = ['0.5', '9.011e-05', '5.365e-07', '1.278e-06', '0', '3.177e-12']
+kappa 0.0509: smallest relative slack (W/k - bound)/(1+|W/k|) = -8.434e-09; at 90 digits slack 3.553e-10 (W/k -0.0642711) at tau,eta,om,u,d,m = ['0.5', '0.005887', '7.229e-08', '1.023e-06', '0', '1.291e-15']
+kappa 0.001: smallest relative slack (W/k - bound)/(1+|W/k|) = -2.342e-09; at 90 digits slack 2.0963e-10 (W/k 0.506727) at tau,eta,om,u,d,m = ['0.5', '0.2439', '1.881e-09', '1.357e-06', '0', '5.716e-15']
+kappa 1e-06: smallest relative slack (W/k - bound)/(1+|W/k|) = -4.552e-13; at 90 digits slack 5.3674e-12 (W/k -34.6997) at tau,eta,om,u,d,m = ['0.5', '0.1206', '1.091e-10', '7.943e-05', '0', '6.545e-14']

@@ -1,0 +1,3 @@
+case V 6 0.125 box [0,0.46999999999999997] [0,3.16227766016838] [0,0.125] [0,0.16666666666666669]
+boxes evaluated 1455, certified: >0 or chi>=0 728, chi'!=0 0, chi''<0 0, empty 0; depth 22 open 0 sec 0.0
+VERDICT CERTIFIED

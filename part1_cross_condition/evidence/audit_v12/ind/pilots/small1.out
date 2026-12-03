@@ -1,0 +1,12 @@
+case W box [0,0.5] [0,1.0700000000000001] [0,1]
+boxes evaluated 1767, certified: >0 or chi>=0 608, chi'!=0 0, chi''<0 0, empty 276; depth 21 open 0 sec 0.0
+VERDICT CERTIFIED
+case V 22 1 box [0,0.46999999999999997] [0,3.16227766016838] [0,1] [0,0.045454545454545463]
+boxes evaluated 557, certified: >0 or chi>=0 276, chi'!=0 0, chi''<0 0, empty 3; depth 26 open 0 sec 0.0
+VERDICT CERTIFIED
+case V 6 0.125 box [0,0.46999999999999997] [0,3.16227766016838] [0,0.125] [0,0.16666666666666669]
+boxes evaluated 1455, certified: >0 or chi>=0 728, chi'!=0 0, chi''<0 0, empty 0; depth 22 open 0 sec 0.0
+VERDICT CERTIFIED
+case U 22 b 1e8 box [0,0.46999999999999997] [0,0.5] [0,3.16227766016838] [0,1] [0,22]
+boxes evaluated 100004273, certified: >0 or chi>=0 25865, chi'!=0 25008811, chi''<0 24688113, empty 279207; depth 148 open 282 sec 13.7
+VERDICT NOT CERTIFIED

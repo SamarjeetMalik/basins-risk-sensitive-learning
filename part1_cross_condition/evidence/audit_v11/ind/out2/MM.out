@@ -1,0 +1,3 @@
+case MM margin-factor 1 box [0.125,0.5] [0,0.5] [0,0.1015625] [0,2] [0,1]
+  certified boxes 123722: no check needed 1932, NS 121790, X 0, last test 0, F<=0 0; evaluations 864780; deepest 51; volume adds up to 1: yes (1.000000); 0.7s, 6 threads
+VERDICT MM: PROVED

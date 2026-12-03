@@ -1,0 +1,8 @@
+(4) J > 0 at 1161 random points with omega <= 0.1 and u >= 7
+(5) gamma <= 0.47: 300 random settings, 0 with two separate decreasing runs of R where R > 0 (grid of 1500 points)
+(5) gamma = 0.54 example (audit a18): zeros of D near ['0.124', '0.291', '0.4907', '0.9582'] ['saddle', 'sink', 'saddle', 'sink'] -> two candidates, so the theorem cannot hold for every gamma < 1
+  largest error (1) f(p) = rho^g R_tau           3.33e-51
+  largest error (2) G in units omega,1,eta       6.99e-51
+  largest error (2) G in units 1,e,l             6.96e-51
+  largest error (3) psi = l^2k q^(1+k) f'        3.27e-47
+PROBLEMS: none

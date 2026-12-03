@@ -1,0 +1,9 @@
+configurations with saddle-type points 31912 ; with several intervals 0
+b^(1+k)          local min with psi <= 0 in 0, not concave somewhere in 21982 None
+a^(1+k)          local min with psi <= 0 in 0, not concave somewhere in 22032 None
+q^(1+k)          local min with psi <= 0 in 0, not concave somewhere in 20900 None
+b^(1+k)/(1+p)    local min with psi <= 0 in 0, not concave somewhere in 25581 None
+b^k              local min with psi <= 0 in 7728, not concave somewhere in 31912 (np.float64(0.40490187796198107), np.float64(0.49189497804820254), np.float64(0.8277025938204418), np.float64(0.18135058852290925), np.float64(4.324413979447952))
+1                local min with psi <= 0 in 29685, not concave somewhere in 31912 (np.float64(0.40490187796198107), np.float64(0.49189497804820254), np.float64(0.8277025938204418), np.float64(0.18135058852290925), np.float64(1.364092272545643))
+b^(1+k)/(r+p)    local min with psi <= 0 in 232, not concave somewhere in 27471 (np.float64(0.4997717240187316), np.float64(0.5), np.float64(0.042031302068135615), np.float64(0.00036899200337880587), np.float64(0.24165275890563248))
+a^(1+k)/(1+p)    local min with psi <= 0 in 0, not concave somewhere in 27108 None

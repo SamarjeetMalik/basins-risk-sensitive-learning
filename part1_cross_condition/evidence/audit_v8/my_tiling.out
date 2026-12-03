@@ -1,0 +1,12 @@
+cert_m0 boxes 141269 codes {2: 5867, 4: 121841, 5: 13561} finite True all widths>0 True inside root True
+  arrays identical to my rerun: True  sha 4ad0d741fd82e18b rerun file sha 4ad0d741fd82e18b
+  exact rational volume equals root volume: True
+  overlapping ordered pairs: 0 (pair tests 9655113 ) => tiling True
+  control, one box removed: volume equal? False
+  control, one box enlarged by 1 ulp: overlaps 5
+cert_m025 boxes 1089850 codes {2: 84375, 4: 887199, 5: 118276} finite True all widths>0 True inside root True
+  arrays identical to my rerun: True  sha 100c7048f8d4c598 rerun file sha 100c7048f8d4c598
+  exact rational volume equals root volume: True
+  overlapping ordered pairs: 0 (pair tests 92330185 ) => tiling True
+  control, one box removed: volume equal? False
+  control, one box enlarged by 1 ulp: overlaps 1

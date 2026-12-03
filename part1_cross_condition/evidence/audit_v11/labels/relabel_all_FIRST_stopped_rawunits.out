@@ -1,0 +1,9 @@
+co_P1 63495 boxes: direct 63491, after cutting 4 (46 cuts, deepest 13), used F_R<=0 in 0, FAILED 0 0.1s
+co_P2 48359 boxes: direct 48355, after cutting 4 (46 cuts, deepest 13), used F_R<=0 in 0, FAILED 0 0.1s
+co_Q1 804 boxes: direct 777, after cutting 27 (27 cuts, deepest 1), used F_R<=0 in 0, FAILED 0 0.0s
+co_Q2 700 boxes: direct 679, after cutting 21 (21 cuts, deepest 1), used F_R<=0 in 0, FAILED 0 0.0s
+co_R 356018 boxes: direct 356018, after cutting 0 (0 cuts, deepest 0), used F_R<=0 in 0, FAILED 0 1.1s
+co_S1 28 boxes: direct 28, after cutting 0 (0 cuts, deepest 0), used F_R<=0 in 0, FAILED 0 0.0s
+co_S2 3 boxes: direct 3, after cutting 0 (0 cuts, deepest 0), used F_R<=0 in 0, FAILED 0 0.0s
+co_T1 13422 boxes: direct 5137, after cutting 8285 (10144 cuts, deepest 5), used F_R<=0 in 0, FAILED 0 0.2s
+co_T2 171 boxes: direct 171, after cutting 0 (0 cuts, deepest 0), used F_R<=0 in 0, FAILED 0 0.0s

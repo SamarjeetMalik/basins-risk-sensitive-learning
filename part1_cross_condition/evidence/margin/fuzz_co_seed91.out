@@ -1,0 +1,10 @@
+T1 {'pts': 33788, 'outside': 6212, 'ns': 33717, 'X': 0, 'codes': [846, 0, 36616, 0, 0, 2538]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 9.0
+T2 {'pts': 29619, 'outside': 10381, 'ns': 29500, 'X': 0, 'codes': [1771, 0, 31820, 0, 0, 6409]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 9.0
+S1 {'pts': 14338, 'outside': 25662, 'ns': 14338, 'X': 0, 'codes': [280, 0, 16334, 0, 0, 23386]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 9.0
+S2 {'pts': 25046, 'outside': 14954, 'ns': 25046, 'X': 0, 'codes': [1, 0, 29216, 0, 0, 10783]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 9.0
+R {'pts': 23721, 'outside': 16279, 'ns': 23721, 'X': 23721, 'codes': [860, 0, 13709, 0, 11219, 14212]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 4.07e-8
+P1 {'pts': 23687, 'outside': 16313, 'ns': 23687, 'X': 23666, 'codes': [768, 0, 13618, 0, 11300, 14314]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 2.11e-8
+P2 {'pts': 23490, 'outside': 16510, 'ns': 23490, 'X': 23461, 'codes': [684, 0, 13532, 0, 11280, 14504]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 4.19e-9
+Q1 {'pts': 30958, 'outside': 9042, 'ns': 30958, 'X': 29423, 'codes': [439, 0, 18234, 0, 15423, 5904]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 8.91e-7
+Q2 {'pts': 30989, 'outside': 9011, 'ns': 30989, 'X': 29521, 'codes': [379, 0, 18215, 0, 15515, 5891]} VIOLATIONS {'code': 0, 'ns': 0, 'X': 0} smallest relative gap of the X bound 5.1e-7
+points in the regions 235636

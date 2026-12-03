@@ -1,0 +1,52 @@
+# Basins of attraction for risk-sensitive learners — code and certificates
+
+Programs, logs and audit scripts behind the computer-assisted results of
+
+> S. Malik, *Where does learning end? Basins of attraction for risk-sensitive learners when cooperativity fails* (manuscript, submitted to *Nonlinearity*).
+
+Theorem numbers below are those of the manuscript. The large certificate files (saved interval boxes) are too big for GitHub and are archived separately; see [`CERTIFICATES.md`](CERTIFICATES.md).
+
+## What is here
+
+| Folder | Paper results | Contents |
+|---|---|---|
+| `part1_cross_condition/` | Theorems 6.1 and 6.2, Corollary 6.3 (Section 6, supplement Sections S2–S10) | interval sweeps that produced the saved boxes (`evidence/margin`, `evidence/sharp`, `evidence/gap_to_one`), their logs and verdicts, box re-checkers, three independent C++ re-proofs (`evidence/audit_v8`, `audit_v11`, `audit_v12`), the `meet()` re-run, the outside spot check (`evidence/outside_review_2026-12-03`), and the numerical checks quoted in the paper (`paper_checks/`) |
+| `part2_corners_and_delays/` | Sections 9 and 10: Corollaries 9.5 and 9.12, Theorem 9.7, Theorem 9.23 (the parameter-box cover), Proposition 9.18, and the numerical remarks | `code/` and `logs/` (small logs only) |
+| `audits/` | Sections 9–10 | fresh-context audit reports with their scripts, including a full independent re-proof of every box of the Theorem 9.23 cover (`A_refine_passes_r1_r4/`) |
+
+## Requirements
+
+Python 3.12 (the runs used 3.12.16 for Sections 9–10 and 3.12.14 for Section 6), NumPy 2.5, mpmath 1.4, gmpy2 2.3 (MPFR). The C++ re-proofs in `part1_cross_condition/evidence/audit_v*/` need a C++17 compiler; see the README in each folder. Run Python with `-I` from the folder that holds the script, because scripts use relative paths.
+
+## Reproducing the main certificates
+
+**Theorem 9.23 (cover of a parameter box).** From `part2_corners_and_delays/code/`:
+
+```bash
+python cover_run.py 0.1 0.9 0.1 0.9 0.1 0.9 0.1 0.5 8 8 8 4 6 main   # first run over D: 2,048 root boxes, depth 6 -> logs/cover_run_main.json
+python cover_refine.py ../logs/cover_run_main.json r1 3   # refinement passes r1-r3
+python cover_refine.py ../logs/cover_refine_r1.json r2 2
+python cover_refine.py ../logs/cover_refine_r2.json r3 2
+python cover_refine4.py ../logs/cover_refine_r3.json r4 2 # pass 4: wider search for constants (cover_mid2.py)
+python cover_verify_mpfr.py ../logs/cover_refine_r4.json  # proof-grade re-verification in MPFR (80 bits, directed rounding)
+python cover_controls.py ../logs/cover_refine_r4.json 200 # deliberate-error controls: every perturbed box must fail
+python cover_volume.py ../logs/cover_union_r4.json ../logs/cover_run_main.json ../logs/cover_refine_r{1,2,3,4}.json
+```
+
+Only the stored (box, constants) pairs matter for the proof: `cover_verify_mpfr.py` re-checks each against Lemma 9.21 independently of the search. The search programs (`cover_mid*.py`) use floating point and only *propose* constants. The certified box lists are on the archive (see `CERTIFICATES.md`); put them in `part2_corners_and_delays/logs/` before running the verifier.
+
+**Theorem 6.1.** See `part1_cross_condition/evidence/*/README*` and the supplement. In short: `python -I -B as_run/sweep.py 8` from `evidence/sharp/` (45 runs, about 1.7 h on 8 processes) and `python -I -B as_run/sweep.py 7` from `evidence/margin/`; each run ends with a `VERDICT` line. Compare the produced box files with `part1_cross_condition/BOX_FILES_SHA256.txt`.
+
+## Status of the evidence
+
+The manuscript's Table 6.2 lists, for every result, what supports it. In brief: the author checked all proofs, programs and certificates; AI systems (Claude, Anthropic; Codex, OpenAI) were used to develop code and proofs and to run independent audits, whose reports are included. Nothing here has been formally verified.
+
+Known caveats are recorded in the audit reports, among them: the interval library shared by the Section 6 sweeps has a faulty logarithm, which every verifier replaces at start-up (importing the library alone gives the faulty version); and some old logs do not record library versions.
+
+## Redactions
+
+Absolute paths of the computer the runs were made on were replaced by relative paths or by `<scratch>` in 11 text files (listed in `REDACTIONS.md`). No computation depends on them.
+
+## Licence
+
+Code: MIT (see `LICENSE`). Certificates and logs: CC BY 4.0.

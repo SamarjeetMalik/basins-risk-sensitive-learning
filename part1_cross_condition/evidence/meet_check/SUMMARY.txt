@@ -1,0 +1,6 @@
+margin: 58 runs, certified 58; meet() used in 58 runs: {'calls': 155963, 'elems': 433019949, 'empty': 0, 'nan': 0}; max gap 0.0
+   box files matching BOX_FILES_SHA256.txt: 58 of 58
+   runs with empty or NaN: []
+sharp: 45 runs, certified 45; meet() used in 45 runs: {'calls': 971268, 'elems': 3315949949, 'empty': 0, 'nan': 0}; max gap 0.0
+   box files matching BOX_FILES_SHA256.txt: 45 of 45
+   runs with empty or NaN: []

@@ -1,0 +1,8 @@
+equilibria 0.559429 0.794544 0.856303; l1,l,u,u1 = (0.7, 0.79, 0.8, 0.84); grid max |f| = 0.004626; K = 2.009253
+F: grid points with df/db < 0: 267515 (outside the smaller squares: 0)
+G: grid points with dfG/db <= 0: 0;  smallest dfG/db = 3.914e-09
+derivative formula against differences: largest error 3.3e-09
+G = F outside the squares: largest difference 0.0e+00
+diagonal of G: max on (0,l] -1.551e-06 (negative); min on [u,1) 1.619e-06 (positive)
+full limits: 400 of 400 starts agree (F: 324 to z1, 76 to z3; G: to (0,0) or (1,1))
+could G keep (z1,z1) as an equilibrium?  That needs g(z1, l) > 0 for the square (0,l]^2; here g(z1, l) = 0.00175

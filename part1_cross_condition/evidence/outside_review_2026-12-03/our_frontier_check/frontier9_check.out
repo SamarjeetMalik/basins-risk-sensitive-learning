@@ -1,0 +1,9 @@
+L1-1 lower bound of sum 0.4846  smallest sampled sum 0.6798 OK
+L1-2 lower bound of sum 0.4747  smallest sampled sum 0.8802 OK
+L1-3 lower bound of sum 0.4518  smallest sampled sum 1.0782 OK
+L1-4 lower bound of sum 0.3569  smallest sampled sum 0.5249 OK
+L1-5 lower bound of sum 0.5266  smallest sampled sum 1.0887 OK
+L2-1 lower bound of sum 0.7572  smallest sampled sum 1.7167 OK
+L2-2 lower bound of sum 1.3467  smallest sampled sum 2.3224 OK
+L2-3 lower bound of sum 0.5593  smallest sampled sum 0.8096 OK
+L2-4 lower bound of sum 1.3961  smallest sampled sum 2.6214 OK

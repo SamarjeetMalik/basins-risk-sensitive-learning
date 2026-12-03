@@ -1,0 +1,11 @@
+0 18743 3s not re-verified so far 0
+2000 18743 31s not re-verified so far 0
+4000 18743 59s not re-verified so far 0
+6000 18743 85s not re-verified so far 0
+8000 18743 109s not re-verified so far 0
+10000 18743 137s not re-verified so far 0
+12000 18743 161s not re-verified so far 0
+14000 18743 185s not re-verified so far 0
+16000 18743 208s not re-verified so far 0
+18000 18743 232s not re-verified so far 0
+DONE ../logs/cover_run_main.json boxes 18743 re-verified with MPFR 18743 failed 0 time 240s

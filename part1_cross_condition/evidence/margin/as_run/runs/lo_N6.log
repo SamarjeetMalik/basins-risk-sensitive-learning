@@ -1,0 +1,3 @@
+LO run lo_N6: case N6 box lo=[0.0, 0.1, 0.08, 0.1, 0.0] hi=[0.12, 0.5, 1.0, 0.5, 0.43] maxboxes=600000000 margin=0.03125
+  666 evaluations, depth 21, certified: empty 0, F<=0 0, NS 96, X>margin 0; OPEN 0 boxes, volume fraction 0.000e+00, 0.3s
+LO VERDICT CERTIFIED: open boxes 0

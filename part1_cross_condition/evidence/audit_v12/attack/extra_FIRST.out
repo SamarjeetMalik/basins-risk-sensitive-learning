@@ -1,0 +1,17 @@
+omega<=0.1, B>=1/16 : smallest G/B^-k (any sign of F) 3.9994674267596865e-17 [1.0, 1.0, 0.01, 1.0, 1.0, 0.7153, 0.402]
+omega<=0.1, corner B<=1/16 : smallest G/B^-k (any sign of F) 0.20058532038065585 [1.0, 1.0, 1.0, 0.4075, 1.0, 0.08596, 0.7271]
+cross without the C term, gamma in (0, 0.05) : tau=1/2, eta=1, (s,1): 0.22464 at g 0.0500 rho 0.2961 s 0.8454 | near that edge, 7 variables: 0.22464 at g 0.0500 rho 0.2961 s 0.8454
+cross without the C term, gamma in (0.05, 0.12) : tau=1/2, eta=1, (s,1): 0.20580 at g 0.1200 rho 0.2834 s 0.8438 | near that edge, 7 variables: 0.20580 at g 0.1200 rho 0.2834 s 0.8438
+cross without the C term, gamma in (0.12, 0.2) : tau=1/2, eta=1, (s,1): 0.17495 at g 0.2000 rho 0.2663 s 0.8419 | near that edge, 7 variables: 0.17495 at g 0.2000 rho 0.2663 s 0.8419
+cross without the C term, gamma in (0.2, 0.3) : tau=1/2, eta=1, (s,1): 0.12206 at g 0.3000 rho 0.2410 s 0.8399 | near that edge, 7 variables: 0.12206 at g 0.3000 rho 0.2410 s 0.8399
+cross without the C term, gamma in (0.3, 0.4) : tau=1/2, eta=1, (s,1): 0.05237 at g 0.4000 rho 0.2111 s 0.8387 | near that edge, 7 variables: 0.05237 at g 0.4000 rho 0.2110 s 0.8387
+cross without the C term, gamma in (0.4, 0.47) : tau=1/2, eta=1, (s,1): -0.00709 at g 0.4700 rho 0.1869 s 0.8389 | near that edge, 7 variables: -0.00709 at g 0.4700 rho 0.1869 s 0.8389
+gamma 0.12 limit: rho 0.4828581738 s 0.9178816693 limit 0.0428581738331
+   eps 1e-6 smallest X/(S gamma) at x=y=1e-4 with F > 0 >= G: 0.04295939933
+   eps 1e-9 smallest X/(S gamma) at x=y=1e-4 with F > 0 >= G: 0.04295373339
+   eps 1e-14 smallest X/(S gamma) at x=y=1e-4 with F > 0 >= G: 0.04295373339
+coopsharp, gamma 0.001 smallest ratio on a structured grid -853774.46
+coopsharp, gamma 0.1 smallest ratio on a structured grid -4554.5941
+coopsharp, gamma 0.3 smallest ratio on a structured grid -410.68787
+coopsharp, gamma 0.47 smallest ratio on a structured grid -69.516528
+coopsharp, gamma 0.4999 smallest ratio on a structured grid -47.60881

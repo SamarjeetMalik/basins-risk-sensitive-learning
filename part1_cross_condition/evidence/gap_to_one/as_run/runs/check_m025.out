@@ -1,0 +1,3 @@
+boxes 1089850 (g>0 84375, W>0 887199, empty/elsewhere 118276); tiling exact: True, 17s
+margin 0.25: mpmath.iv re-proof of all 1089850 boxes: 0 failures, 133s
+CERTIFICATE ACCEPTED

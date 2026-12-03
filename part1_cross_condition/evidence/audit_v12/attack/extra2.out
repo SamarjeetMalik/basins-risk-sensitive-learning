@@ -1,0 +1,8 @@
+gamma 0.3 tau 1/2 eta 1 rho 0.2410 s 0.83987248527597 F 0.47884426 G -8.39e-12 (x,y)=(s,1): without C 0.1220634761  with C 0.2734375612
+gamma 0.4 tau 1/2 eta 1 rho 0.2111 s 0.83875299594367 F 0.51524623 G -7.03e-12 (x,y)=(s,1): without C 0.05237385525  with C 0.2734903689
+gamma 0.47 tau 1/2 eta 1 rho 0.1869 s 0.83891661778516 F 0.54064575 G -6.26e-12 (x,y)=(s,1): without C -0.00708697169  with C 0.2688836268
+coopsharp, gamma 0.001 points 47428 smallest ratio 2.994926355 ['0.5', '0.5', '1.0', '1.0', '1.0', '7.10816e-10']
+coopsharp, gamma 0.1 points 48312 smallest ratio 2.544635433 ['0.5', '0.5', '1.0', '1.0', '1.0', '6.63675e-10']
+coopsharp, gamma 0.3 points 50904 smallest ratio 1.874428608 ['0.5', '0.5', '1.0', '1.0', '1.0', '5.77764e-10']
+coopsharp, gamma 0.47 points 56148 smallest ratio 1.473397139 ['0.5', '0.5', '1.0', '1.0', '1.0', '5.13542e-10']
+coopsharp, gamma 0.4999 points 60344 smallest ratio 1.414405886 ['0.5', '0.5', '1.0', '1.0', '1.0', '5.03008e-10']

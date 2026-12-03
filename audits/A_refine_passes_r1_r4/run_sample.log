@@ -1,0 +1,24 @@
+{'main': 18743, 'r1': 40833, 'r2': 115515, 'r3': 106698, 'r4_N16': 322465, 'r4_N64': 351822} other N in r4: 0 N present before r4: 0
+0 2670 0s
+500 2670 1s
+1000 2670 2s
+1500 2670 3s
+2000 2670 7s
+2500 2670 9s
+SAMPLE total 2370
+  stratum main {'proved': 300}
+  stratum r1 {'proved': 300}
+  stratum r2 {'proved': 300}
+  stratum r3 {'proved': 300}
+  stratum r4_N16 {'proved': 400}
+  stratum r4_N64 {'proved': 600}
+  stratum extreme {'proved': 170}
+  by pass: {'main': {'proved': 341}, 'r1': {'proved': 306}, 'r2': {'proved': 325}, 'r3': {'proved': 308}, 'r4': {'proved': 1090}}
+  by N: {16: {'proved': 1712}, 64: {'proved': 658}}
+  not proved: []
+  smallest relative margins: [(3.5464164873680414e-05, 'Kc*_160', 471433), (5.812877230744554e-05, 'Xs', 70115), (6.342210725058339e-05, 'Xs', 4098), (7.839256874913429e-05, 'Kc*_40', 99760), (0.00010430238163990125, 'Kc*_40', 24748), (0.00012530919002127323, 'Kc*_160', 858150), (0.000207834873061212, 'Kc*_40', 898042), (0.0002551280611081717, 'Kc*_40', 108348), (0.00026887986663078376, 'Xs', 17265), (0.0002768902550636999, 'Xs', 245125)]
+CONTROLS
+   alpha {'unresolved': 100} [('alpha Kmax', 99), ('Gc', 1)]
+   sigma {'unresolved': 100} [('Xs', 100)]
+   p1 {'unresolved': 100} [('constants not positive / p<=1', 100)]
+time 10s

@@ -1,0 +1,100 @@
+R_tau from dJ/dx = 0 on the diagonal                           300 checks   worst 1.62e-61
+R_tau prime = s^-2g rho^-g G                                   300 checks   worst 5.55e-61
+X/gamma formula (Xs) against J                                 300 checks   worst 1.62e-61
+D = gamma rho^g z^2g (C - R)                                   300 checks   worst 8.04e-62
+Q c - QxQy = varrho                                           9000 checks   worst 6.15e-62
+form (Tk)                                                     3000 checks   worst 2.25e-61
+Q1 <= 1                                                       3000 checks   worst 0.00154
+(nsum)                                                        3000 checks   worst 0.0
+(nsum) second form                                            3000 checks   worst 0.0
+(low)                                                         3000 checks   worst 3.69e-6
+coopmargin (a)                                               32322 checks   worst 0.00717
+(Flow) first                                                 28973 checks   worst 0.000112
+(Flow) second                                                14427 checks   worst 0.00269
+coopmargin (c)                                               24193 checks   worst 0.0584
+coopmargin (b)                                                8129 checks   worst 0.0232
+terms (a) T3                                                 24000 checks   worst 4.11e-29
+terms (a) T2                                                 24000 checks   worst 6.53e-29
+terms (a) T1                                                 24000 checks   worst 2.26e-7
+terms (b) first                                              24000 checks   worst 5.01e-25
+terms (b) identity                                           24000 checks   worst 6.68e-62
+terms (c)                                                    24000 checks   worst 5.62e-5
+terms (c) with e_B > 0                                        9929 checks   worst -
+terms (b) second                                              9657 checks   worst 0.0127
+2 rho^g R prime = 2 tau Phi1 + (1-2tau) Phi2                 18000 checks   worst 2.67e-61
+nearK step 1                                                 36000 checks   worst 3.56e-23
+nearK step 2 (Lambda decreases)                              36000 checks   worst 0.0
+nearK step 3: Lambda1 > 0.26                                 18000 checks   worst 0.0284
+nearK step 3: Lambda2 > 1.3                                  18000 checks   worst 0.0377
+nearK displayed expansion of Phi1                            18000 checks   worst 4.94e-60
+nearK displayed expansion of Phi2                            18000 checks   worst 4.22e-60
+nearK expansion of Phi1 against a difference quotient          335 checks   worst 3.07e-32
+nearK expansion of Phi2 against a difference quotient          335 checks   worst 2.57e-32
+nearK step 1: n1 + n3^+                                      18000 checks   worst 1.53e-26
+nearK step 1: first term                                     18000 checks   worst 7.11e-7
+nearK step 1: second term                                    18000 checks   worst -8.66e-62
+nearK step 1: P1 part                                        18000 checks   worst 0.0
+nearK step 1: P3 part                                        18000 checks   worst 2.25e-24
+nearK step 1: first two terms of Phi2                        18000 checks   worst 3.11e-7
+nearK step 1: third term of Phi2                             18000 checks   worst 0.0
+nearK substitution 1                                         18000 checks   worst 4.68e-57
+nearK substitution 2                                         18000 checks   worst 3.7e-57
+(unitsone) F                                                  4946 checks   worst 3.0e-61
+(unitsone) G                                                  4946 checks   worst 4.51e-48
+(unitsone) X                                                  4946 checks   worst 3.79e-50
+(unitsone) Q_k, P_k, n_k                                     44514 checks   worst 7.95e-62
+kappa-polynomials p1                                          4946 checks   worst 1.34e-61
+kappa-polynomials p2                                          4946 checks   worst 1.23e-61
+kappa-polynomials z1                                          4946 checks   worst 1.18e-61
+kappa-polynomials m1                                          4946 checks   worst 5.19e-62
+kappa-polynomials m2                                          4946 checks   worst 5.19e-62
+kappa-polynomials N1                                          4946 checks   worst 1.83e-61
+kappa-polynomials N2                                          4946 checks   worst 1.96e-61
+(W0) two forms                                                4946 checks   worst 1.56e-61
+(pcoord)                                                     19784 checks   worst 3.76e-50
+Lemma Wlow                                                    4946 checks   worst 3.19e-25
+Wlow p1 group is exact                                        4946 checks   worst 6.08e-61
+Wlow p2 group is exact                                        4946 checks   worst 2.89e-61
+p3 >= kappa/16 (10^-290 paragraph)                            4946 checks   worst 1.0e-10
+p s^2 + (1-p) u^2 >= 0.06                                     4946 checks   worst 0.00707
+nearone at sampled points with f > 0 >= g: W > kappa/4        3218 checks   worst 0.000551
+Lemma farone                                                 26663 checks   worst 0.24
+Lemma Wlow, full stated range                                 9052 checks   worst 2.34e-8
+dp_k/du, units of kappa eta                                   1290 checks   worst 1.91e-61
+dp_k/du, units of eta                                          810 checks   worst 1.34e-61
+finite zeros: F(0) = 1 - tau eta                              3000 checks   worst 0.0
+finite zeros: P_3 = 0 at s_0                                  3000 checks   worst 1.26e-61
+finite zeros: delta_0 = i sqrt(rho) s_0                       3000 checks   worst 4.35e-62
+finite zeros: P_2 and P_1 at s_0                              6000 checks   worst 1.08e-61
+finite zeros: n_3 at s_0                                      3000 checks   worst 4.51e-62
+finite zeros: n_3, P_1 and P_2 are non-zero at s_0            3000 checks   worst 0.000929
+(unitseta) F                                                 12000 checks   worst 6.68e-61
+(unitseta) G                                                 12000 checks   worst 9.49e-60
+(unitseta) X                                                 12000 checks   worst 5.7e-60
+(Gform)                                                      12000 checks   worst 4.21e-61
+corner coordinates                                           48000 checks   worst 1.97e-58
+N1 formula for E_a                                           12000 checks   worst 1.23e-57
+N1 formula for E_b                                           12000 checks   worst 5.2e-60
+K formula for G_a                                            12000 checks   worst 6.32e-60
+K formula for G_b                                            12000 checks   worst 2.42e-60
+Lemma far (eta units)                                         1128 checks   worst 0.00901
+last test gives X/gamma > kappa/4                             1200 checks   worst 0.322
+(Gell)                                                       11837 checks   worst 2.89e-59
+Q_k = l^2 z_k                                                35511 checks   worst 1.02e-61
+(Xell) without the C term                                    11837 checks   worst 1.33e-59
+Q_k = H zhat_k                                               39084 checks   worst 8.61e-62
+(twoterm) without the C term                                 13028 checks   worst 8.14e-57
+(twocase)                                                    13028 checks   worst 0.0251
+gamma 2^(kappa/gamma) > 70 at 3/32                               1 checks   worst 0.0421
+0.12*0.92 - 0.44/6.4 - 1e-14 > 0.041                             1 checks   worst 0.0006
+0.9 - 1.65/2 >= 0.075                                            1 checks   worst -4.23e-62
+0.74^2 > 1/2 + 1/29                                              1 checks   worst 0.0063
+0.0345 > 1/29                                                    1 checks   worst 1.61e-5
+double(3.163)^2 > 10.001                                         1 checks   worst 0.00017
+10.001 > 1/double(0.1)                                           1 checks   worst 4.76e-5
+1 - gamma-bar < 0.0509                                           1 checks   worst 0.000818
+corner of (K) fits: kappa/4 + kappa^2/16 < b0^2                  1 checks   worst 0.0461
+box total                                                        1 checks   worst 0.0
+rows of the run table add up                                     4 checks   worst 0.0
+rows of the region table add up                                  1 checks   worst 0.0
+expected checks 99 | groups run 99 | failures 0 | expected checks that tested nothing: [] | checks missing from check_names.txt: []

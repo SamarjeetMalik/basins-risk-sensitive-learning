@@ -1,0 +1,6 @@
+rho < tau eta^2: True | sigma 0.57238418 | C* 0.628738832 | R''(sigma) -5.7911
+C* - R > 0 at every grid point below sigma: True
+sign changes above sigma: 1 | zero 0.95951996 | D > 0 just above sigma: True | D < 0 above that zero: True
+X/gamma at (1,1) -1.23474 | at (0.999,0.999) -1.20726
+smallest X/gamma on a grid of {min <= sigma}, with edges: 0.835805
+check: X at (0.6,0.8) from J and from the formula: 1.56965627395 1.56965627395

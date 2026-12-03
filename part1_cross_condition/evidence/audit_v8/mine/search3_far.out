@@ -1,0 +1,7 @@
+far kappa 0.051: min X/(S gamma) (min x<=s NOT imposed) = 0.434322 (80 digits 0.434322) at tau=0.5 eta=1 rho=0.204 om=4 delta=1e-12 a=1.34e-15 b=1.24e-15
+far kappa 0.0509: min X/(S gamma) (min x<=s NOT imposed) = 0.434242 (80 digits 0.434242) at tau=0.5 eta=1 rho=0.2036 om=4 delta=1e-12 a=1e-14 b=9.66e-15
+far kappa 0.02: min X/(S gamma) (min x<=s NOT imposed) = 0.404948 (80 digits 0.404948) at tau=0.5 eta=1 rho=0.08 om=4 delta=1e-12 a=9.22e-15 b=1.65e-14
+far kappa 0.001: min X/(S gamma) (min x<=s NOT imposed) = 0.377579 (80 digits 0.377579) at tau=0.5 eta=1 rho=0.004 om=4 delta=1e-12 a=2.92e-13 b=5.16e-13
+far kappa 1e-06: min X/(S gamma) (min x<=s NOT imposed) = 0.375005 (80 digits 0.375005) at tau=0.5 eta=1 rho=4e-06 om=4 delta=1e-12 a=5.14e-12 b=0
+hand bound for eta>=1/2, 6e7 random points: min 0.0801452958351776
+$PY -I -B search3.py far  7.04s user 0.08s system 97% cpu 7.316 total

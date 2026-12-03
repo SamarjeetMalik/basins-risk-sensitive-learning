@@ -1,0 +1,2 @@
+P1 boxes accepted as "no valid point": 16 original labels [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2, 4, 4, 2] ; valid points found in them by sampling: 0
+K boxes accepted as "no valid point": 5 original labels [2, 2, 2, 2, 2] ; valid points found in them by sampling: 0

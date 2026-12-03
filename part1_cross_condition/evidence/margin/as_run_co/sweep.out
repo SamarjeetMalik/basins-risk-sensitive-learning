@@ -1,0 +1,11 @@
+python 3.12.14 workers 3
+{"name": "co_Q1", "kind": "co", "case": "Q1", "g": null, "ok": true, "sec": 1.6, "err": ""}
+{"name": "co_Q2", "kind": "co", "case": "Q2", "g": null, "ok": true, "sec": 1.6, "err": ""}
+{"name": "co_P2", "kind": "co", "case": "P2", "g": null, "ok": true, "sec": 5.8, "err": ""}
+{"name": "co_S2", "kind": "co", "case": "S2", "g": null, "ok": true, "sec": 0.1, "err": ""}
+{"name": "co_S1", "kind": "co", "case": "S1", "g": null, "ok": true, "sec": 0.2, "err": ""}
+{"name": "co_T2", "kind": "co", "case": "T2", "g": null, "ok": true, "sec": 0.3, "err": ""}
+{"name": "co_T1", "kind": "co", "case": "T1", "g": null, "ok": true, "sec": 0.5, "err": ""}
+{"name": "co_P1", "kind": "co", "case": "P1", "g": null, "ok": true, "sec": 6.7, "err": ""}
+{"name": "co_R", "kind": "co", "case": "R", "g": null, "ok": true, "sec": 28.6, "err": ""}
+9 runs, certified 9 elapsed h 0.01

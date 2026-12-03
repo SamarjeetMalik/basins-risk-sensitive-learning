@@ -1,0 +1,2 @@
+{'empty_exact': 26965, 'mine_empty': 27279, 'mine_empty_wrong': 0} labels in sample {2: 4706, 4: 48691, 5: 6603} of which exactly without any point (p-relation): {2: 1883, 4: 18803, 5: 6279}
+points compared 125868 violations g,W 0 0 ; nonempty label-4 boxes where my g bound is already > 0: 13692 of 29498

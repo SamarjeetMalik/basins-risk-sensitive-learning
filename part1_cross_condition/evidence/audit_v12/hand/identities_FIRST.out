@@ -1,0 +1,13 @@
+draws 395
+eq:GJ (G_R = lam^-2k G)                       max relative error 1.14e-37
+F_R = lam^(1-2k) F                            max relative error 2.89e-61
+audit form of G_b                             max relative error 1.62e-60
+eq:Xunits                                     max relative error 8.14e-61
+f(p) = R rho^g                                max relative error 2.39e-61
+psi = l^2k q^(1+k) f'                         max relative error 5.47e-60
+R' sign relation G_R = -s^(-2k)... f'         max relative error 1.14e-37
+SR form                                       max relative error 2.58e-61
+Q_k = H qhat_k                                max relative error 7.99e-62
+Q: first form                                 max relative error 2.23e-56
+Q: third form                                 max relative error 2.23e-56
+AM-GM constant (value at its minimiser)       max relative error 3.62e-61

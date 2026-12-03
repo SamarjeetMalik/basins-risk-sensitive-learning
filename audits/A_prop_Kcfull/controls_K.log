@@ -1,0 +1,4 @@
+old (Kc*) verifier on 60 t5 boxes: {'K3': 13, 'K4': 30, 'K1': 16, 'ok': 1}
+project full verifier on same 60: {'ok': 60}
+control sigma,alpha * 0.9 {'Xs': 60}
+control sigma,alpha * 0.7 {'Xs': 60}

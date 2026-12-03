@@ -1,0 +1,47 @@
+started 2026-12-02 21:05:24 python 3.12.14 numpy 2.5.3 mpmath 1.4.1 macOS-26.5.1-arm64-arm-64bit workers 8
+{"name": "sh_H2_03", "kind": "sh", "case": "H2", "g": [0.05, 0.08], "ok": true, "sec": 2190.6, "err": ""}
+{"name": "sh_H1_03", "kind": "sh", "case": "H1", "g": [0.05, 0.08], "ok": true, "sec": 2300.9, "err": ""}
+{"name": "sh_H2_02", "kind": "sh", "case": "H2", "g": [0.03, 0.05], "ok": true, "sec": 2334.4, "err": ""}
+{"name": "sh_H1_02", "kind": "sh", "case": "H1", "g": [0.03, 0.05], "ok": true, "sec": 2405.0, "err": ""}
+{"name": "sh_H2_05", "kind": "sh", "case": "H2", "g": [0.12, 0.16], "ok": true, "sec": 1735.7, "err": ""}
+{"name": "sh_H1_05", "kind": "sh", "case": "H1", "g": [0.12, 0.16], "ok": true, "sec": 1859.7, "err": ""}
+{"name": "sh_H2_04", "kind": "sh", "case": "H2", "g": [0.08, 0.12], "ok": true, "sec": 2544.8, "err": ""}
+{"name": "sh_H1_04", "kind": "sh", "case": "H1", "g": [0.08, 0.12], "ok": true, "sec": 2795.1, "err": ""}
+{"name": "sh_H2_06", "kind": "sh", "case": "H2", "g": [0.16, 0.2], "ok": true, "sec": 1228.1, "err": ""}
+{"name": "sh_H1_06", "kind": "sh", "case": "H1", "g": [0.16, 0.2], "ok": true, "sec": 1294.1, "err": ""}
+{"name": "sh_H1_01", "kind": "sh", "case": "H1", "g": [0.01, 0.03], "ok": true, "sec": 5492.9, "err": ""}
+{"name": "sh_H2_01", "kind": "sh", "case": "H2", "g": [0.01, 0.03], "ok": true, "sec": 5564.6, "err": ""}
+{"name": "sh_H1_07", "kind": "sh", "case": "H1", "g": [0.2, 0.25], "ok": true, "sec": 924.9, "err": ""}
+{"name": "sh_H2_07", "kind": "sh", "case": "H2", "g": [0.2, 0.25], "ok": true, "sec": 823.6, "err": ""}
+{"name": "sh_H1_00", "kind": "sh", "case": "H1", "g": [0.0, 0.01], "ok": true, "sec": 5976.5, "err": ""}
+{"name": "sh_H2_00", "kind": "sh", "case": "H2", "g": [0.0, 0.01], "ok": true, "sec": 6035.8, "err": ""}
+{"name": "sh_H2_08", "kind": "sh", "case": "H2", "g": [0.25, 0.3], "ok": true, "sec": 643.4, "err": ""}
+{"name": "sh_H1_09", "kind": "sh", "case": "H1", "g": [0.3, 0.35], "ok": true, "sec": 587.8, "err": ""}
+{"name": "sh_H1_08", "kind": "sh", "case": "H1", "g": [0.25, 0.3], "ok": true, "sec": 667.3, "err": ""}
+{"name": "sh_H2_09", "kind": "sh", "case": "H2", "g": [0.3, 0.35], "ok": true, "sec": 567.4, "err": ""}
+{"name": "lo_B1_0", "kind": "lo", "case": "B1", "g": [0.47, 0.48], "ok": true, "sec": 116.8, "err": ""}
+{"name": "lo_B2_0", "kind": "lo", "case": "B2", "g": [0.47, 0.48], "ok": true, "sec": 113.5, "err": ""}
+{"name": "sh_H1_10", "kind": "sh", "case": "H1", "g": [0.35, 0.4], "ok": true, "sec": 552.2, "err": ""}
+{"name": "sh_H2_10", "kind": "sh", "case": "H2", "g": [0.35, 0.4], "ok": true, "sec": 526.6, "err": ""}
+{"name": "lo_B1_1", "kind": "lo", "case": "B1", "g": [0.48, 0.49], "ok": true, "sec": 130.0, "err": ""}
+{"name": "sh_T1", "kind": "sh", "case": "T1", "g": null, "ok": true, "sec": 5.4, "err": ""}
+{"name": "sh_T2", "kind": "sh", "case": "T2", "g": null, "ok": true, "sec": 0.6, "err": ""}
+{"name": "sh_SR", "kind": "sh", "case": "SR", "g": null, "ok": true, "sec": 0.3, "err": ""}
+{"name": "sh_SZ", "kind": "sh", "case": "SZ", "g": null, "ok": true, "sec": 0.3, "err": ""}
+{"name": "sh_UQ", "kind": "sh", "case": "UQ", "g": null, "ok": true, "sec": 3.5, "err": ""}
+{"name": "sh_P1", "kind": "sh", "case": "P1", "g": null, "ok": true, "sec": 15.2, "err": ""}
+{"name": "lo_B2_1", "kind": "lo", "case": "B2", "g": [0.48, 0.49], "ok": true, "sec": 125.5, "err": ""}
+{"name": "sh_L1", "kind": "sh", "case": "L1", "g": null, "ok": true, "sec": 2.1, "err": ""}
+{"name": "sh_L2", "kind": "sh", "case": "L2", "g": null, "ok": true, "sec": 1.7, "err": ""}
+{"name": "sh_P2", "kind": "sh", "case": "P2", "g": null, "ok": true, "sec": 13.9, "err": ""}
+{"name": "sh_Q1", "kind": "sh", "case": "Q1", "g": null, "ok": true, "sec": 4.7, "err": ""}
+{"name": "sh_Q2", "kind": "sh", "case": "Q2", "g": null, "ok": true, "sec": 4.2, "err": ""}
+{"name": "lo_C1", "kind": "lo", "case": "C1", "g": [0.47, 0.5], "ok": true, "sec": 2.4, "err": ""}
+{"name": "lo_C2", "kind": "lo", "case": "C2", "g": [0.47, 0.5], "ok": true, "sec": 2.3, "err": ""}
+{"name": "sh_H2_12", "kind": "sh", "case": "H2", "g": [0.44, 0.47], "ok": true, "sec": 330.3, "err": ""}
+{"name": "sh_H1_11", "kind": "sh", "case": "H1", "g": [0.4, 0.44], "ok": true, "sec": 452.3, "err": ""}
+{"name": "sh_H1_12", "kind": "sh", "case": "H1", "g": [0.44, 0.47], "ok": true, "sec": 355.3, "err": ""}
+{"name": "lo_B1_2", "kind": "lo", "case": "B1", "g": [0.49, 0.5], "ok": true, "sec": 121.3, "err": ""}
+{"name": "sh_H2_11", "kind": "sh", "case": "H2", "g": [0.4, 0.44], "ok": true, "sec": 409.6, "err": ""}
+{"name": "lo_B2_2", "kind": "lo", "case": "B2", "g": [0.49, 0.5], "ok": true, "sec": 113.2, "err": ""}
+45 runs, certified 45 elapsed h 1.79

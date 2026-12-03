@@ -1,0 +1,4 @@
+(1) enclosure failures: 0
+(2) point tests: 563 failures: 0
+(3) control alpha*1e3 certifies (must be False): False
+(3) control sigma*1e-3 certifies (must be False): False

@@ -1,0 +1,33 @@
+1. rho < tau eta^2, min(x,y) <= s, fixed gamma: smallest X/(S gamma) and over kappa
+  gamma 0.5 X/(Sg) 0.24642875 over kappa 0.492858 F>0,T>=0: False tau,eta,rho,s ['0.5', '1.0', '0.2114171', '0.8558159'] a,b 0.14418 2.6391e-17
+  gamma 0.55 X/(Sg) 0.23741857 over kappa 0.527597 F>0,T>=0: True tau,eta,rho,s ['0.5', '1.0', '0.1909915', '0.8575566'] a,b 0.14244 5.5741e-18
+  gamma 0.6 X/(Sg) 0.22591291 over kappa 0.564782 F>0,T>=0: True tau,eta,rho,s ['0.5', '1.0', '0.1681432', '0.8599516'] a,b 0.14005 2.3299e-17
+  gamma 0.7 X/(Sg) 0.19333941 over kappa 0.644465 F>0,T>=0: False tau,eta,rho,s ['0.5', '1.0', '0.1159565', '0.868434'] a,b 0.13157 3.3342e-19
+  gamma 0.8 X/(Sg) 0.14342981 over kappa 0.717149 F>0,T>=0: True tau,eta,rho,s ['0.5', '1.0', '0.06029124', '0.8871729'] a,b 0.11283 5.7847e-17
+  gamma 0.9 X/(Sg) 0.073457512 over kappa 0.734575 F>0,T>=0: False tau,eta,rho,s ['0.5', '1.0', '0.01607108', '0.9267766'] a,b 0.073223 8.1017e-17
+  gamma 0.95 X/(Sg) 0.034727989 over kappa 0.69456 F>0,T>=0: True tau,eta,rho,s ['0.5', '1.0', '0.004027043', '0.9581483'] a,b 0.041852 6.5409e-23
+  gamma 0.96 X/(Sg) 0.027220866 over kappa 0.680522 F>0,T>=0: True tau,eta,rho,s ['0.5', '1.0', '0.002579907', '0.965544'] a,b 0.034456 5.6415e-18
+  gamma 0.99 X/(Sg) 0.0061939672 over kappa 0.619397 F>0,T>=0: True tau,eta,rho,s ['0.5', '0.999978', '0.0001639691', '0.9904844'] a,b 0.0095156 1.2424e-12
+  gamma 0.999 X/(Sg) 0.0005938146 over kappa 0.593815 F>0,T>=0: True tau,eta,rho,s ['0.5', '0.9862335', '1.584008e-6', '0.999034'] a,b 0.00096595 5.0075e-12
+2. rho < tau eta^2, 0.12 <= gamma <= 1/2, F_R = exp(-c), low points
+  smallest 0.045416604 F>0,T>=0: True gamma,tau,eta,rho,s ['0.120008', '0.499938', '0.9999991', '0.4841852', '0.8975206'] x,y 0.0001975 0.00219 F_R 5.8e-10 (exact limit at gamma=0.12: 0.0428582)
+3. strip, far region Q (low coordinate <= 1-4l), without / with the C term
+  no C term smallest 0.830747 gamma,tau,e,l,z,a,c [9.6837e-10, 4.4868e-31, 1.0971, 0.1857, 2.859e-10, 1.0, 0.96321]
+  C term smallest 0.830907 gamma,tau,e,l,z,a,c [9.375e-10, 3.64e-24, 1.0971, 0.1857, 1.2315e-11, 0.99994, 0.82799]
+4. hand inequalities: smallest slack (must be >= 0 up to rounding), then exact check on random points at 60 digits
+  eq:FRlow:  3856942 points with F_R>0, min relative slack 1.1102230246251565e-16 ; delta>=rho s: 2.242658270230645e-07
+  eq:FRlow without F_R>0: violated at 115526 points, smallest kappa there 0.5002784361324829
+  (a): min relative slack 8.724633712679941e-10  (b): min X/gamma 0.5000502375362259  (c): min X/gamma 0.5725750815974447
+  eq:farmargin (C term dropped): 1323888 points, min slack 6.83711296972787e-07
+  eq:twocase: min ratio 1.1572892419943244  AM-GM bound: min ratio 1.0000000000000013
+5. real configurations with several saddles (C between a local max and min of R_tau in p); K_x from the real s_1, s_k
+  configurations 12267 with one / several saddles [12176, 91]
+   g<1/2 rho<tau eta^2 smallest X/(Sg) / required margin 8.2428 (value 0.25759) gamma,tau,eta,rho,C rho^g,s1,sk [0.433497, 0.5, 1.0, 0.22909, 0.452107, 0.851342, 0.851342]
+   g<1/2 rho>=tau eta^2 smallest X/(Sg) / required margin 11.723 (value 0.36634) gamma,tau,eta,rho,C rho^g,s1,sk [0.362275, 0.493699, 1.0, 0.494139, 0.0146345, 0.960309, 0.960309]
+   g<3/32 rho<tau eta^2 smallest X/(Sg) / required margin 7.643 (value 0.23884) gamma,tau,eta,rho,C rho^g,s1,sk [0.00962597, 0.5, 1.0, 0.299733, 0.325716, 0.84516, 0.84516]
+   g<3/32 rho>=tau eta^2 smallest X/(Sg) / required margin 12.068 (value 0.37711) gamma,tau,eta,rho,C rho^g,s1,sk [0.0792293, 0.490609, 1.0, 0.490614, 0.00244467, 0.915722, 0.915722]
+   g>=1/2 rho<tau eta^2 smallest X/(Sg) / required margin 2.0394 (value 0.24785) gamma,tau,eta,rho,C rho^g,s1,sk [0.513874, 0.5, 1.0, 0.205334, 0.484536, 0.855349, 0.855349]
+   g>=1/2 rho<tau eta^2 several saddles smallest X/(Sg) / required margin 2.1538 (value 0.26607) gamma,tau,eta,rho,C rho^g,s1,sk [0.505862, 0.5, 1.0, 0.184431, 0.530449, 0.0122861, 0.843053]
+   g>=1/2 rho>=tau eta^2 smallest X/(Sg) / required margin 3.3868 (value 0.42035) gamma,tau,eta,rho,C rho^g,s1,sk [0.503533, 0.459611, 1.0, 0.460451, 0.117083, 0.986704, 0.986704]
+   g>=1/2 rho>=tau eta^2 several saddles smallest X/(Sg) / required margin 7.8097 (value 0.95873) gamma,tau,eta,rho,C rho^g,s1,sk [0.508954, 0.272698, 1.0, 0.272714, 0.783837, 0.0219987, 0.81351]
+$PY -I -B attack/attack2.py 7  105.53s user 0.62s system 94% cpu 1:52.53 total
