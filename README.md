@@ -29,8 +29,10 @@ python cover_refine.py ../logs/cover_refine_r1.json r2 2
 python cover_refine.py ../logs/cover_refine_r2.json r3 2
 python cover_refine4.py ../logs/cover_refine_r3.json r4 2 # pass 4: wider search for constants (cover_mid2.py)
 python cover_verify_mpfr.py ../logs/cover_refine_r4.json  # proof-grade re-verification in MPFR (80 bits, directed rounding)
+python cover_refine5.py ../logs/cover_refine_r4.json r5 2 # pass 5: sharper corner condition (Kc**) of Proposition 9.18 (cover_mid3.py)
+python cover_verify_mpfr_full.py ../logs/cover_refine_r5.json  # MPFR re-verification, also checks (Kc**) boxes
 python cover_controls.py ../logs/cover_refine_r4.json 200 # deliberate-error controls: every perturbed box must fail
-python cover_volume.py ../logs/cover_union_r4.json ../logs/cover_run_main.json ../logs/cover_refine_r{1,2,3,4}.json
+python cover_volume.py ../logs/cover_union_r5.json ../logs/cover_run_main.json ../logs/cover_refine_r{1,2,3,4,5}.json
 ```
 
 Only the stored (box, constants) pairs matter for the proof: `cover_verify_mpfr.py` re-checks each against Lemma 9.21 independently of the search. The search programs (`cover_mid*.py`) use floating point and only *propose* constants. The certified box lists are on the archive (see `CERTIFICATES.md`); put them in `part2_corners_and_delays/logs/` before running the verifier.

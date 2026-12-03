@@ -12,8 +12,10 @@ These files are too large for GitHub (limit 100 MB per file). They are deposited
 | cover_refine_r3.json | 90,514,003 | 82556d1c30486a7c843e5825b74b0b9ddfc41b46d2b7ff5ad07ae73d611ff04d |
 | cover_refine_r4.json | 287,446,014 | a7caae608786f28686844cb8bc2fddc0169082592c24783c6323ca8c9a716655 |
 | cover_union_r4.json | 241,557,125 | f86f83e07a124ce9ab3a0024a963cbec736fcfe26ff7aa70538a4aac72210bad |
+| cover_refine_r5.json | 353,155,123 | e972c9fbefd49f88dc5c9e68ab4a058c47965afa91fb19eb082b55603ebc606e |
+| cover_union_r5.json | 480,321,521 | 415d140568c267b3e87dc678bdb4a2c3e33a076defcc068fa3e488bc05937fbc |
 
-(`cover_run_main.json` is also in the repository.) A fifth pass (`cover_refine5.py`, using Proposition 9.18) is being added.
+(`cover_run_main.json` is also in the repository.) `cover_union_r5.json` is the union used in Theorem 9.23 (1,831,005 boxes, 99.57% of the admissible volume).
 
 ## Theorem 6.1 (Section 6), saved interval boxes
 
