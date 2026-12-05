@@ -12,11 +12,11 @@ Theorem numbers below are those of the manuscript. The large certificate files (
 |---|---|---|
 | `part1_cross_condition/` | Theorems 6.1 and 6.2, Corollary 6.3 (Section 6, supplement Sections S2–S10) | interval sweeps that produced the saved boxes (`evidence/margin`, `evidence/sharp`, `evidence/gap_to_one`), their logs and verdicts, box re-checkers, three independent C++ re-proofs (`evidence/audit_v8`, `audit_v11`, `audit_v12`), the `meet()` re-run, the outside spot check (`evidence/outside_review_2026-12-03`), and the numerical checks quoted in the paper (`paper_checks/`) |
 | `part2_corners_and_delays/` | Sections 9 and 10: Corollaries 9.5 and 9.12, Theorem 9.7, Theorem 9.23 (the parameter-box cover), Proposition 9.18, and the numerical remarks | `code/` and `logs/` (small logs only) |
-| `audits/` | Sections 9–10 | fresh-context audit reports with their scripts, including a full independent re-proof of every box of the Theorem 9.23 cover (`A_refine_passes_r1_r4/`) |
+| `audits/` | Sections 9–10 | fresh-context audit reports with their scripts, including a full re-proof of every box of the Theorem 9.23 cover by checkers that AI audits wrote separately from the text (`A_refine_passes_r1_r4/`) |
 
 ## Requirements
 
-Python 3.12 (the runs used 3.12.16 for Sections 9–10 and 3.12.14 for Section 6), NumPy 2.5, mpmath 1.4, gmpy2 2.3 (MPFR). The C++ re-proofs in `part1_cross_condition/evidence/audit_v*/` need a C++17 compiler; see the README in each folder. Run Python with `-I` from the folder that holds the script, because scripts use relative paths.
+Python 3.12 (the runs used 3.12.16 for Sections 9–10 and 3.12.14 for Section 6), NumPy 2.5, mpmath 1.4, gmpy2 2.3 (MPFR). The C++ re-proofs in `part1_cross_condition/evidence/audit_v*/` need a C++17 compiler; see the README in each folder. Run Python from the folder that holds the script, because scripts use relative paths. For the Section 9–10 programs in `part2_corners_and_delays/code/`, use plain `python` (not `-I`): `-I` drops the script's folder from the import path, so scripts that import a sibling module (`cover_controls.py`, `cover_verify_mpfr_full.py`, anything importing `cover_mid` or `find_mp`) fail with `ModuleNotFoundError`. The Theorem 6.1 sweeps (`sweep.py`) add their own folder and work with `-I`. Note that `cover_volume.py` writes its first argument (the union file) and `cover_run.py`/`cover_refine*.py` write `../logs/cover_*_<tag>.json`; run them in a copy if you want to keep the archived files untouched.
 
 ## Reproducing the main certificates
 
@@ -41,7 +41,7 @@ Only the stored (box, constants) pairs matter for the proof: `cover_verify_mpfr.
 
 ## Status of the evidence
 
-The manuscript's Table 3 lists, for every result, what supports it, and its Section 6.5 describes how AI tools were used and checked. In brief: the author checked all proofs, programs and certificates; AI systems (Claude, Anthropic; Codex, OpenAI) were used to develop code and proofs and to run independent audits, whose reports are included. Nothing here has been formally verified.
+The manuscript's Table 3 lists, for every result, what supports it, and its Section 6.5 describes how AI tools were used and checked. In brief: the author checked all proofs, programs and certificates; AI systems (Claude, Anthropic; Codex, OpenAI) were used to develop code and proofs and to run fresh-context audits, whose reports are included. Apart from one outside spot check by a person (500 sampled Theorem 6.1 boxes re-proved with their own program; `part1_cross_condition/evidence/outside_review_2026-12-03/`), every audit was done by an AI system. A spot check is not a re-proof. Nothing here has been formally verified.
 
 Known caveats are recorded in the audit reports, among them: the interval library shared by the Section 6 sweeps has a faulty logarithm, which every verifier replaces at start-up (importing the library alone gives the faulty version); and some old logs do not record library versions.
 
