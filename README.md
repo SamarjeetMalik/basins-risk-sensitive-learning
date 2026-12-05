@@ -35,13 +35,13 @@ python cover_controls.py ../logs/cover_refine_r4.json 200 # deliberate-error con
 python cover_volume.py ../logs/cover_union_r5.json ../logs/cover_run_main.json ../logs/cover_refine_r{1,2,3,4,5}.json
 ```
 
-Only the stored (box, constants) pairs matter for the proof: `cover_verify_mpfr.py` re-checks each against Lemma 9.21 independently of the search. The search programs (`cover_mid*.py`) use floating point and only *propose* constants. The certified box lists are on the archive (see `CERTIFICATES.md`); put them in `part2_corners_and_delays/logs/` before running the verifier.
+Only the stored (box, constants) pairs matter for the proof: `cover_verify_mpfr.py` re-checks each against Lemma 9.22 independently of the search. The search programs (`cover_mid*.py`) use floating point and only *propose* constants. The certified box lists are on the archive (see `CERTIFICATES.md`); put them in `part2_corners_and_delays/logs/` before running the verifier.
 
 **Theorem 6.1.** See `part1_cross_condition/evidence/*/README*` and the supplement. In short: `python -I -B as_run/sweep.py 8` from `evidence/sharp/` (45 runs, about 1.7 h on 8 processes) and `python -I -B as_run/sweep.py 7` from `evidence/margin/`; each run ends with a `VERDICT` line. Compare the produced box files with `part1_cross_condition/BOX_FILES_SHA256.txt`.
 
 ## Status of the evidence
 
-The manuscript's Table 6.2 lists, for every result, what supports it. In brief: the author checked all proofs, programs and certificates; AI systems (Claude, Anthropic; Codex, OpenAI) were used to develop code and proofs and to run independent audits, whose reports are included. Nothing here has been formally verified.
+The manuscript's Table 3 lists, for every result, what supports it, and its Section 6.5 describes how AI tools were used and checked. In brief: the author checked all proofs, programs and certificates; AI systems (Claude, Anthropic; Codex, OpenAI) were used to develop code and proofs and to run independent audits, whose reports are included. Nothing here has been formally verified.
 
 Known caveats are recorded in the audit reports, among them: the interval library shared by the Section 6 sweeps has a faulty logarithm, which every verifier replaces at start-up (importing the library alone gives the faulty version); and some old logs do not record library versions.
 
@@ -51,4 +51,4 @@ Absolute paths of the computer the runs were made on were replaced by relative p
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Certificates and logs: CC BY 4.0.
+Code, certificates and logs: MIT (see `LICENSE`), the same licence as the Zenodo record.
