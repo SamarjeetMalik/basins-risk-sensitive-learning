@@ -4,7 +4,7 @@ Programs, logs and audit scripts behind the computer-assisted results of
 
 > S. Malik, *Where does learning end? Basins of attraction for risk-sensitive learners when cooperativity fails* (manuscript, submitted to *Nonlinearity*).
 
-Theorem numbers below are those of the manuscript. The large certificate files (saved interval boxes) are too big for GitHub and are archived at Zenodo, [doi:10.5281/zenodo.24867347](https://doi.org/10.5281/zenodo.24867347), together with a copy of this repository; [`CERTIFICATES.md`](CERTIFICATES.md) lists each file with its SHA-256.
+Theorem numbers below are those of the manuscript. The large certificate files (saved interval boxes) are too big for GitHub and are archived at Zenodo, [doi:10.5281/zenodo.24867346](https://doi.org/10.5281/zenodo.24867346) (this DOI resolves to the latest version), together with a copy of this repository; [`CERTIFICATES.md`](CERTIFICATES.md) lists each file with its SHA-256.
 
 ## What is here
 

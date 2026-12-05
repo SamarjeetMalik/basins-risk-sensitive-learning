@@ -6,4 +6,5 @@ authors:
     given-names: Samarjeet
     affiliation: "Department of Computer Science, Ashoka University"
 license: MIT
-doi: "10.5281/zenodo.24867347"
+doi: "10.5281/zenodo.24867346"
+repository-code: "https://github.com/SamarjeetMalik/basins-risk-sensitive-learning"

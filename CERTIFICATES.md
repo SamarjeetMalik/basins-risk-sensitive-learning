@@ -1,6 +1,6 @@
 # Certificate files (archived separately)
 
-These files are too large for GitHub (limit 100 MB per file). They are deposited at Zenodo: **[doi:10.5281/zenodo.24867347](https://doi.org/10.5281/zenodo.24867347)**. In that record, the cover files below are in `thm9_23_cover_certificates.zip` and the Theorem 6.1 box files in `thm6_1_box_files.zip`.
+These files are too large for GitHub (limit 100 MB per file). They are deposited at Zenodo: **[doi:10.5281/zenodo.24867346](https://doi.org/10.5281/zenodo.24867346)** (resolves to the latest version). In that record, the cover files below are in `thm9_23_cover_certificates.zip` and the Theorem 6.1 box files in `thm6_1_box_files.zip`.
 
 ## Theorem 9.23 (Section 9), certified box lists, in `part2_corners_and_delays/logs/`
 
