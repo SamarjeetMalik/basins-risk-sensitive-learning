@@ -1,0 +1,12 @@
+C 0.40000000000000036
+zbar 0.4797592479827895 supR 0.5048845448748469 R(1-) 0.299999800002913 R(0+) 0.0007729849220531326
+R'' -4.147463039672061 kappa* 115.3844617147853
+NOTE: the zbar, supR, R'' and kappa* lines above come from check_model, which finds zbar by minimize_scalar (about 5.3e-8 low).
+      kappa* from the 30-digit zbar (mpmath, 40 digits) is 115.3844618, so the difference is about 1e-7; the centre start below uses the 30-digit zbar.
+kappa* = 115.3845  kappa*/2 = 57.6922  zbar (minimize_scalar, NOT used for the centre) = 0.4797592480  zbar used for the centre = 0.4797593009
+eps=0.001  diag_low=132.395952  centre=73.411857  nearcurve=73.409739  diag_high=45.865974
+eps=0.0001  diag_low=120.913494  centre=62.922524  nearcurve=62.921940  diag_high=17.158906
+eps=1e-05  diag_low=117.146549  centre=59.407795  nearcurve=59.407880  diag_high=5.561310
+eps=1e-06  diag_low=115.943005  centre=58.252591  nearcurve=58.253473  diag_high=1.763205
+eps=1e-07  diag_low=115.561222  centre=57.874929  nearcurve=57.877912  diag_high=0.557720
+eps=1e-08  diag_low=115.440403  centre=57.751743  nearcurve=57.761236  diag_high=0.176371

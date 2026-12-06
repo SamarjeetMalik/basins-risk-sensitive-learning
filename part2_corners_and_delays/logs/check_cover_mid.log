@@ -1,4 +1,5 @@
 (1) enclosure failures: 0
+point-test files: ['cover_0.49_0.51_0.19_0.21_0.19_0.21_0.39_0.41.json', 'cover_0.49_0.51_0.59_0.61_0.29_0.31_0.29_0.31.json', 'cover_0.5_0.6_0.5_0.6_0.3_0.4_0.3_0.4.json', 'cover_run_main.json']
 (2) point tests: 563 failures: 0
 (3) control alpha*1e3 certifies (must be False): False
 (3) control sigma*1e-3 certifies (must be False): False

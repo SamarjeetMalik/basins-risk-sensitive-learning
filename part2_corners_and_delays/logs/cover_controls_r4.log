@@ -1,1 +1,2 @@
-controls on 200 r4 boxes, wrongly certified: {'a': 0, 's': 0, 'p': 0} N=64 among them 99
+# python cover_controls.py ../logs/cover_refine_r4.json 200 1   (seed 1; rerun 7 Dec 2026)
+controls on 200 boxes of ../logs/cover_refine_r4.json wrongly certified: {'a': 0, 's': 0, 'p': 0} N=64 among them 110

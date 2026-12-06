@@ -1,0 +1,53 @@
+python 3.12.16, numpy 2.5.4, scipy 1.18.1, matplotlib 3.11.2, mpmath 1.4.1
+fig_uncert
+   uncertified admissible share on the grid: 0.004299
+   (a) max share: 0.2694
+   (b) max share: 0.345
+   (c) max share: 0.1892
+   slice A: boxes drawn, uncertified share of its admissible area: (2400, 0.0609)
+   slice B: boxes drawn, uncertified share of its admissible area: (823, 0.1892)
+fig_delaymap
+   (a) min, max: (0.0, 170.407)
+   (a) value at (0.3,0.3), (0.7,0.7), (0.3,0.7): (146.183, 48.87, 88.017)
+   (b) min, max: (0.0, 134.67)
+   (b) value at (0.3,0.3), (0.7,0.7), (0.3,0.7): (126.616, 16.24, 40.632)
+   (c) min, max: (0.0, 121.635)
+   (c) value at (0.3,0.3), (0.7,0.7), (0.3,0.7): (119.074, 5.162, 14.281)
+   nu / |d| for small d: 0.5106
+   (d) eps=0.0001: value at d=0, x=-8, x=+8: (62.922, 114.083, 10.782)
+   (d) eps=0.0001: max |computed - prediction|: 5.23
+   (d) eps=1e-05: value at d=0, x=-8, x=+8: (59.408, 110.778, 7.732)
+   (d) eps=1e-05: max |computed - prediction|: 1.715
+   (d) eps=1e-06: value at d=0, x=-8, x=+8: (58.253, 109.714, 6.694)
+   (d) eps=1e-06: max |computed - prediction|: 0.561
+   (d) eps=1e-07: value at d=0, x=-8, x=+8: (57.875, 109.369, 6.351)
+   (d) eps=1e-07: max |computed - prediction|: 0.185
+   (d) eps=1e-08: value at d=0, x=-8, x=+8: (57.752, 109.256, 6.238)
+   (d) eps=1e-08: max |computed - prediction|: 0.063
+fig_voxels
+   A: gamma=0.2844, voxels (of 32768) with >2% uncertified; uncertified share at this gamma: (234, 0.0062)
+   B: gamma=0.8969, voxels (of 32768) with >2% uncertified; uncertified share at this gamma: (2022, 0.0767)
+fig_regimes
+   (a) max R at tau = 0, .35, .5: (np.float64(1.0434), np.float64(0.50488), np.float64(0.3585))
+   (a) zero counts {region: {zeros: points}}, 201 tau x 229 C: {'below the dashed curve': {1: 19832, 3: 68}, 'on a boundary (left out)': 200, 'grey wedge': {2: 5870}, 'above the max curve': {0: 20059}}
+   (a) points with three zeros: tau range, largest distance below the dashed curve: (0.375, 0.495, 0.01)
+   (b) max |R(1-) - ((1-tau) eta/rho - 1)|: 1.7916666483763777e-09
+   (b) R(0+) range: (1.0973, 1.291)
+   (b) max over tau of [max_z R - R at z = 1e-9] (0 means the max is at the left end): 0.0
+   (b) zero counts {region: {zeros: points}}, 201 tau x 240 C: {'below the dashed line': {0: 6520}, 'edge start': {1: 7500}, 'C > 0': {1: 24004}, 'above the max curve': {0: 5141}, 'on a boundary (left out)': 75, 'cusps': {1: 5000}}
+   thumbnail 1: {'saddle': 0.7376, 'start': 0.0, 'tested': 24}
+   thumbnail 2: {'saddle': 0.4952, 'start': 0.0, 'tested': 24}
+   thumbnail 3: {'saddle': 0.7377, 'start': 1e-05, 'tested': 24}
+   thumbnail 4: {'saddle': 0.8283, 'start': 0.02532, 'tested': 22}
+fig_depgraph
+   edges: 53
+   nodes: 28
+   edges drawn: 28
+   edges shown as marks: 25
+   foundations, left to right: ['3.4', '4.2', '4.10', '9.3']
+fig_art
+   largest sqrt(eps) T below: 116.015
+   log10 range above / below: ((-0.5, 1.756), (-1.301, 1.761))
+fig_gif
+   share out at the end, below / above the boundary: (1.0, 1.0)
+   max number within 0.02 of the ghost: 814

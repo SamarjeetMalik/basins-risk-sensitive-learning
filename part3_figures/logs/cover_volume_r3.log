@@ -1,0 +1,5 @@
+../logs/cover_run_main.json boxes 18743 admissible share 0.7442
+../logs/cover_refine_r1.json boxes 40833 admissible share 0.1414
+../logs/cover_refine_r2.json boxes 115515 admissible share 0.0581
+../logs/cover_refine_r3.json boxes 106698 admissible share 0.0158
+UNION boxes 281789 admissible share 0.959501 uncertified 0.040499

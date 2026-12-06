@@ -1,0 +1,42 @@
+python 3.12.16, numpy 2.5.4, scipy 1.18.1, matplotlib 3.11.2, mpmath 1.4.1
+fig_negC
+   (a) saddle, traced end, q*: (0.8283, 0.025318121823362225, 0.02531645569620253)
+   (a) starts tested beside the boundary: 44
+   (a) trajectories: 20
+   (b) saddle, traced ends: (0.73768, (5.12600121613671e-06, 8.315280277670922e-07))
+   (b) starts tested beside the boundary: 46
+   (b) trajectories: 18
+   (c) p1 on the curve at 1-p2 = 1e-2, 1e-4, 1e-6: [0.12490237611504576, 0.025552386479364624, 0.02531845978889723]
+   (d) grid points with X<0 outside the drained cusp: 0
+   (d) first grid x with g > 0, as a multiple of 1-p2, at 1-p2 = 1.0e-04, 5.5e-03, 4.1e-02: [0.206, 0.158, 0.127]
+   (d) exact root of g = 0, as a multiple of 1-p2, at 1-p2 = 1e-4, 1e-3, 1e-2, 0.1: [0.198, 0.18, 0.142, 0.143]
+   (d) min/max of that ratio over 1-p2 in [1e-4, 0.1] (200 points): (np.float64(0.121), np.float64(0.198))
+   (d) p1/(1-p2) on the curve at 1-p2 = 1e-3, 1e-4: [5.02030382828066, 5.687505020580859]
+fig_delay
+   zbar, C*: (0.4797593009364421, 0.504884544874853)
+   b, kappa* (mpmath): (2.0737316751067034, 115.38446178089514)
+   curve height at p1 = 0.4102285, from the trace (started 1e-3 off the touch point in logits): 0.5500000610456635
+   (a) eps=0 end of (0.4102285,0.55): zbar - m, s: (1.796081872118549e-08, 2.2204460492503126e-16)
+   (a) eps=0 end of (0.4102285,0.5500001): zbar - m: -3.310996365968322e-08
+   curve height at p1 = 0.4102285 by bisection (bracket): (0.550000035168457, 0.5500000351745604)
+   (a) predicted gap to the centre, (kappa*/pi) nu sqrt(b/eps), eps = 1e-6, 1e-7, 1e-8: [0.00095, 0.003004, 0.009499]
+   (a) starts tested beside the curve: 48
+   (b) s/delta at delta = 1e-3, orbit of (0.4102285,0.55): 2.084494473068609
+   (c) sqrt(eps) T at eps=1e-6, start (0.4797593009364421, 0.4797593009364421): 58.25
+   (c) sqrt(eps) T at eps=1e-6, start (0.3, 0.36): 115.73
+   (c) sqrt(eps) T at eps=1e-6, start (0.4102285, 0.55): 58.25
+   (c) sqrt(eps) T at eps=1e-6, start (0.45, 0.62): 0.92
+fig_cover
+   certified: [np.float64(74.42), np.float64(88.56), np.float64(94.37), np.float64(95.95), np.float64(98.27), np.float64(99.57)]
+   uncertified: [np.float64(25.58), np.float64(11.44), np.float64(5.63), np.float64(4.05), np.float64(1.73), np.float64(0.43)]
+   boxes per pass: [18743, 40833, 115515, 106698, 674287, 874929]
+   points gained per pass: [np.float64(14.14), np.float64(5.81), np.float64(1.58), np.float64(2.32), np.float64(1.3)]
+fig_delay_conv
+   rescaled: {'diagonal $(0.05,0.05)$; reference: its limit $\\kappa^*$': [538.0, 552.9, 557.2, 558.5, 559.0, 559.4], 'centre $(\\bar z,\\bar z)$; reference: its limit $\\kappa^*/2$': [497.1, 523.0, 542.5, 560.4, 577.7, 595.1], '$(0.4102285,0.55)$; reference: $\\kappa^*/2$, not its limit': [497.0, 523.0, 542.5, 561.2, 587.2, 690.1], 'diagonal $(0.5,0.5)$; reference: its limit $0$': [1450.4, 1715.9, 1758.6, 1763.2, 1763.7, 1763.7]}
+   kappa: 115.38446178089514
+   b: 2.0737316751067034
+   nu: 1.796081872118549e-08
+   gap: [np.float64(-0.002118), np.float64(-0.000584), np.float64(8.5e-05), np.float64(0.000882), np.float64(0.002983), np.float64(0.009493)]
+   predicted: [3e-05, 9.5e-05, 0.0003, 0.00095, 0.003004, 0.009499]
+   ratio: [-70.506, -6.148, 0.283, 0.928, 0.993, 0.999]
+   values: {0.001: [np.float64(132.395952), np.float64(73.411857), np.float64(73.409739), np.float64(45.865974)], 0.0001: [np.float64(120.913494), np.float64(62.922524), np.float64(62.92194), np.float64(17.158906)], 1e-05: [np.float64(117.146549), np.float64(59.407795), np.float64(59.40788), np.float64(5.56131)], 1e-06: [np.float64(115.943005), np.float64(58.252591), np.float64(58.253473), np.float64(1.763205)], 1e-07: [np.float64(115.561222), np.float64(57.874929), np.float64(57.877912), np.float64(0.55772)], 1e-08: [np.float64(115.440403), np.float64(57.751743), np.float64(57.761236), np.float64(0.176371)]}

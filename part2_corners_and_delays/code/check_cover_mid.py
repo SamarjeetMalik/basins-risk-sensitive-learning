@@ -27,10 +27,14 @@ for _ in range(20000):
 print("(1) enclosure failures:", bad)
 # (2) point test on certified boxes
 import find_mp as F, find_mp3 as F3
-files = glob.glob("../logs/cover_*.json")
+# First-run certificates only (cover_run_main.json and the three trial covers), in sorted order so the sample is reproducible.
+# The *_mpfr_failed.json files are lists, and the refinement passes are checked by cover_verify_mpfr*.py and cover_controls.py.
+files = sorted(f for f in glob.glob("../logs/cover_*.json") if "refine" not in f and "union" not in f and "failed" not in f)
 boxes = []
 for fn in files:
-    dd = json.load(open(fn)); boxes += dd.get("ok", dd.get("certified", []))
+    dd = json.load(open(fn))
+    if isinstance(dd, dict): boxes += dd.get("ok", dd.get("certified", []))
+print("point-test files:", [f.split("/")[-1] for f in files])
 random.shuffle(boxes); fails = 0; n = 0
 for box, ch in boxes[:300]:
     for _ in range(2):
