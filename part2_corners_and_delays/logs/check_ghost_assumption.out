@@ -1,0 +1,6 @@
+zbar = 0.4797593009, C* = 0.5048845449, b = 2.073731675, R_tau(1) = 0.3
+ordering 0 < m0 < zbar < m1 < 1: True;  b > 0: True
+20001 grid points on [m0,1]; 19959 with |z - zbar| > 0.001:
+  max R_tau there = 0.504882394691 at z = 0.4807775;  below C*: True
+  42 grid points within 0.001 of zbar: max R_tau'' there = -4.1457476 (< 0: True)
+Assumption 10.2 holds numerically on this grid: True

@@ -356,7 +356,7 @@ def fig_depgraph():
         bb = badges[n]
         for k, f in enumerate(bb): a.plot([x + .12*(k - (len(bb) - 1)/2)], [y - bh/2 - .1], FOUND[f][0], ms=2.9, mfc=INK, mec=INK, zorder=5, clip_on=False)
     a.legend(handles=[Patch(fc=HAND, ec=INK, lw=.7, label='proof by hand'), Patch(fc=SMALLC, ec=INK, lw=.7, label='small interval certificate'),
-                        Patch(fc=COMPC, ec=INK, lw=.7, label='computer-assisted\n(interval arithmetic)'), Patch(fc='w', ec=INK, lw=.7, ls=(0, (3, 1.5)), label='part has AI review only'),
+                        Patch(fc=COMPC, ec=INK, lw=.7, label='computer-assisted\n(interval arithmetic)'), Patch(fc='w', ec=INK, lw=.7, ls=(0, (3, 1.5)), label='part not checked by the author'),
                         Line2D([], [], color=GREY, lw=.7, marker='>', ms=3, label='$A\\to B$: proof of $B$ cites $A$'),
                         Line2D([], [], ls='', marker='s', ms=3, mfc=INK, mec=INK, label='mark under a box: its proof cites\nthe result with that mark'), Patch(fc='none', ec='none', label='$\\dagger$ lighter check (see caption)')],
                loc='center', ncol=2, bbox_to_anchor=(5.05, -(bands[-1][1] + bands[-1][2]/2)), bbox_transform=a.transData, frameon=False, fontsize=7, handlelength=1.5, columnspacing=1.0, labelspacing=.35)
