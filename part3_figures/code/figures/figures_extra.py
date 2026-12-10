@@ -237,7 +237,7 @@ DEPN = {'prop:squares': 'squares in\nthe basins', 'thm:genbasins': 'exact basins
         'thm:negCuniform': 'explicit,\n$C<-\\tau$', 'lem:cusps': 'drained\ncusps', 'cor:cusps': 'example,\n$-\\tau<C<0$', 'thm:miduniform': 'explicit,\n$-\\tau<C<0$',
         'prop:Kcstar': 'second lever', 'prop:Kcfull': 'whole\nbrackets', 'lem:Cfree': '$C$-free\nconditions', 'thm:cover': 'cover of\na box', 'thm:negCstripcusp': 'strip and\ncusp',
         'thm:worst': 'diagonal is\nthe worst', 'thm:dichotomy': 'full delay\nor none', 'thm:halfdelay': 'half delay'}
-COMP = {'thm:ranges', 'thm:touch', 'cor:onecurve', 'thm:cover'}; SMALL = {'thm:E1', 'cor:negCexample', 'cor:cusps'}; AIONLY = {'thm:worst', 'thm:halfdelay'}
+COMP = {'thm:ranges', 'thm:touch', 'cor:onecurve', 'thm:cover'}; SMALL = {'thm:E1', 'cor:negCexample', 'cor:cusps'}; AIONLY = {'thm:halfdelay'}
 TOPIC = {k: 0 for k in ('prop:squares', 'thm:genbasins', 'prop:edgeend', 'lem:corners', 'thm:cross', 'thm:ranges', 'thm:touch', 'cor:onecurve')}
 TOPIC.update({k: 1 for k in ('thm:incentive', 'thm:sharingbasins')}); TOPIC.update({k: 3 for k in ('thm:worst', 'thm:dichotomy', 'thm:halfdelay')})
 def deps_scan():
