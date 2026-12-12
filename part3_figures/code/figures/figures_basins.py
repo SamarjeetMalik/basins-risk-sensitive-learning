@@ -143,7 +143,7 @@ def handles(*which):
              touch=mk('s', 'w', 'touch point'), edge=mk('D', AMBER, 'zero of $g(\\cdot,1)$ on an edge', 4.8),
              bnd=Line2D([], [], color=RED, lw=1.6, label='boundary curve'), nbnd=Line2D([], [], color=RED, lw=1.6, label='boundary (traced numerically)'),
              diag=Line2D([], [], color=BLUE, lw=1.1, label='diagonal flow'), flow=Line2D([], [], color=FLOW, lw=.8, label='trajectories (numerical)'),
-             neg=Patch(fc=NEGF, ec=NEGH, hatch='/////', lw=.8, label='$X<0$ (grid)'), drain=Patch(fc='none', ec='#666666', hatch='.....', lw=.6, label='drained regions $L^\\circ$, $U^\\circ$'))
+             neg=Patch(fc=NEGF, ec=NEGH, hatch='/////', lw=.8, label='$X<0$ (grid)'), drain=Patch(fc='none', ec='#666666', hatch='.....', lw=.6, label='drained regions $\\Omega_-$, $\\Omega_+$'))
     return [H[w] for w in which]
 
 # ---------------------------------------------------------------- Figure 4.1 (schematic)
@@ -166,8 +166,8 @@ def fig_schematic():
     for q, s in ((0, l), (v, 1-v)): a.add_patch(Rectangle((q, q), s, s, fc='w', lw=0, zorder=1))
     square(a, '(a) what is assumed')
     label(a, .27, .70, '$W$: $X>0$', bg=CROSS, fontsize=9.5)
-    a.annotate('$L^\\circ$: all starts reach $\\zeta_1$;\n$X$ may be negative', (.20, .05), (.34, .10), fontsize=8.5, va='center', ha='left', zorder=11, arrowprops=dict(arrowstyle='-', lw=.6))
-    a.annotate('$U^\\circ$: all starts reach $\\zeta_5$;\n$X$ may be negative', (.85, .95), (.74, .925), fontsize=8.5, va='center', ha='right', zorder=11, arrowprops=dict(arrowstyle='-', lw=.6))
+    a.annotate('$\\Omega_-$: all starts reach $\\zeta_1$;\n$X$ may be negative', (.20, .05), (.34, .10), fontsize=8.5, va='center', ha='left', zorder=11, arrowprops=dict(arrowstyle='-', lw=.6))
+    a.annotate('$\\Omega_+$: all starts reach $\\zeta_5$;\n$X$ may be negative', (.85, .95), (.74, .925), fontsize=8.5, va='center', ha='right', zorder=11, arrowprops=dict(arrowstyle='-', lw=.6))
     for i, z in enumerate(Z): a.text(z + .03, z - .03, '$\\zeta_%d$' % (i+1), fontsize=9, ha='left', va='top', zorder=11, bbox=dict(boxstyle='square,pad=.04', fc='w' if i in (0, 4) else CROSS, ec='none', alpha=.8))
     b.fill_between(x, 0, y2, color=LOW, lw=0, zorder=1); b.fill_between(x, y2, y4, color=MID, lw=0, zorder=1); b.fill_between(x, y4, 1, color=UP, lw=0, zorder=1)
     boundary(b, x, y2, Z[1], at=(.28,)); boundary(b, x, y4, Z[3], at=(.45,)); square(b, '(b) what follows')
@@ -268,7 +268,7 @@ def fig_examples():
     a.fill_between(xx, 0, yy, color=LOW, lw=0, zorder=0); a.fill_between(xx, yy, 1, color=UP, lw=0, zorder=0); info['starts tested beside the boundary in (a)'] = check_boundary(M, sig, xx, yy); info['trajectories drawn in (a)'] = flow(a, M, sig, xx, yy)
     info['heights .1 .3 .5'] = [round(float(np.interp(q, xx, yy)), 3) for q in (.1, .3, .5)]
     boundary(a, X, Y, sig, at=(.45,)); diagonal(a, [0, sig, 1], [1, 1]); touch(a, sig, ms=6.5); sink(a, 1.); a.plot([0, 1], [1, 0], color='#777777', lw=.6, ls=(0, (1, 1.5)), zorder=3); square(a, '(a) trap and saddle merged')
-    label(a, sig+.04, sig+.015, '$(\\sigma,\\sigma)$', ha='left', bg=UP); label(a, .17, .45, 'to $(\\sigma,\\sigma)$\n(curve\nincluded)', bg=LOW); label(a, .76, .90, 'to $(1,1)$', bg=UP)
+    label(a, sig+.04, sig+.015, '$(\\bar z,\\bar z)$', ha='left', bg=UP); label(a, .17, .45, 'to $(\\bar z,\\bar z)$\n(curve\nincluded)', bg=LOW); label(a, .76, .90, 'to $(1,1)$', bg=UP)
     # exact parameters of the Prelec example in general_w_examples.py
     M2 = Model('prelec', 0.7250529723487589, 0.5308016809603548, 0.2593340392557618, 0.12060915622830215, G=2.7669971264937487, L=1., lam=2.25)
     s2 = brentq(M2.D, .7, .95); X, Y = curve(M2, s2, stop=20.); e = brentq(lambda q: M2.g(q, 1.), .03, .06)

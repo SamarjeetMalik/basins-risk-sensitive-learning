@@ -1,0 +1,2 @@
+gam=0.0768278 rho=0.00507833 eta=0.891632 C=0.8543 tau=0.459516->0.5  zeros_tau=[(np.float64(0.43743), '+-')] (D>0 near1:False) zeros_tau2=[(np.float64(0.44877), '+-')]  minX/gam(tau)=-423.966
+gam=0.1 rho=0.05 eta=1 C=3.0000 tau=0.4->0.45  zeros_tau=[(np.float64(0.87242), '+-')] (D>0 near1:False) zeros_tau2=[(np.float64(0.90509), '+-')]  minX/gam(tau)=-47.205

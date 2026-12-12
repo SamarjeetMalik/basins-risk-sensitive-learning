@@ -1,0 +1,3 @@
+eps=0.0001 sqrt(eps)T_diag=2775.6295 ratio=1.02019  worst grid start (0.35, 0.35) sqrt(eps)T=2775.6295
+eps=1e-06 sqrt(eps)T_diag=2726.3918 ratio=1.00209  worst grid start (0.35, 0.35) sqrt(eps)T=2726.3918
+timeout 590 ~/mamba/envs/sage/bin/python -I worst_general_w_2d.py  2.95s user 0.25s system 56% cpu 5.665 total

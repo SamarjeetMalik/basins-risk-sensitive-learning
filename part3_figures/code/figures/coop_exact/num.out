@@ -1,0 +1,4 @@
+formula vs model.py rel 4.566623037963982e-16  vs FD of J rel 9.584831740311788e-07
+N 3000 xi<=0: 615 h(rho)<=0: 652
+viol iff 0 viol min-at-corner 0 viol iv 0 viol v 0
+timeout 580 ~/mamba/envs/sage/bin/python num.py  42.98s user 1.65s system 61% cpu 1:12.41 total

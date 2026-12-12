@@ -1,0 +1,8 @@
+params gam=0.5875 rho=0.1761 eta=0.9308 C=1.9022 tau=0.4601 tau2=0.4743 zeros_low=[(np.float64(0.5369), '-+')] minX/gam=-0.011
+   x=0.05  H_tau=0.9432310  H_tau2=0.9316197  ok
+   x=0.20  H_tau=0.8194323  H_tau2=0.7616855  ok
+   x=0.40  H_tau=0.6621315  H_tau2=0.5558865  ok
+   x=0.60  H_tau=0.4708701  H_tau2=0.3563503  ok
+   x=0.80  H_tau=0.2254371  H_tau2=0.1643768  ok
+   x=0.95  H_tau=0.0430510  H_tau2=0.0355038  ok
+sets 1 violations 0

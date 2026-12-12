@@ -38,8 +38,8 @@ def fig_negC():
     info['(a) starts tested beside the boundary'] = F.check_boundary(MA, s, xx, yy); info['(a) trajectories'] = F.flow(a, MA, s, xx, yy)
     for r in (Rectangle((0, 0), .02, 1), Rectangle((0, 0), 1, .02), Rectangle((0, 0), .35, .35)): r.set(**DRAIN, zorder=3); a.add_patch(r)
     F.boundary(a, X, Y, s, at=(.6,)); F.diagonal(a, [0, s, 1], [-1, 1]); F.sink(a, 0.); F.sink(a, 1.); F.saddle(a, s); F.edgept(a, q, 1); F.edgept(a, 1, q)
-    F.square(a, '(a) $C<-\\tau$: edge start')
-    F.label(a, .08, .27, '$L^\\circ$', bg=LOW); F.label(a, .55, .30, 'to $(0,0)$', bg=LOW); F.label(a, .80, .955, 'to $(1,1)$', bg=UP, fontsize=8)
+    F.square(a, '(a) $C<-\\tau$: edge endpoint')
+    F.label(a, .08, .27, '$\\Omega_-$', bg=LOW); F.label(a, .55, .30, 'to $(0,0)$', bg=LOW); F.label(a, .80, .955, 'to $(1,1)$', bg=UP, fontsize=8)
     F.label(a, .14, .93, '$(q^*,1)$', bg=LOW); F.label(a, .90, .10, '$(1,q^*)$', bg=LOW)
     # (b) Corollary cor:cusps: w = q^(1/2), rho = 3/5, eta = 3/10, tau = 3/10, C = -1/10.  phi(u) = min(u^2/2, 1/20).
     MB = Model('power', .5, .6, .3, .3, C=-.1); z = F.zeros(MB); assert len(z) == 1; sB = z[0]
@@ -51,9 +51,9 @@ def fig_negC():
     for P in (np.c_[np.r_[0, xv, 0], np.r_[0, yv, 1]], np.c_[np.r_[0, yv, 1], np.r_[0, xv, 0]]): b.add_patch(plt.Polygon(P, closed=True, **DRAIN, zorder=3))
     b.add_patch(Rectangle((0, 0), .2, .2, **DRAIN, zorder=3))
     F.boundary(b, XB, YB, sB, at=(.55,)); F.diagonal(b, [0, sB, 1], [-1, 1]); F.sink(b, 0.); F.sink(b, 1.); F.saddle(b, sB)
-    F.square(b, '(b) $-\\tau<C<0$: corner start')
+    F.square(b, '(b) $-\\tau<C<0$: corner endpoint')
     b.annotate('$\\mathcal S$', (.025, .40), (.15, .43), fontsize=8.5, ha='center', va='center', zorder=11, bbox=dict(boxstyle='square,pad=.12', fc=LOW, ec='none', alpha=.88), arrowprops=dict(arrowstyle='-', lw=.6))
-    b.annotate('$\\sigma\\mathcal S$', (.40, .025), (.43, .14), fontsize=8.5, ha='center', va='center', zorder=11, bbox=dict(boxstyle='square,pad=.12', fc=LOW, ec='none', alpha=.88), arrowprops=dict(arrowstyle='-', lw=.6)); F.label(b, .55, .30, 'to $(0,0)$', bg=LOW); F.label(b, .80, .955, 'to $(1,1)$', bg=UP, fontsize=8)
+    b.annotate('$\\iota\\mathcal S$', (.40, .025), (.43, .14), fontsize=8.5, ha='center', va='center', zorder=11, bbox=dict(boxstyle='square,pad=.12', fc=LOW, ec='none', alpha=.88), arrowprops=dict(arrowstyle='-', lw=.6)); F.label(b, .55, .30, 'to $(0,0)$', bg=LOW); F.label(b, .80, .955, 'to $(1,1)$', bg=UP, fontsize=8)
     # (c) the top-left corner of (a): u = 1 - p2 on a log scale, p1 linear
     u = np.logspace(-6, -1, 400)
     def side(X_, Y_):
@@ -64,7 +64,7 @@ def fig_negC():
     c.set_xscale('log'); c.set_xlim(1e-6, 4e-2); c.set_ylim(0, .2); c.minorticks_off()
     c.set_xticks([1e-6, 1e-4, 1e-2]); c.set_xticklabels(['$10^{-6}$', '$10^{-4}$', '$10^{-2}$']); c.set_yticks([q, .1, .2]); c.set_yticklabels(['$q^*$', '$0.1$', '$0.2$'])
     c.set_xlabel('distance to the top edge, $1-p_2$', labelpad=1); c.set_ylabel('$p_1$', labelpad=1); c.set_title('(c) the top-left corner of (a)', pad=5)
-    F.label(c, 3e-3, .165, 'to $(1,1)$', bg=UP, fontsize=8); F.label(c, 7e-3, .037, 'to $(0,0)$', bg=LOW, fontsize=8); F.label(c, 1e-5, .01, '$L^\\circ$', fontsize=8)
+    F.label(c, 3e-3, .165, 'to $(1,1)$', bg=UP, fontsize=8); F.label(c, 7e-3, .037, 'to $(0,0)$', bg=LOW, fontsize=8); F.label(c, 1e-5, .01, '$\\Omega_-$', fontsize=8)
     info['(c) p1 on the curve at 1-p2 = 1e-2, 1e-4, 1e-6'] = [float(np.interp(v, uA, xA)) for v in (1e-2, 1e-4, 1e-6)]
     # (d) the top-left corner of (b) on log scales
     U, Xg = np.meshgrid(np.logspace(-4, math.log10(.3), 400), np.logspace(-10, 0, 400)); uu = U[0]; xg = Xg[:, 0]
@@ -137,7 +137,7 @@ def fig_delay():
     a.set_title('(a) starts at $\\varepsilon=0$', pad=7)
     F.label(a, .53, .325, '$\\sqrt\\varepsilon\\,T_\\varepsilon\\to\\kappa^*$', bg=LOW, fontsize=8); F.label(a, .565, .665, '$\\sqrt\\varepsilon\\,T_\\varepsilon\\to0$', bg=UP, fontsize=8)
     # (b) the same three orbits in (delta, s)
-    th0 = .8                                                       # illustrative cone opening; theta_0 = k/(4 C_1) is not computed
+    th0 = .8                                                       # illustrative cone opening; theta_0 = k/(4 K_1) is not computed
     dv = np.linspace(0, .2, 50); b.fill_between(dv, 0, th0*dv, color='#E4E4E4', lw=0, zorder=0); b.plot(dv, th0*dv, color='#555555', lw=.7, ls=(0, (4, 2)), zorder=1)
     for p in (T1, TN, TE):
         P = orbit(p, T=3000, n=20000); m, Mx = P.min(0), P.max(0); d, s = sig - m, .5*np.log(Mx/m); k = d > -.06

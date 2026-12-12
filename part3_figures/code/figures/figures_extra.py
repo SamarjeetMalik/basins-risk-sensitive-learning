@@ -206,13 +206,13 @@ def fig_regimes():
     def reg_b(i, t, C):
         lc = (1 - t)*.3/.6 - 1; e = [abs(C - R0[i]), abs(C), abs(C + t), abs(C - lc)]
         if min(e) < 1e-6: return None
-        return 'above the max curve' if C > R0[i] else 'C > 0' if C > 0 else 'cusps' if C > -t else 'edge start' if C > lc else 'below the dashed line'
+        return 'above the max curve' if C > R0[i] else 'C > 0' if C > 0 else 'cusps' if C > -t else 'edge endpoint' if C > lc else 'below the dashed line'
     zb = zero_counts(R, np.linspace(-.945, 1.445, 240), reg_b); info['(b) zero counts {region: {zeros: points}}, 201 tau x 240 C'] = zb
-    assert set(zb['above the max curve']) == {0} and set(zb['below the dashed line']) == {0} and all(set(zb[k]) == {1} for k in ('C > 0', 'cusps', 'edge start'))
+    assert set(zb['above the max curve']) == {0} and set(zb['below the dashed line']) == {0} and all(set(zb[k]) == {1} for k in ('C > 0', 'cusps', 'edge endpoint'))
     b.set_xlim(0, .5); b.set_ylim(bot, top); b.set_xlabel('sharing $\\tau$', labelpad=1); b.set_ylabel('payoff coefficient $C$', labelpad=2)
     b.set_title('(b) $\\gamma=\\frac12$, $\\rho=\\frac35$, $\\eta=\\frac3{10}$', pad=5, fontsize=9)
     F.label(b, .25, 1.33, 'every start $\\to(1,1)$', bg=UP, fontsize=7.5); F.label(b, .25, .82, 'one curve, corner to corner', bg=MID, fontsize=7.5)
-    F.label(b, .43, -.15, 'cusps', bg='#DCE6DD', fontsize=7.5); F.label(b, .32, -.47, 'edge start', bg='#ECE3A6', fontsize=7.5); F.label(b, .25, -.86, 'every start $\\to(0,0)$', bg=LOW, fontsize=7.5)
+    F.label(b, .43, -.15, 'cusps', bg='#DCE6DD', fontsize=7.5); F.label(b, .32, -.47, 'edge endpoint', bg='#ECE3A6', fontsize=7.5); F.label(b, .25, -.86, 'every start $\\to(0,0)$', bg=LOW, fontsize=7.5)
     b.text(.012, .03, '$C=0$', fontsize=7, ha='left', va='bottom'); ang = math.degrees(math.atan2(-.1*b.bbox.height/(top - bot), .1*b.bbox.width/.5)); b.text(.40, -.395, '$C=-\\tau$', fontsize=7, ha='center', va='bottom', rotation=ang, rotation_mode='anchor')
     for (t, c_, k, dx, dy) in ((.3, .5, '2', -.035, .07), (.3, -.1, '3', .042, -.035), (.1, -.2, '4', 0, -.1)):
         b.plot([t], [c_], 'x', ms=4.2, mec=INK, mew=1.1, zorder=6); marker(b, t, c_, k, dx=dx, dy=dy)
@@ -232,14 +232,14 @@ def fig_regimes():
 # Table tab:evidence.  Result numbers are read from manuscript_iop/main.aux and checked against the SIAM build.
 DEPN = {'prop:squares': 'squares in\nthe basins', 'thm:genbasins': 'exact basins', 'prop:edgeallC': 'edge\nincentive', 'prop:edgeend': 'no start where\n$g$ turns negative',
         'lem:corners': 'draining\ncorners', 'thm:cross': 'the cross is\nenough', 'thm:ranges': 'the cross\ncondition holds', 'thm:touch': 'a touch point', 'cor:onecurve': 'at most\none curve',
-        'thm:incentive': 'sharing raises\nincentives', 'thm:sharingbasins': 'more sharing,\nlarger basin', 'thm:stripstart': 'strip $\\Rightarrow$\nedge start',
-        'thm:E1': 'edge start,\ncooperative', 'thm:negC': 'edge start,\n$C<-\\tau$', 'cor:negCexample': 'example,\n$C<-\\tau$', 'cor:Czero': 'the case\n$C=0$',
+        'thm:incentive': 'sharing raises\nincentives', 'thm:sharingbasins': 'more sharing,\npaths move up', 'thm:sharingnocoop': 'no shrinking,\nany $\\tau$', 'thm:stripstart': 'strip $\\Rightarrow$\nedge point',
+        'thm:E1': 'edge point,\ncooperative', 'thm:negC': 'edge point,\n$C<-\\tau$', 'cor:negCexample': 'example,\n$C<-\\tau$', 'cor:Czero': 'the case\n$C=0$',
         'thm:negCuniform': 'explicit,\n$C<-\\tau$', 'lem:cusps': 'drained\ncusps', 'cor:cusps': 'example,\n$-\\tau<C<0$', 'thm:miduniform': 'explicit,\n$-\\tau<C<0$',
         'prop:Kcstar': 'second lever', 'prop:Kcfull': 'whole\nbrackets', 'lem:Cfree': '$C$-free\nconditions', 'thm:cover': 'cover of\na box', 'thm:negCstripcusp': 'strip and\ncusp',
         'thm:worst': 'diagonal is\nthe worst', 'thm:dichotomy': 'full delay\nor none', 'thm:halfdelay': 'half delay'}
-COMP = {'thm:ranges', 'thm:touch', 'cor:onecurve', 'thm:cover'}; SMALL = {'thm:E1', 'cor:negCexample', 'cor:cusps'}; AIONLY = {'thm:halfdelay'}
+COMP = {'thm:ranges', 'thm:touch', 'cor:onecurve', 'thm:cover'}; SMALL = {'thm:E1', 'cor:negCexample', 'cor:cusps'}; AIONLY = {'thm:halfdelay', 'thm:sharingnocoop', 'cor:Czero'}
 TOPIC = {k: 0 for k in ('prop:squares', 'thm:genbasins', 'prop:edgeend', 'lem:corners', 'thm:cross', 'thm:ranges', 'thm:touch', 'cor:onecurve')}
-TOPIC.update({k: 1 for k in ('thm:incentive', 'thm:sharingbasins')}); TOPIC.update({k: 3 for k in ('thm:worst', 'thm:dichotomy', 'thm:halfdelay')})
+TOPIC.update({k: 1 for k in ('thm:incentive', 'thm:sharingbasins', 'thm:sharingnocoop')}); TOPIC.update({k: 3 for k in ('thm:worst', 'thm:dichotomy', 'thm:halfdelay')})
 def deps_scan():
     import re
     R = os.path.join(HERE, '..', '..'); main = open(os.path.join(R, 'manuscript', 'NONLINEARITY_MANUSCRIPT.tex')).read().replace('\\input{sections_new}', open(os.path.join(R, 'manuscript', 'sections_new.tex')).read())
@@ -269,18 +269,18 @@ def numbers():
     return num
 FOUND = {'prop:squares': ('o', 'squares in\nthe basins'), 'thm:genbasins': ('s', 'exact\nbasins'), 'prop:edgeallC': ('^', 'edge\nincentive'), 'prop:edgeend': ('D', 'no start\nwhere $g<0$')}
 SHORT = {'lem:corners': 'draining\ncorners', 'thm:cross': 'the cross\nsuffices', 'thm:ranges': 'cross\ncondition', 'thm:touch': 'touch\npoint',
-         'cor:onecurve': 'at most\none curve', 'thm:incentive': 'incentive\nrises', 'thm:sharingbasins': 'basin\ngrows', 'thm:stripstart': 'strip $\\Rightarrow$\nedge start',
-         'thm:E1': 'cooperative\nedge start', 'thm:negC': 'edge start,\n$C{<}{-\\tau}$', 'cor:negCexample': 'example,\n$C{<}{-\\tau}$', 'cor:Czero': 'the case\n$C=0$',
+         'cor:onecurve': 'at most\none curve', 'thm:incentive': 'incentive\nrises', 'thm:sharingbasins': 'paths\nmove up', 'thm:sharingnocoop': 'basin grows,\nany $\\tau$', 'thm:stripstart': 'strip $\\Rightarrow$\nedge point',
+         'thm:E1': 'cooperative\nedge point', 'thm:negC': 'edge point,\n$C{<}{-\\tau}$', 'cor:negCexample': 'example,\n$C{<}{-\\tau}$', 'cor:Czero': 'the case\n$C=0$',
          'thm:negCuniform': 'explicit,\n$C{<}{-\\tau}$', 'lem:cusps': 'drained\ncusps', 'cor:cusps': 'example,\n$-\\tau{<}C{<}0$', 'thm:miduniform': 'explicit,\n$-\\tau{<}C{<}0$',
          'prop:Kcstar': 'second\nlever', 'prop:Kcfull': 'whole\nbrackets', 'lem:Cfree': '$C$-free\nconditions', 'thm:cover': 'cover of\na box', 'thm:negCstripcusp': 'strip and\ncusp',
          'thm:worst': 'diagonal is\nthe worst', 'thm:dichotomy': 'full delay\nor none', 'thm:halfdelay': 'half\ndelay'}
-LANES = [('Basins and the cross', ['lem:corners', 'thm:cross', 'thm:ranges', 'thm:touch', 'cor:onecurve']), ('Sharing', ['thm:incentive', 'thm:sharingbasins']),
-         ('Edge starts and $C<0$', ['thm:stripstart', 'lem:Cfree', 'thm:E1', 'thm:negC', 'cor:Czero', 'cor:negCexample', 'thm:negCuniform', 'lem:cusps', 'thm:miduniform', 'cor:cusps',
+LANES = [('Basins and the cross', ['lem:corners', 'thm:cross', 'thm:ranges', 'thm:touch', 'cor:onecurve']), ('Sharing', ['thm:incentive', 'thm:sharingbasins', 'thm:sharingnocoop']),
+         ('Edge endpoints and $C<0$', ['thm:stripstart', 'lem:Cfree', 'thm:E1', 'thm:negC', 'cor:Czero', 'cor:negCexample', 'thm:negCuniform', 'lem:cusps', 'thm:miduniform', 'cor:cusps',
                                      'prop:Kcstar', 'prop:Kcfull', 'thm:negCstripcusp', 'thm:cover']), ('Delay after the trap vanishes', ['thm:worst', 'thm:dichotomy', 'thm:halfdelay'])]
 # Hand layout: (column, row) in each lane, so that every arrow either joins neighbouring boxes or is routed around the boxes.
 LAYOUT = [('Basins and the cross', 1.0, {'lem:corners': (0, 1), 'thm:cross': (1, 0), 'thm:ranges': (2, 0), 'thm:touch': (2, 1), 'cor:onecurve': (3, 0)}),
-          ('Sharing', 1.0, {'thm:incentive': (0, 0), 'thm:sharingbasins': (1, 0)}),
-          ('Edge starts and $C<0$', 1.35, {'thm:E1': (0, 0), 'cor:negCexample': (1, 0), 'lem:cusps': (2, 0), 'cor:cusps': (3, 0),
+          ('Sharing', 1.0, {'thm:incentive': (0, 0), 'thm:sharingbasins': (1, 0), 'thm:sharingnocoop': (1, 1)}),
+          ('Edge endpoints and $C<0$', 1.35, {'thm:E1': (0, 0), 'cor:negCexample': (1, 0), 'lem:cusps': (2, 0), 'cor:cusps': (3, 0),
                                            'thm:stripstart': (0, 1), 'thm:negC': (1, 1), 'thm:negCuniform': (2, 1), 'thm:miduniform': (3, 1), 'prop:Kcstar': (4, 1),
                                            'prop:Kcfull': (5, 1), 'thm:cover': (6, 1), 'cor:Czero': (0, 2), 'thm:negCstripcusp': (5, 2), 'lem:Cfree': (6, 2)}),
           ('Delay after the trap vanishes', 1.0, {'thm:worst': (0, .5), 'thm:dichotomy': (1, 0), 'thm:halfdelay': (1, 1)})]
@@ -341,8 +341,13 @@ def fig_depgraph():
     yl = y17 + dn - .2; R[('prop:Kcstar', 'thm:cover')] = [(x17 + .3, y17 + dn), (x17 + .3, yl), (x23 - .3, yl), (x23 - .3, y23 + dn)]
     (xa, ya), (xt, yt) = P('lem:corners'), P('thm:touch'); R[('lem:corners', 'thm:touch')] = [(xa + bw/2, ya), (xt - bw/2, yt)]   # the cell between them is empty
     R[('lem:Cfree', 'thm:cover')] = [(x23 + .1, y23 - lane_rs['thm:cover'] + up), (x23 + .1, y23 + dn)]
+    # Theorem 7.4 (added 11 Dec 2026) is cited from the computer-assisted results of the first lane
+    (x61, y61), (x62, y62), (x63, y63), (xN, yN) = P('thm:ranges'), P('thm:touch'), P('cor:onecurve'), P('thm:sharingnocoop')
+    yA = y61 + dn - .1; R[('thm:ranges', 'thm:sharingnocoop')] = [(x61 + .3, y61 + dn), (x61 + .3, yA), (xN - .25, yA), (xN - .25, yN + up)]
+    R[('cor:onecurve', 'thm:sharingnocoop')] = [(x63 + .25, y63 + dn), (x63 + .25, yN + .1), (xN - bw/2, yN + .1)]
+    R[('thm:touch', 'thm:sharingnocoop')] = [(x62 + bw/2, y62 - .15), (xN - bw/2, yN - .15)]
     for a_, b_ in Ein:
-        hop = a_ == 'thm:negCuniform' and b_ in ('lem:cusps', 'cor:cusps')   # these two cross the routed thm:negC -> thm:miduniform line
+        hop = (a_ == 'thm:negCuniform' and b_ in ('lem:cusps', 'cor:cusps')) or (a_, b_) == ('cor:onecurve', 'thm:sharingnocoop')   # these two cross the routed thm:negC -> thm:miduniform line
         if (a_, b_) in R: arrow(R[(a_, b_)], hop=hop); continue
         (x0, y0), (x1, y1) = P(a_), P(b_)
         if abs(x1 - x0) < 1e-9:   # same column; enter left of the marks under the upper box

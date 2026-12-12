@@ -22,3 +22,10 @@ Checked on 7 Dec 2026 from a fresh copy of this folder: these ten figures (cross
 Two figures need the manuscript source as well, which is in the submission's source package rather than here: `figures_new.py fig_cover` checks a theorem number against the manuscript's `.aux` file, and `figures_extra.py fig_depgraph` reads the citations inside each proof of the `.tex` files. Both expect the layout `<root>/manuscript/`, `<root>/supplement/`, `<root>/manuscript_iop/` next to `code/` and `logs/`.
 
 To remake the data files from scratch: `extract_cover_boxes.py` needs the certified box lists `logs/cover_run_main.json` and `logs/cover_refine_r1.json` ... `cover_refine_r5.json` (in the Zenodo archive, about 1 GB), then `cover_grid.py`; `delay_maps.py map|art|cut|movie` integrates the ODE on grids of starts (hours on 10 processes).
+
+## Checks for the results added on 11 December 2026
+These are numerical checks the manuscript quotes, not figure programs, and they are not part of any proof. The audits behind them are in `audits/additions_2026-12-11/`.
+- `code/figures/sharing_pathorder.py` (Remark 7.5): two learning paths that cross when sharing grows. Output in `sharing_pathorder.out`. Needs SymPy and SciPy.
+- `code/figures/worst_general_w.py 0.001` (Remark 10.5): the Prelec example. It compares the diagonal passage time with κ*. Output in `worst_general_w.out`.
+- `code/figures/worst_general_w_2d.py` (Remark 10.5): the full 2D flow from 91 starts. Output in `worst_general_w_2d.out`.
+- `code/figures/coop_exact/` (Lemma 5.3): random tests (`num.py`) and interval certificates (`cert.py`, with failing controls in `cert_check.py`). See its README.

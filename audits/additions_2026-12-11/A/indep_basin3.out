@@ -1,0 +1,11 @@
+gam=0.2666 rho=0.3585 eta=0.9798 C=0.5353 tau=0.4766->0.5000 zeros_tau=[(np.float64(0.45394), '+-'), (np.float64(0.55074), '-+')] zeros_tau2=[] minX/gam=-0.000
+   x=0.05 H_tau=0.9454610 H_tau2=0.0000000 ok
+   x=0.30 H_tau=0.7587185 H_tau2=0.0000000 ok
+   x=0.60 H_tau=0.4992132 H_tau2=0.0000000 ok
+   x=0.90 H_tau=0.1040634 H_tau2=0.0000000 ok
+gam=0.2616 rho=0.3666 eta=0.9886 C=0.4379 tau=0.4734->0.5000 zeros_tau=[(np.float64(0.29139), '+-'), (np.float64(0.69628), '-+')] zeros_tau2=[(np.float64(0.3215), '+-'), (np.float64(0.63494), '-+')] minX/gam=-0.006
+   x=0.05 H_tau=0.9669498 H_tau2=0.9591343 ok
+   x=0.30 H_tau=0.8845206 H_tau2=0.8418215 ok
+   x=0.60 H_tau=0.7699078 H_tau2=0.6675184 ok
+   x=0.90 H_tau=0.2462611 H_tau2=0.1654596 ok
+sets 2 tries 20000 violations 0

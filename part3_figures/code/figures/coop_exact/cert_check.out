@@ -1,0 +1,6 @@
+formula vs model.py rel 4.566623037963982e-16  vs FD of J rel 9.584831740311788e-07
+N 3000 xi<=0: 615 h(rho)<=0: 652
+viol iff 0 viol min-at-corner 0 viol iv 0 viol v 0
+control (0.5, 0.4, 1, 0.0, 1.0) h(rho)= 1.1067971810589328 certified False boxes 15 fail box (mpf('0.99993896484375'), mpf('1.0'), mpf('0.99993896484375'), mpf('1.0'))
+control (0.5, 0.6, 1, 0.5, 0.0) h(rho)= 0.49488120534872554 certified False boxes 68 fail box (mpf('0.004638671875'), mpf('0.00469970703125'), mpf('0.25'), mpf('0.25006103515625'))
+control (0.3, 0.3, 0.9, 0.5, 0.2) h(rho)= -0.2903522091399789 certified True boxes 21 fail box None
