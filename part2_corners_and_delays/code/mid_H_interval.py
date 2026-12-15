@@ -1,4 +1,5 @@
-"""Certificate for open problem 3 (-tau < C < 0): Assumption 4.1 for
+"""[Rounding fix of 14 Dec 2026: C3b upper x-edge now outward-rounded; exact coverage self-check added.]
+Certificate for open problem 3 (-tau < C < 0): Assumption 4.1 for
 gamma=1/2, rho=3/5, eta=3/10, tau=3/10, C=-1/10   (so C+tau=1/5>0, g11>0, edge incentive h>0 on (0,1)).
 
 u = 1-y.  phi(u) = min(u^2/2, x0), x0 = 1/20.   S = {x <= phi(1-y)},  sigma(S) its mirror image.
@@ -15,7 +16,7 @@ Pieces (A = analytic, I = interval; all with mpmath.iv, sqrt only, no fractional
     This covers S with u > 3/8, the partner-small half for sigma(S) and S, and D<0 on (0,5/8).
  C5 (I): X > 0 on [x1,1]x[ell,1] U [ell,1]x[x1,1]  (W minus the cusps is inside this set).
 """
-from mpmath import iv, mpf
+from mpmath import iv, mpf, mp
 import time
 iv.prec = 80
 F = iv.mpf
@@ -37,6 +38,13 @@ def X(x, y):
         r = 1/sq(Q[k]); s = s + gam*a[k]*r*r*r*((1-gam)*vr[k] + gam*cc[k]*Q[k])
     return s
 def phi(u): return min(u*u/2, mpf(1)/20)
+def phi_up(u):
+    # Rounding fix (14 Dec 2026): an upper bound for the exact min(u^2/2, 1/20), with outward rounding.
+    # phi(u) above rounds to nearest at 53 bits and fell below the exact value in 21 of the 64 strips,
+    # leaving slivers of width < 1e-19 uncovered.
+    # Endpoints are read exactly (80-bit) from the interval results.
+    U = F(u); hi = lambda I: mp.make_mpf(I._mpi_[1])
+    return min(hi(U*U/2), hi(F(1)/20))
 
 def certify(f, box, sign, maxdepth=34):
     stack, n = [(box, 0)], 0
@@ -71,10 +79,20 @@ us = [mpf("0.0499") + (mpf(3)/8 - mpf("0.0499"))*i/64 for i in range(65)]   # st
 ok3, n3 = True, 0
 for i in range(64):
     ul, uh = us[i], us[i+1]
-    r = certify(g_xu, ((mpf(10)**-6, phi(uh)), (ul, uh)), -1)
+    r = certify(g_xu, ((mpf(10)**-6, phi_up(uh)), (ul, uh)), -1)
     n3 += r[1]
     if not r[0]: ok3 = False; print("C3b FAIL", r); break
 res["C3b S strip g<0"] = (ok3, n3, None)
+# Coverage self-check in exact rationals (14 Dec 2026): the strips tile [ua', 3/8] with ua' < 1/20, each strip's
+# x-range reaches at least the exact min(uh^2/2, 1/20), and C3b starts at or below the x where C3a stops.
+from fractions import Fraction as Fr
+def fr(x):
+    m, e = int(x.man), int(x.exp)
+    return Fr(m*2**e) if e >= 0 else Fr(m, 2**-e)
+cov = fr(us[0]) < Fr(1, 20) and fr(us[-1]) >= Fr(3, 8)
+cov = cov and all(fr(phi_up(us[i+1])) >= min(fr(us[i+1])**2/2, Fr(1, 20)) for i in range(64))
+cov = cov and fr(mpf(10)**-6) <= fr(mp.make_mpf(xt._mpi_[0]))
+res["C3 coverage (exact)"] = (cov, 0, None)
 # C5: X>0 away from cusps and square
 res["C5a X>0"] = certify(X, ((mpf("0.0099"), mpf(1)), (mpf("0.1999"), mpf(1))), +1)   # start below 1/100 and 1/5: no binary sliver
 res["C5b X>0"] = certify(X, ((mpf("0.1999"), mpf(1)), (mpf("0.0099"), mpf(1))), +1)
