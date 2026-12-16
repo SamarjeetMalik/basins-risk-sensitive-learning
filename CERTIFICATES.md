@@ -53,5 +53,5 @@ Key to the column headings:
 
 - The 14 Dec re-runs used Python 3.12.16, mpmath 1.4.1, sympy 1.14.0 and NumPy 2.5.4 (conda environment `sage`).
 - The supplement records NumPy 2.5.5 for the sharp sweep (see `sharp/as_run/sweep.out`).
-- `meet_check/README.md` records NumPy 2.5.3 for its byte-identical rerun.
-- Byte-identical output across NumPy patch versions is plausible but has not been checked. Each log records the version it was produced with, and that version is the one to rely on.
+- The meet-check rerun of 2 Dec recorded NumPy 2.5.3 in its own log (`meet_check/sharp_sweep.out`), so the README's "NumPy 2.5.3" is correct; its margin log records only Python 3.12.14. The supplement (Section S8) now lists the version of each rerun.
+- Byte-identical output across NumPy 2.5.3 and 2.5.5 has been observed for the 45 sharp runs (same box-file SHA-256); it is not guaranteed in general. Each log records the version it was produced with, and that version is the one to rely on.

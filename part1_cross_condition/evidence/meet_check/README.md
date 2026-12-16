@@ -13,7 +13,7 @@
 
 **All 103 new box files have the same SHA-256 as the saved ones** in `BOX_FILES_SHA256.txt`. So these saved certificates reproduce byte for byte from the programs in this package.
 
-**What this doesn't show.** It shows that no empty intersection occurred in these runs, not that the enclosures are correct. It ran on the same Apple ARM64 computer as the original runs (Python 3.12.14, NumPy 2.5.3, mpmath 1.4.1). It didn't instrument the C++ programs: audit v12's `meet()` (`audit_v12/ind/iv.hpp`) falls back to the first enclosure when the intersection is empty, and the gamma <= 0.95 program's (`margin/rerun_v11/iv.hpp`) has no test. It didn't cover `margin/as_run_co` (the 9 co runs, which no result uses) or the near-one run. A run on other hardware would be stronger evidence.
+**What this doesn't show.** It shows that no empty intersection occurred in these runs, not that the enclosures are correct. It ran on the same Apple ARM64 computer as the original runs (Python 3.12.14, NumPy 2.5.3, mpmath 1.4.1, as the first line of `sharp_sweep.out` records; `margin_sweep.out` records only Python 3.12.14). The original `sharp/as_run` sweep, earlier the same day, recorded NumPy 2.5.5, so the byte-identical box files were produced under two NumPy patch versions. It didn't instrument the C++ programs: audit v12's `meet()` (`audit_v12/ind/iv.hpp`) falls back to the first enclosure when the intersection is empty, and the gamma <= 0.95 program's (`margin/rerun_v11/iv.hpp`) has no test. It didn't cover `margin/as_run_co` (the 9 co runs, which no result uses) or the near-one run. A run on other hardware would be stronger evidence.
 
 **To repeat it** (about 2 hours on 8 cores; Python with `numpy` and `mpmath`):
 ```
