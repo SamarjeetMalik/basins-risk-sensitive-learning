@@ -2,7 +2,7 @@
 
 Programs, logs and audit scripts behind the computer-assisted results of
 
-> S. Malik, *Where does learning end? Basins of attraction for risk-sensitive learners when cooperativity fails* (manuscript, submitted to *Nonlinearity*).
+> S. Malik, *Where does learning end? Basins of attraction for risk-sensitive learners when cooperativity fails* (manuscript, prepared for submission to *Nonlinearity*).
 
 Theorem numbers below are those of the manuscript. The large certificate files (saved interval boxes) are too big for GitHub and are archived at Zenodo, [doi:10.5281/zenodo.24867346](https://doi.org/10.5281/zenodo.24867346) (this DOI resolves to the latest version), together with a copy of this repository; [`CERTIFICATES.md`](CERTIFICATES.md) lists each file with its SHA-256.
 
@@ -44,7 +44,18 @@ Only the stored (box, constants) pairs matter for the proof: `cover_verify_mpfr.
 
 ## Status of the evidence
 
-The manuscript's Table 3 lists, for every result, what supports it, and its Section 6.5 describes how AI tools were used and checked. In brief: the author checked all proofs, programs and certificates; AI systems (Claude, Anthropic; Codex, OpenAI) were used to develop code and proofs and to run fresh-context audits, whose reports are included. GitHub Copilot wrote the Lean proof in `lean_theorem_10_3/`, which the author has not yet checked. Apart from one outside spot check by a person (500 sampled Theorem 6.1 boxes re-proved with their own program; `part1_cross_condition/evidence/outside_review_2026-12-03/`), every audit was done by an AI system. A spot check is not a re-proof. Apart from Theorem 10.3 (`lean_theorem_10_3/`), nothing here has been formally verified.
+Appendix B of the manuscript says how each result has been checked: its Table 5 lists what supports each result, and Section B.2 describes how AI tools were used and checked. [`CERTIFICATES.md`](CERTIFICATES.md) gives the status of each computer-assisted result. In brief:
+
+- **The author** checked the proofs, the interval-arithmetic code and the certificates (3–4 December 2026, with later additions on 10–11 December). Table 5 lists the exceptions. Those that concern files here are:
+  - the rounding correction of 14 December 2026 to the certificate of Corollary 9.12 (`mid_H_interval.py`); the author checked the original version;
+  - the interval certificate of Assumption 10.2 in the worked example (`ghost_interval.py`);
+  - the checks for the results added on 11 December 2026 (`part3_figures/`, `audits/additions_2026-12-11/`).
+
+  These have AI checks only.
+- **AI systems** (Claude, Anthropic; Codex, OpenAI) were used to develop code and proofs and to run fresh-context audits, whose reports and scripts are included. An AI audit is not a human verification, and errors shared by such systems could survive it.
+- **The Lean proof** in `lean_theorem_10_3/` was written by GitHub Copilot. The author checked that its definitions and statements match the paper; its proofs were checked by Lean's kernel, not read by the author.
+- **One outside spot check** by a person: 500 sampled Theorem 6.1 boxes re-proved with their own program (`part1_cross_condition/evidence/outside_review_2026-12-03/`). A spot check is not a re-proof. Every other independent check was done by an AI system.
+- Apart from Theorem 10.3, nothing here has been formally verified.
 
 Known caveats are recorded in the audit reports, among them: the interval library shared by the Section 6 sweeps has a faulty logarithm, which every verifier replaces at start-up (importing the library alone gives the faulty version); and some old logs do not record library versions.
 
